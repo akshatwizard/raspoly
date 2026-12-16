@@ -1,27 +1,13 @@
 "use client";
 import Link from "next/link";
-import React from "react";
+import React, { useCallback, useState } from "react";
+import MobileNav from "./MobileNav";
 import { DEFAULT_BRAND } from "@/config/brands";
 
 export default function Header({ brand = DEFAULT_BRAND }) {
-  function handleClick(event) {
-    event.preventDefault();
-    const mobileMenuWrapper = document.querySelector(".mobile-menu_wrapper");
-    const mobileOverlay = document.querySelector(".global-overlay");
-    const mobileMenu = document.querySelectorAll(".menu-open");
-
-    if (mobileMenuWrapper && mobileMenuWrapper.classList.contains("open")) {
-      mobileMenuWrapper.classList.remove("open");
-    }
-    if (mobileOverlay && mobileOverlay.classList.contains("overlay-open")) {
-      mobileOverlay.classList.remove("overlay-open");
-    }
-    if (mobileMenu.length > 0) {
-      mobileMenu.forEach((menu) => {
-        menu.classList.remove("menu-open");
-      });
-    }
-  }
+  const [menuOpen, setMenuOpen] = useState(false);
+  const openMenu = () => setMenuOpen(true);
+  const closeMenu = useCallback(() => setMenuOpen(false), []);
 
   return (
     <header className="main-header-area">
@@ -149,12 +135,18 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                       </Link>
                     </li> */}
                     <li className="mobile-menu_wrap d-block d-lg-none">
-                      <a
-                        href="#mobileMenu"
-                        className="mobile-menu_btn toolbar-btn pl-0"
+                      <button
+                        type="button"
+                        className="mnav-btn"
+                        onClick={openMenu}
+                        aria-label="Open menu"
+                        aria-controls="mobileNav"
+                        aria-expanded={menuOpen}
                       >
-                        <i className="pe-7s-menu"></i>
-                      </a>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                      </button>
                     </li>
                   </ul>
                   <div className="icon-i">
@@ -417,6 +409,19 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                   </div>
                 </Link>
               </div>
+              <div className="col-6 d-flex justify-content-end d-lg-none">
+                <button
+                  type="button"
+                  className="mnav-btn"
+                  onClick={openMenu}
+                  aria-label="Open menu"
+                  aria-controls="mobileNav"
+                >
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </button>
+              </div>
               <div className="col-lg-11 d-none d-lg-block">
                 <div className="main-menu">
                   <nav className="main-nav">
@@ -616,12 +621,18 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                   <ul>
                     <li></li>
                     <li className="mobile-menu_wrap d-block d-lg-none">
-                      <a
-                        href="#mobileMenu"
-                        className="mobile-menu_btn toolbar-btn pl-0"
+                      <button
+                        type="button"
+                        className="mnav-btn"
+                        onClick={openMenu}
+                        aria-label="Open menu"
+                        aria-controls="mobileNav"
+                        aria-expanded={menuOpen}
                       >
-                        <i className="pe-7s-menu"></i>
-                      </a>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                      </button>
                     </li>
                   </ul>
                 </div>
@@ -631,417 +642,7 @@ export default function Header({ brand = DEFAULT_BRAND }) {
         </div>
       </div>
 
-      <div className="mobile-menu_wrapper" id="mobileMenu">
-        <div className="offcanvas-body">
-          <div className="inner-body">
-            <div className="offcanvas-top">
-              <a href="#" className="button-close">
-                <i className="pe-7s-close"></i>
-              </a>
-            </div>
-            <div className="header-contact offcanvas-contact">
-              <Link
-                href="/"
-                className="header-logo"
-                onClick={() => handleClick(event)}
-              >
-                {brand.logo && (
-                  <img
-                    src={brand.logo}
-                    className="logoImage"
-                    alt={`${brand.name} logo`}
-                  />
-                )}
-                {!brand.logo && (
-                  <span className="offcanvas-brand-name">
-                    {brand.shortName}
-                  </span>
-                )}
-              </Link>
-            </div>
-            <div className="offcanvas-menu_area">
-              <nav className="offcanvas-navigation">
-                <ul className="mobile-menu">
-                  <li>
-                    <Link href="/" onClick={() => handleClick(event)}>
-                      <span className="mm-text">Home</span>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="about-us" onClick={() => handleClick(event)}>
-                      <span className="mm-text">About Us</span>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="contact" onClick={() => handleClick(event)}>
-                      <span className="mm-text">Contact</span>
-                    </Link>
-                  </li>
-                  <li className="menu-item-has-children">
-                    <Link href="#">
-                      <span className="mm-text">
-                        Big Bags/FIBC
-                        <i className="pe-7s-angle-down"></i>
-                      </span>
-                    </Link>
-                    <ul className="sub-menu">
-                      <li className="menu-item-has-children">
-                        <Link href="fibc" onClick={() => handleClick(event)}>
-                          <span className="mm-text">FIBC</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="u-panel-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">U Panel Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="four-panel-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Four Panel Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="circular-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Circular/Tubular Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="conical-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Conical Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="tunnel-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Tunnel Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="baffle-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Baffle Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="ventilated-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Ventilated Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="loop-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">One/Two Loop Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="food-grade-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Food Grade Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="types-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">
-                            Types - B, C and D Bags
-                          </span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="flexi-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Flexi Tanks</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link href="un-bags" onClick={() => handleClick(event)}>
-                          <span className="mm-text">UN Certified Bags</span>
-                        </Link>
-                      </li>
-                    </ul>
-                  </li>
-                  <li className="menu-item-has-children">
-                    <Link href="#">
-                      <span className="mm-text">
-                        Small Bags/PPW Bags
-                        <i className="pe-7s-angle-down"></i>
-                      </span>
-                    </Link>
-                    <ul className="sub-menu">
-                      {/* <li className="menu-item-has-children">
-                        <Link href="webbings-handles">
-                          <span className="mm-text">Webbings & Handles</span>
-                        </Link>
-                      </li> */}
-                      <li className="menu-item-has-children">
-                        <Link href="ppws" onClick={() => handleClick(event)}>
-                          <span className="mm-text">PP Woven Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link href="adstar" onClick={() => handleClick(event)}>
-                          <span className="mm-text">Block Bottom Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link href="leno" onClick={() => handleClick(event)}>
-                          <span className="mm-text">Leno Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link href="bopp" onClick={() => handleClick(event)}>
-                          <span className="mm-text">BOPP Printed Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link href="pinch" onClick={() => handleClick(event)}>
-                          <span className="mm-text">Pinch Bottom Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="dunnage-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Dunnage Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="laminated-unlaminated"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Laminated Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="shopping-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Shopping Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="cargo-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Cargo Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="garden-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Garden Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="insect-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Insect Repellent Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="flame-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Flame Retardant Bags</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="asbestos-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Asbestos Bags</span>
-                        </Link>
-                      </li>
-                    </ul>
-                  </li>
-
-                  <li className="menu-item-has-children">
-                    <Link href="#">
-                      <span className="mm-text">
-                        Recycled PP Bags
-                        <i className="pe-7s-angle-down"></i>
-                      </span>
-                    </Link>
-                    <ul className="sub-menu">
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="recycle-bags"
-                          onClick={() => handleClick(event)}
-                        >
-                          100% Recycled PP Bags
-                        </Link>
-                      </li>
-                    </ul>
-                  </li>
-
-                  <li>
-                    <Link
-                      href="/ppwr-compliance-bags"
-                      onClick={() => handleClick(event)}
-                    >
-                      PPWR Compliance Bags
-                    </Link>
-                  </li>
-
-                  <li>
-                    <Link href="pp-fabric" onClick={() => handleClick(event)}>
-                      <span className="mm-text">PP Fabrics</span>
-                    </Link>
-                  </li>
-
-                  <li className="menu-item-has-children">
-                    <Link href="#">
-                      <span className="mm-text">
-                        Technical Textiles
-                        <i className="pe-7s-angle-down"></i>
-                      </span>
-                    </Link>
-                    <ul className="sub-menu">
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="geotextiles"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Geotextiles</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="pondlinear"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Pond Liners</span>
-                        </Link>
-                      </li>
-
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="roof-underlayment"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Roof Underlayment</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="lumber-wrap"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Lumber Wrap</span>
-                        </Link>
-                      </li>
-
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="tarpauline"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Tarpaulins</span>
-                        </Link>
-                      </li>
-                    </ul>
-                  </li>
-
-                  <li>
-                    <Link
-                      href="multifilament-yarn"
-                      onClick={() => handleClick(event)}
-                    >
-                      <span className="mm-text">MF Yarn</span>
-                    </Link>
-                  </li>
-
-                  <li className="menu-item-has-children">
-                    <Link href="#">
-                      <span className="mm-text">
-                        INK/Masterbatch
-                        <i className="pe-7s-angle-down"></i>
-                      </span>
-                    </Link>
-                    <ul className="sub-menu">
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="ink-reducers"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Ink and reducers</span>
-                        </Link>
-                      </li>
-                      <li className="menu-item-has-children">
-                        <Link
-                          href="masterbatch"
-                          onClick={() => handleClick(event)}
-                        >
-                          <span className="mm-text">Masterbatch</span>
-                        </Link>
-                      </li>
-                    </ul>
-                  </li>
-
-                  <li>
-                    <Link
-                      href="sustanibility"
-                      onClick={() => handleClick(event)}
-                    >
-                      <span className="mm-text">Sustainability</span>
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="certification"
-                      onClick={() => handleClick(event)}
-                    >
-                      Certification
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="csr" onClick={() => handleClick(event)}>
-                      CSR
-                    </Link>
-                  </li>
-                </ul>
-              </nav>
-            </div>
-          </div>
-        </div>
-      </div>
+      <MobileNav open={menuOpen} onClose={closeMenu} brand={brand} />
 
       <div
         className="modal fade"

@@ -1,0 +1,427 @@
+/* ==========================================================================
+   Mobile / tablet refinements. Loaded after style.css.
+   Colours and fonts are the site's existing ones (brand blue #233382, Rubik).
+   Everything here is scoped to small screens - desktop is untouched.
+   ========================================================================== */
+
+/* ---------- Hamburger button ---------- */
+.mnav-btn {
+  display: none;
+}
+@media (max-width: 991.98px) {
+  .mnav-btn {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    border: 1.5px solid #233382;
+    border-radius: 12px;
+    background: #fff;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .mnav-btn span {
+    display: block;
+    width: 22px;
+    height: 2.5px;
+    border-radius: 2px;
+    background: #233382;
+  }
+  .mnav-btn span:nth-child(2) {
+    width: 16px;
+    align-self: flex-end;
+    margin-right: 12px;
+  }
+  .mnav-btn:active {
+    background: #eef0fa;
+  }
+}
+
+/* ---------- Drawer ---------- */
+.mnav {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  visibility: hidden;
+  pointer-events: none;
+  transition: visibility 0s linear 0.3s;
+}
+.mnav.is-open {
+  visibility: visible;
+  pointer-events: auto;
+  transition-delay: 0s;
+}
+@media (min-width: 992px) {
+  .mnav {
+    display: none;
+  }
+}
+.mnav__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(14, 20, 58, 0.55);
+  opacity: 0;
+  transition: opacity 0.28s ease;
+}
+.mnav.is-open .mnav__backdrop {
+  opacity: 1;
+}
+.mnav__panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(88vw, 380px);
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.25);
+  transform: translateX(100%);
+  transition: transform 0.3s cubic-bezier(0.22, 0.8, 0.3, 1);
+  font-family: "Rubik", sans-serif;
+}
+.mnav.is-open .mnav__panel {
+  transform: translateX(0);
+}
+
+/* head */
+.mnav__head {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid #e6e8f2;
+}
+.mnav__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  color: #233382;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+.mnav__brand img {
+  width: 44px;
+  height: auto;
+  flex: 0 0 auto;
+}
+.mnav__close {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: #eef0fa;
+  color: #233382;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* body */
+.mnav__body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: 6px 0 16px;
+}
+.mnav__label {
+  margin: 0;
+  padding: 20px 20px 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8087a8;
+}
+.mnav__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 52px;
+  padding: 0 20px;
+  border: 0;
+  border-left: 3px solid transparent;
+  background: transparent;
+  color: #252525;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.mnav__row:active {
+  background: #f3f4fb;
+}
+.mnav__row.is-active {
+  color: #233382;
+  font-weight: 600;
+  background: #eef0fa;
+  border-left-color: #233382;
+}
+.mnav__chev {
+  flex: 0 0 auto;
+  color: #8087a8;
+  transition: transform 0.25s ease;
+}
+.mnav__group.is-open > .mnav__toggle {
+  color: #233382;
+  font-weight: 600;
+}
+.mnav__group.is-open .mnav__chev {
+  transform: rotate(180deg);
+  color: #233382;
+}
+
+/* accordion (animates height without JS measuring) */
+.mnav__sub {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.28s ease;
+}
+.mnav__group.is-open > .mnav__sub {
+  grid-template-rows: 1fr;
+}
+.mnav__sub-inner {
+  overflow: hidden;
+  min-height: 0;
+  margin-left: 22px;
+  border-left: 2px solid #dfe2f3;
+  visibility: hidden;
+  transition: visibility 0s linear 0.28s;
+}
+.mnav__group.is-open .mnav__sub-inner {
+  visibility: visible;
+  transition-delay: 0s;
+}
+.mnav__row--sub {
+  min-height: 46px;
+  padding-left: 18px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #3c3f4d;
+}
+.mnav__row--sub.is-active {
+  font-weight: 600;
+}
+
+/* call-to-action bar */
+.mnav__cta {
+  flex: 0 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+  border-top: 1px solid #e6e8f2;
+  background: #fff;
+}
+.mnav__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  border: 1.5px solid #233382;
+  border-radius: 10px;
+  background: #fff;
+  color: #233382;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.mnav__btn--solid {
+  background: #233382;
+  color: #fff;
+}
+.mnav__btn i {
+  font-size: 16px;
+}
+
+/* ==========================================================================
+   Phone layout rhythm (<= 767px)
+   One consistent side gutter (16px) and one vertical rhythm for every page.
+   ========================================================================== */
+@media (max-width: 767.98px) {
+  /* --- consistent side gutter everywhere ------------------------------ */
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  /* Prevent any stray content from creating sideways scroll */
+  .main-wrapper {
+    overflow-x: clip;
+  }
+  img,
+  video,
+  iframe {
+    max-width: 100%;
+  }
+  img {
+    height: auto;
+  }
+
+  /* --- section spacing ------------------------------------------------- */
+  .sectionContainer {
+    padding: 24px 0 28px;
+  }
+  .section-title-wrap,
+  .section-title-wrap.mb-5 {
+    margin-bottom: 20px !important;
+  }
+  .section-title {
+    font-size: 26px;
+    line-height: 1.25;
+    padding-left: 0;
+    padding-right: 0;
+    margin-bottom: 0;
+  }
+  .section-title.mb-3 {
+    margin-bottom: 0 !important;
+  }
+
+  /* Bootstrap spacing helpers used as page-level spacers */
+  .sectionContainer .mt-5,
+  .sectionContainer .my-5 {
+    margin-top: 24px !important;
+  }
+  .sectionContainer .mb-5,
+  .sectionContainer .my-5 {
+    margin-bottom: 24px !important;
+  }
+  .sectionContainer .row-gap-5,
+  .sectionContainer .row-gap-4,
+  .sectionContainer .row-gap-3 {
+    row-gap: 18px !important;
+  }
+  .sectionContainer .pt-5,
+  .sectionContainer .py-5 {
+    padding-top: 24px !important;
+  }
+  .sectionContainer .pb-5,
+  .sectionContainer .py-5 {
+    padding-bottom: 24px !important;
+  }
+
+  /* Empty <br/> spacers sitting directly between blocks */
+  .sectionContainer .container > br,
+  .sectionContainer .row > br,
+  .sectionContainer [class*="col-"] > br + br,
+  .sectionContainer [class*="col-"] > p + br,
+  .sectionContainer [class*="col-"] > div + br,
+  .sectionContainer [class*="col-"] > ul + br,
+  .sectionContainer [class*="col-"] > br:first-child {
+    display: none;
+  }
+  .sectionContainer [class*="col-"] > br {
+    line-height: 0;
+  }
+
+  /* --- grey content cards: same edge as the text, no double inset ------ */
+  .sectionContainer .row.bg-light,
+  .sectionContainer .row[class*="bg-"].rounded-4 {
+    --bs-gutter-x: 0;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 18px 16px !important;
+    border-radius: 14px !important;
+  }
+  .sectionContainer .row.bg-light > [class*="col-"] {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  /* --- headings & text rhythm inside pages ------------------------------ */
+  .sectionContainer h4,
+  .sectionContainer h5 {
+    margin-top: 6px;
+  }
+  .sectionContainer p {
+    margin-bottom: 14px;
+  }
+  /* an image sitting directly above a paragraph needs air */
+  .sectionContainer [class*="col-"] > img + p,
+  .sectionContainer [class*="col-"] > img + h2,
+  .sectionContainer [class*="col-"] > img + h3 {
+    margin-top: 14px;
+  }
+  .sectionContainer p > img:first-child:not([style*="float"]) {
+    display: block;
+    margin: 0 auto 14px;
+  }
+
+  /* --- footer ---------------------------------------------------------- */
+  .footerContainerBx {
+    padding: 24px 0 8px !important;
+  }
+  .footer-area .pt-40 {
+    padding-top: 12px !important;
+  }
+  .footer-area .row > .col-lg-4:nth-of-type(1),
+  .footer-area .row > .col-lg-4:nth-of-type(2) {
+    flex: 0 0 auto;
+    width: 50%;
+  }
+  .footer-widget-title {
+    margin-bottom: 10px;
+  }
+
+  .content-container .text-content {
+    padding: 0;
+  }
+
+  /* contact form card: less inner padding, full-width fields */
+  .contact-us .contact-wrapper {
+    padding: 8px 18px 22px;
+    border-radius: 18px;
+  }
+  .contact-us .contact-wrapper > .row {
+    --bs-gutter-x: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .contact-us .contact-wrapper [class*="col-"] {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .contact-us .contact-wrapper input,
+  .contact-us .contact-wrapper textarea {
+    min-height: 46px;
+    font-size: 16px; /* stops iOS zooming into the field */
+  }
+
+  /* big decorative logo image (History page) */
+  .sectionContainer [class*="col-"] > img[src*="logo_ras_website"] {
+    display: block;
+    width: 55%;
+    max-width: 220px;
+    margin: 6px auto 0;
+  }
+
+  /* any image directly above text gets breathing room (not floated ones) */
+  .sectionContainer img:not([style*="float"]) + p,
+  .sectionContainer img:not([style*="float"]) + h3,
+  .sectionContainer img:not([style*="float"]) + h4 {
+    margin-top: 14px;
+  }
+
+  /* home slider: keep the text clear of the prev/next arrows */
+  #carouselExampleAutoplaying .carousel-inner {
+    padding-bottom: 56px;
+  }
+}

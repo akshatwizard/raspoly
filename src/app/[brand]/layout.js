@@ -50,6 +50,7 @@ export default function RootLayout({ children, params }) {
         <link rel="stylesheet" href="/assets/css/magnific-popup.min.css" />
         <link rel="stylesheet" href="/assets/css/ion.rangeSlider.min.css" />
         <link rel="stylesheet" href="/assets/css/style.css" />
+        <link rel="stylesheet" href="/assets/css/mobile.css" />
       </head>
       <body>
         <ReactLenis root>

@@ -20,7 +20,7 @@ export default function Footer({ brand = DEFAULT_BRAND }) {
                       <Link href="ppws">PP Woven Bags</Link>
                     </li>
                     <li>
-                      <Link href="">PP Fabric</Link>
+                      <Link href="pp-fabric">PP Fabric</Link>
                     </li>
                     <li>
                       <Link href="ink-reducers">Ink and Reducers</Link>
