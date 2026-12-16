@@ -41,9 +41,20 @@ const HOST_MAP = {
 
 export const DEFAULT_BRAND = BRANDS.raspoly;
 
-export function getBrandFromHost(host) {
-  if (!host) return DEFAULT_BRAND;
+export const BRAND_KEYS = Object.keys(BRANDS);
+
+// Used by middleware: which brand segment should this host be served from?
+export function getBrandKeyFromHost(host) {
+  if (!host) return DEFAULT_BRAND.key;
   const hostname = host.toLowerCase().split(":")[0].trim();
-  const key = HOST_MAP[hostname];
-  return (key && BRANDS[key]) || DEFAULT_BRAND;
+  return HOST_MAP[hostname] || DEFAULT_BRAND.key;
+}
+
+export function getBrandFromHost(host) {
+  return BRANDS[getBrandKeyFromHost(host)];
+}
+
+// Used by pages/layouts: params.brand comes from the middleware rewrite.
+export function getBrandByKey(key) {
+  return BRANDS[key] || DEFAULT_BRAND;
 }

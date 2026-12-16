@@ -1,8 +1,8 @@
 import React from "react";
 import { getBrand } from "@/config/getBrand";
 
-export function generateMetadata() {
-  const brand = getBrand();
+export function generateMetadata({ params }) {
+  const brand = getBrand(params);
   return {
     title: `PPWR Compliance Bags | ${brand.legalName}`,
     description:
@@ -11,8 +11,8 @@ export function generateMetadata() {
   };
 }
 
-export default function Page() {
-  const company = getBrand().companyName;
+export default function Page({ params }) {
+  const company = getBrand(params).companyName;
 
   return (
     <section className="sectionContainer">
@@ -22,7 +22,9 @@ export default function Page() {
         </div>
         <div className="row mb-4">
           <div className="col-12">
-            <strong>Meeting the Evolving Packaging Requirements of Europe</strong>
+            <strong>
+              Meeting the Evolving Packaging Requirements of Europe
+            </strong>
           </div>
         </div>
 
@@ -53,7 +55,9 @@ export default function Page() {
               European packaging industry.
             </p>
 
-            <h3 className="mt-4 mb-3">Packaging Solutions for PPWR Requirements</h3>
+            <h3 className="mt-4 mb-3">
+              Packaging Solutions for PPWR Requirements
+            </h3>
             <p>
               Our approach focuses on the key regulatory considerations relevant
               to polypropylene packaging:

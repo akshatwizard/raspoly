@@ -13,11 +13,18 @@ export default function Slider() {
     "",
   ];
 
+  // Slides that use a product photo on white (not a wide banner) are shown
+  // whole ("contain") instead of cropped; everything else keeps the old banners.
+  const slideImages = {
+    2: { src: "/assets/images/banner/fibc.webp", fit: "contain" },
+    3: { src: "/assets/images/banner/garden-bags.webp", fit: "contain" },
+  };
+
   const [expanded, setExpanded] = useState(Array(texts.length).fill(false));
 
   const handleClick = (index) => {
     setExpanded((prev) =>
-      prev.map((isExpanded, i) => (i === index ? !isExpanded : isExpanded))
+      prev.map((isExpanded, i) => (i === index ? !isExpanded : isExpanded)),
     );
   };
 
@@ -87,8 +94,22 @@ export default function Slider() {
                       </div>
                       <div className="slide-img">
                         <img
-                          src={`assets/images/banner/slider-${index + 1}.jpg`}
+                          src={
+                            slideImages[index]?.src ??
+                            `/assets/images/banner/slider-${index + 1}.jpg`
+                          }
                           alt={`Slide Image ${index + 1}`}
+                          loading={index === 0 ? "eager" : "lazy"}
+                          fetchPriority={index === 0 ? "high" : "auto"}
+                          decoding="async"
+                          style={
+                            slideImages[index]
+                              ? {
+                                  objectFit: slideImages[index].fit,
+                                  background: "#fff",
+                                }
+                              : undefined
+                          }
                         />
                       </div>
                     </div>

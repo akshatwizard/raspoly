@@ -1,7 +1,8 @@
-// Server-only helper. Do NOT import this from a "use client" component.
-import { headers } from "next/headers";
-import { getBrandFromHost } from "@/config/brands";
+// Brand is resolved from the URL segment that middleware.js adds
+// (/about-us on interweavepolytex.com is served from /interweave/about-us).
+// This keeps every page statically generated - no per-request headers().
+import { getBrandByKey } from "@/config/brands";
 
-export function getBrand() {
-  return getBrandFromHost(headers().get("host"));
+export function getBrand(params) {
+  return getBrandByKey(params?.brand);
 }

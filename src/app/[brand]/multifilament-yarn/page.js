@@ -7,6 +7,78 @@ export default function page() {
         <div className="section-title-wrap without-tab mb-5">
           <h2 className="section-title mb-3">Multifilament Yarn's</h2>
         </div>
+        <div
+          className="position-relative overflow-hidden mb-5"
+          style={{
+            borderRadius: "15px",
+            aspectRatio: "21 / 8",
+            minHeight: "220px",
+          }}
+        >
+          <img
+            src="/assets/images/yarn/mf-yarn-banner.webp"
+            alt="Blue polypropylene multifilament yarn bobbins on a winding machine"
+            width="1600"
+            height="1066"
+            fetchPriority="high"
+            style={{
+              position: "absolute",
+              inset: 0,
+              width: "100%",
+              height: "100%",
+              objectFit: "cover",
+              objectPosition: "center 60%",
+            }}
+          />
+          <div
+            style={{
+              position: "absolute",
+              inset: 0,
+              background:
+                "linear-gradient(90deg, rgba(20,30,80,.85) 0%, rgba(20,30,80,.55) 45%, rgba(20,30,80,0) 80%)",
+            }}
+          />
+          <div
+            className="position-absolute d-flex flex-column justify-content-center"
+            style={{
+              inset: 0,
+              padding: "clamp(16px, 4vw, 48px)",
+              maxWidth: "620px",
+              color: "#fff",
+            }}
+          >
+            <div
+              style={{
+                fontSize: "clamp(20px, 3vw, 34px)",
+                fontWeight: 600,
+                lineHeight: 1.2,
+                marginBottom: "14px",
+              }}
+            >
+              Polypropylene Multifilament Yarns
+            </div>
+            <div className="d-flex flex-wrap" style={{ gap: "8px" }}>
+              {[
+                "High & medium tenacity",
+                "Intermingled · Twisted · Cabled",
+                "300 – 5000 denier",
+              ].map((t) => (
+                <span
+                  key={t}
+                  style={{
+                    background: "rgba(255,255,255,.18)",
+                    border: "1px solid rgba(255,255,255,.45)",
+                    borderRadius: "30px",
+                    padding: "4px 12px",
+                    fontSize: "clamp(11px, 1.3vw, 14px)",
+                  }}
+                >
+                  {t}
+                </span>
+              ))}
+            </div>
+          </div>
+        </div>
         <div className="row">
           <div className="col-12">
             <h5>Polypropylene Multifilament Yarns</h5>
