@@ -1,8 +1,8 @@
 import React from "react";
 import { getBrand } from "@/config/getBrand";
 
-export default function page() {
-  const company = getBrand().companyName;
+export default function page({ params }) {
+  const company = getBrand(params).companyName;
 
   return (
     <>
