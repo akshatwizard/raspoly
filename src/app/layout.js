@@ -11,7 +11,8 @@ export function generateMetadata() {
   return {
     title: brand.legalName,
     description: brand.legalName,
-    alternates: { canonical: brand.domain },
+    metadataBase: new URL(brand.domain),
+    alternates: { canonical: "./" },
   };
 }
 
