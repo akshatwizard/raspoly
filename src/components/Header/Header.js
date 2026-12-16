@@ -334,14 +334,14 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                       </ul>
                     </li>
                     <li>
-                      <Link href="bio-degradable-bags">
+                      <Link href="/ppwr-compliance-bags">
                         {" "}
                         {/* <img
                           src="assets/images/ioc.png"
                           alt=""
                           style={{ width: "48px" }}
                         /> */}
-                        Bio-Degradable Bags
+                        PPWR Compliance Bags
                       </Link>
                     </li>
                     <li>
@@ -553,14 +553,14 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                       </li>
 
                       <li>
-                        <Link href="bio-degradable-bags">
+                        <Link href="/ppwr-compliance-bags">
                           {" "}
                           {/* <img
                             src="assets/images/ioc.png"
                             alt=""
                             style={{ width: "48px" }}
                           /> */}
-                          Bio Degradable Bags
+                          PPWR Compliance Bags
                         </Link>
                       </li>
 
@@ -908,8 +908,8 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                   </li>
 
                   <li>
-                    <Link href="bio-degradable-bags" onClick={() => handleClick(event)}>
-                      Bio Degradable Bags
+                    <Link href="/ppwr-compliance-bags" onClick={() => handleClick(event)}>
+                      PPWR Compliance Bags
                     </Link>
                   </li>
 
