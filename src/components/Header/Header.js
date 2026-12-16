@@ -652,7 +652,11 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                     alt={`${brand.name} logo`}
                   />
                 )}
-                <span className="offcanvas-brand-name">{brand.shortName}</span>
+                {!brand.logo && (
+                  <span className="offcanvas-brand-name">
+                    {brand.shortName}
+                  </span>
+                )}
               </Link>
             </div>
             <div className="offcanvas-menu_area">
@@ -908,7 +912,10 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                   </li>
 
                   <li>
-                    <Link href="/ppwr-compliance-bags" onClick={() => handleClick(event)}>
+                    <Link
+                      href="/ppwr-compliance-bags"
+                      onClick={() => handleClick(event)}
+                    >
                       PPWR Compliance Bags
                     </Link>
                   </li>

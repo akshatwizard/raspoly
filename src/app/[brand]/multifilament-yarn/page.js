@@ -11,8 +11,7 @@ export default function page() {
           className="position-relative overflow-hidden mb-5"
           style={{
             borderRadius: "15px",
-            aspectRatio: "21 / 8",
-            minHeight: "220px",
+            height: "clamp(240px, 38vw, 452px)",
           }}
         >
           <img
@@ -86,7 +85,12 @@ export default function page() {
               <img
                 src="assets/images/banner/thread.jpeg"
                 alt=""
-                style={{ width: "400px", float: "right", borderRadius: "15px" }}
+                style={{
+                  width: "400px",
+                  maxWidth: "100%",
+                  float: "right",
+                  borderRadius: "15px",
+                }}
                 className="mb-3"
               />
               Our polypropylene multifilament yarns, available in high and
