@@ -425,3 +425,22 @@
     padding-bottom: 56px;
   }
 }
+
+/* ---- Home: BRCGS facility ---- */
+@media (max-width: 767px) {
+  .brcgs-section { padding: 0 0 32px; }
+  .brcgs-text { font-size: 15px; text-align: left; margin-bottom: 18px; }
+  .brcgs-image { border-radius: 12px; }
+  .brcgs-points { grid-template-columns: 1fr; gap: 10px; margin-top: 16px; }
+  .brcgs-points li { padding: 12px 14px; }
+  .brcgs-note { font-size: 14px; padding: 14px 16px; margin-top: 12px; }
+}
+
+/* ---- Our Policies tabs ---- */
+@media (max-width: 767px) {
+  .policy-tablist { flex-wrap: nowrap; overflow-x: auto; gap: 8px; margin: 0 -16px 16px; padding: 2px 16px 6px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .policy-tablist::-webkit-scrollbar { display: none; }
+  .policy-tab { flex: 0 0 auto; white-space: nowrap; font-size: 13px; padding: 10px 16px; }
+  .policy-panel { padding: 20px 16px; border-radius: 12px; }
+  .policy-download { display: block; text-align: center; }
+}

@@ -66,8 +66,8 @@ export default function page() {
           </div>
           <div className="col-lg-4 col-md-5 col-12">
             <img
-              src="/assets/images/small/garden-bag.jpg"
-              alt=""
+              src="/assets/images/small/garden-bag-new.webp"
+              alt="Green woven polypropylene garden bag"
               className="rounded-2"
             />
           </div>

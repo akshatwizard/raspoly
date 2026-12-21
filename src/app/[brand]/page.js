@@ -1,4 +1,5 @@
 // import Card from '@/components/Card/Card'
+import Brcgs from '@/components/Brcgs/Brcgs'
 import CardDetail from '@/components/CardDetails/CardDetail'
 import Certificate from '@/components/Certificate/Certificate'
 import Details from '@/components/Details/Details'
@@ -16,6 +17,7 @@ export default function page() {
     <Slider/>
     <Exprience/>
     <Details/>
+    <Brcgs/>
     <CardDetail/>
     {/* <FounderWords/> */}
     {/* <Card/> */}

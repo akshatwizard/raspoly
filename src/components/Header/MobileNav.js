@@ -23,6 +23,7 @@ const PRODUCTS = [
       ["Ventilated Bags", "/ventilated-bags"],
       ["One / Two Loop Bags", "/loop-bags"],
       ["Food Grade Bags", "/food-grade-bags"],
+      ["Types B, C and D Bags", "/types-bags"],
       ["Flexi Tanks", "/flexi-bags"],
       ["UN Certified Bags", "/un-bags"],
     ],
@@ -69,6 +70,7 @@ const PRODUCTS = [
 ];
 
 const COMPANY = [
+  { label: "Our Policies", href: "/product-policy" },
   { label: "Sustainability", href: "/sustanibility" },
   { label: "Certification", href: "/certification" },
   { label: "CSR", href: "/csr" },

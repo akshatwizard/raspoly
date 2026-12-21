@@ -51,18 +51,6 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                                   <Link href="about-us">Who We Are</Link>
                                 </li>
                                 <li>
-                                  <Link href="">What We Do</Link>
-                                </li>
-                                <li>
-                                  <Link href="">Why Us</Link>
-                                </li>
-                                <li>
-                                  <Link href="">Our Vision</Link>
-                                </li>
-                                <li>
-                                  <Link href="">Our Mission</Link>
-                                </li>
-                                <li>
                                   <Link href="product-policy">
                                     Our Policies
                                   </Link>
