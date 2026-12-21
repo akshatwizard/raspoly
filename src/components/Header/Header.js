@@ -604,28 +604,7 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                 </div>
               </div>
 
-              <div className="col-lg-1 col-6">
-                <div className="header-right">
-                  <ul>
-                    <li></li>
-                    <li className="mobile-menu_wrap d-block d-lg-none">
-                      <button
-                        type="button"
-                        className="mnav-btn"
-                        onClick={openMenu}
-                        aria-label="Open menu"
-                        aria-controls="mobileNav"
-                        aria-expanded={menuOpen}
-                      >
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                      </button>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
+                          </div>
           </div>
         </div>
       </div>

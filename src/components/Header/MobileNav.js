@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import React, { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 
 // Mobile / tablet navigation drawer (visible below the lg breakpoint only).
 // Self-contained: no jQuery, state lives in React.
@@ -100,6 +101,8 @@ export default function MobileNav({ open, onClose, brand }) {
   const [openGroup, setOpenGroup] = useState(null);
   const [path, setPath] = useState("");
   const closeRef = useRef(null);
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
 
   // Current page (read from the real browser URL after mount).
   useEffect(() => {
@@ -140,7 +143,11 @@ export default function MobileNav({ open, onClose, brand }) {
     </Link>
   );
 
-  return (
+  if (!mounted) return null;
+
+  // Rendered into <body> so no transformed / sticky / overflow ancestor in the
+  // header can ever clip or mis-position the fixed drawer.
+  return createPortal(
     <div
       className={`mnav ${open ? "is-open" : ""}`}
       aria-hidden={!open}
@@ -238,6 +245,7 @@ export default function MobileNav({ open, onClose, brand }) {
           </a>
         </div>
       </aside>
-    </div>
+    </div>,
+    document.body,
   );
 }

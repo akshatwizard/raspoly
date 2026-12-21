@@ -7225,16 +7225,22 @@ input[type="radio"] {
   right: 0;
 }
 /* ---- Home: Upcoming BRCGS facility ---- */
-.brcgs-section { padding: 10px 0 50px; }
-.brcgs-text { max-width: 900px; margin: 0 auto 26px; text-align: center; font-size: 18px; line-height: 1.6; color: #333; }
+.brcgs-section { padding: 10px 0 56px; }
+.brcgs-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 56px; align-items: center; }
+.brcgs-media { margin: 0; border-radius: 18px; overflow: hidden; box-shadow: 0 14px 40px rgba(35, 51, 130, .18); }
+.brcgs-media img { display: block; width: 100%; height: auto; }
+.brcgs-eyebrow { margin: 0 0 14px; font-size: 14px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #2e7d32; }
+.brcgs-text { margin: 0 0 22px; font-size: 20px; line-height: 1.55; color: #2b2b2b; }
 .brcgs-text strong { color: #233382; }
-.brcgs-image { display: block; width: 100%; height: auto; border-radius: 16px; }
-.brcgs-points { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.brcgs-points li { display: flex; align-items: center; gap: 14px; background: #f4f6fb; border: 1px solid #dfe4f3; border-radius: 14px; padding: 18px 20px; }
-.brcgs-icon { flex: 0 0 48px; height: 48px; border-radius: 50%; background: #233382; color: #fff; display: flex; align-items: center; justify-content: center; }
+.brcgs-points { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 10px; }
+.brcgs-points li { display: flex; align-items: center; gap: 14px; background: #f4f6fb; border: 1px solid #dfe4f3; border-radius: 12px; padding: 12px 16px; }
+.brcgs-icon { flex: 0 0 42px; height: 42px; border-radius: 50%; background: #233382; color: #fff; display: flex; align-items: center; justify-content: center; }
 .brcgs-point-title { font-weight: 700; letter-spacing: .8px; text-transform: uppercase; font-size: 15px; color: #233382; }
-.brcgs-note { margin-top: 18px; background: #233382; color: #fff; border-radius: 14px; padding: 18px 24px; font-size: 16px; line-height: 1.6; }
-.brcgs-note strong { color: #ffd666; }
+.brcgs-note { border-left: 4px solid #233382; background: #eef1fb; border-radius: 0 12px 12px 0; padding: 14px 18px; font-size: 15px; line-height: 1.6; color: #333; }
+.brcgs-note strong { color: #233382; }
+@media (max-width: 991.98px) {
+  .brcgs-grid { grid-template-columns: 1fr; gap: 26px; }
+}
 
 /* ---- Our Policies tabs ---- */
 .policy-tablist { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
@@ -7255,3 +7261,55 @@ input[type="radio"] {
 .policy-download:hover { color: #fff; opacity: .9; }
 .types-feature-list { list-style: disc; padding-left: 24px; }
 .types-feature-list li { margin-bottom: 6px; line-height: 1.6; }
+
+/* ---- Recycled PP page: PPWR spec sheet (HTML version) ---- */
+.ppwr-sheet { max-width: 1040px; margin: 0 auto; background: #fff; border: 1px solid #e3e7f4; border-radius: 22px; box-shadow: 0 10px 36px rgba(35, 51, 130, .1); overflow: hidden; }
+.ppwr-head { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 28px; align-items: center; padding: 34px 40px 26px; }
+.ppwr-badge { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; width: 74px; height: 74px; border-radius: 50%; border: 3px solid #2e7d32; color: #2e7d32; font-weight: 800; line-height: 1.05; text-align: center; margin-bottom: 14px; }
+.ppwr-badge b { font-size: 17px; }
+.ppwr-badge span { font-size: 8px; letter-spacing: .5px; }
+.ppwr-title { margin: 0; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.08; font-weight: 800; letter-spacing: .5px; text-transform: uppercase; color: #233382; }
+.ppwr-title::after { content: ""; display: block; width: 54px; height: 5px; background: #f9c80e; margin: 14px 0 12px; border-radius: 3px; }
+.ppwr-sub { margin: 0; color: #555; font-size: 15px; }
+.ppwr-bag { width: 100%; max-width: 230px; height: auto; justify-self: end; }
+.ppwr-cert { display: grid; grid-template-columns: 1fr auto 1.1fr; align-items: center; gap: 26px; margin: 0 40px; padding: 20px 0; border-top: 1px solid #e3e7f4; border-bottom: 1px solid #e3e7f4; }
+.ppwr-cert img { width: 190px; max-width: 100%; height: auto; }
+.ppwr-aenor { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0 26px; border-left: 1px solid #e3e7f4; border-right: 1px solid #e3e7f4; }
+.ppwr-aenor-mark { width: 52px; height: 52px; background: #111; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 800; border-radius: 4px; }
+.ppwr-aenor small { font-weight: 700; letter-spacing: 1.5px; font-size: 12px; color: #111; }
+.ppwr-cert h3 { margin: 0 0 4px; font-size: 17px; font-weight: 800; letter-spacing: .5px; text-transform: uppercase; color: #233382; }
+.ppwr-cert p { margin: 0; font-size: 14px; line-height: 1.5; color: #555; }
+.ppwr-about { padding: 24px 40px 4px; }
+.ppwr-h { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; font-size: 16px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #233382; }
+.ppwr-h::after { content: ""; flex: 1; height: 2px; background: linear-gradient(90deg, #f9c80e 0 46px, #e3e7f4 46px); }
+.ppwr-about p { margin: 0; font-size: 15px; line-height: 1.65; color: #444; }
+.ppwr-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; padding: 22px 40px 34px; }
+.ppwr-panel { background: #eef2fb; border-radius: 16px; padding: 22px 24px; }
+.ppwr-panel ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.ppwr-panel li { display: flex; align-items: center; gap: 14px; font-size: 15px; font-weight: 500; color: #252525; line-height: 1.35; }
+.ppwr-ico { flex: 0 0 38px; height: 38px; border-radius: 50%; background: #f9c80e; color: #233382; display: flex; align-items: center; justify-content: center; }
+.ppwr-ico svg { width: 20px; height: 20px; fill: currentColor; }
+
+/* ---- Recycled PP page: recycling process steps ---- */
+.rsteps { display: grid; gap: 28px; margin-top: 8px; }
+.rstep { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 44px; align-items: center; background: #f6f7fc; border: 1px solid #e3e7f4; border-radius: 22px; padding: 26px; }
+.rstep--rev { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+.rstep--rev .rstep__media { order: 2; }
+.rstep__media { position: relative; aspect-ratio: 4 / 3; border-radius: 16px; overflow: hidden; background: #dfe4f3; }
+.rstep__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.rstep__media--duo { display: grid; grid-template-columns: 3fr 2fr; grid-template-rows: minmax(0, 1fr); gap: 6px; background: transparent; }
+.rstep__media--duo img { position: static; width: 100%; height: 100%; min-height: 0; border-radius: 0; background: #fff; }
+.rstep__media--duo img:first-of-type { border-radius: 16px 0 0 16px; }
+.rstep__media--duo img:last-of-type { border-radius: 0 16px 16px 0; object-fit: contain; }
+.rstep__no { position: absolute; top: 14px; left: 14px; z-index: 2; width: 46px; height: 46px; border-radius: 50%; background: #233382; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; box-shadow: 0 4px 12px rgba(0, 0, 0, .25); }
+.rstep__eyebrow { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #2e7d32; }
+.rstep__title { margin: 0 0 14px; font-size: clamp(24px, 2.6vw, 32px); color: #233382; }
+.rstep__text { margin: 0; font-size: 16px; line-height: 1.75; color: #444; }
+@media (max-width: 991.98px) {
+  .ppwr-head, .ppwr-cert, .ppwr-panels { padding-left: 24px; padding-right: 24px; }
+  .ppwr-cert { margin: 0 24px; padding-left: 0; padding-right: 0; }
+  .ppwr-about { padding-left: 24px; padding-right: 24px; }
+  .rstep { gap: 26px; padding: 20px; grid-template-columns: 1fr; }
+  .rstep--rev { grid-template-columns: 1fr; }
+  .rstep--rev .rstep__media { order: 0; }
+}

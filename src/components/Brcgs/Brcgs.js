@@ -16,40 +16,46 @@ export default function Brcgs() {
   return (
     <section className="brcgs-section">
       <div className="container">
-        <p className="brcgs-text">
-          Our new hygienic FIBC unit is being designed in line with the{" "}
-          <strong>BRCGS Global Standard for Packaging Materials</strong>, with
-          clean-room conversion for food and pharmaceutical packaging
-        </p>
+        <div className="brcgs-grid">
+          <figure className="brcgs-media">
+            <img
+              src="/assets/images/about/brcgs-facility.webp"
+              alt="Upcoming BRCGS facility — hygienic FIBC unit for food and pharmaceutical packaging"
+              width="1600"
+              height="866"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
 
-        <img
-          src="/assets/images/about/brcgs-facility.webp"
-          alt="Upcoming BRCGS facility — hygienic FIBC unit for food and pharmaceutical packaging"
-          className="brcgs-image"
-          width="1600"
-          height="866"
-          loading="lazy"
-          decoding="async"
-        />
+          <div className="brcgs-content">
+            <h2 className="brcgs-eyebrow">Upcoming BRCGS Facility</h2>
+            <p className="brcgs-text">
+              Our new hygienic FIBC unit is being designed in line with the{" "}
+              <strong>BRCGS Global Standard for Packaging Materials</strong>,
+              with clean-room conversion for food and pharmaceutical packaging
+            </p>
 
-        <ul className="brcgs-points">
-          {KEY_POINTS.map((p) => (
-            <li key={p.title}>
-              <span className="brcgs-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
-                  <path d={p.icon} />
-                </svg>
-              </span>
-              <span className="brcgs-point-title">{p.title}</span>
-            </li>
-          ))}
-        </ul>
+            <ul className="brcgs-points">
+              {KEY_POINTS.map((p) => (
+                <li key={p.title}>
+                  <span className="brcgs-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                      <path d={p.icon} />
+                    </svg>
+                  </span>
+                  <span className="brcgs-point-title">{p.title}</span>
+                </li>
+              ))}
+            </ul>
 
-        <div className="brcgs-note">
-          <strong>Under development.</strong> With these measures, we aim to
-          meet the requirements of the BRCGS Global Standard for Packaging
-          Materials and further strengthen our commitment to product safety and
-          quality.
+            <div className="brcgs-note">
+              <strong>Under development.</strong> With these measures, we aim
+              to meet the requirements of the BRCGS Global Standard for
+              Packaging Materials and further strengthen our commitment to
+              product safety and quality.
+            </div>
+          </div>
         </div>
       </div>
     </section>

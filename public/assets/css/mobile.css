@@ -429,11 +429,10 @@
 /* ---- Home: BRCGS facility ---- */
 @media (max-width: 767px) {
   .brcgs-section { padding: 0 0 32px; }
-  .brcgs-text { font-size: 15px; text-align: left; margin-bottom: 18px; }
-  .brcgs-image { border-radius: 12px; }
-  .brcgs-points { grid-template-columns: 1fr; gap: 10px; margin-top: 16px; }
-  .brcgs-points li { padding: 12px 14px; }
-  .brcgs-note { font-size: 14px; padding: 14px 16px; margin-top: 12px; }
+  .brcgs-media { border-radius: 12px; }
+  .brcgs-text { font-size: 16px; }
+  .brcgs-points li { padding: 10px 12px; }
+  .brcgs-note { font-size: 14px; padding: 12px 14px; }
 }
 
 /* ---- Our Policies tabs ---- */
@@ -443,4 +442,30 @@
   .policy-tab { flex: 0 0 auto; white-space: nowrap; font-size: 13px; padding: 10px 16px; }
   .policy-panel { padding: 20px 16px; border-radius: 12px; }
   .policy-download { display: block; text-align: center; }
+}
+
+/* ---- Recycled PP page ---- */
+@media (max-width: 767px) {
+  .ppwr-sheet { border-radius: 16px; }
+  .ppwr-head { grid-template-columns: 1fr 120px; gap: 12px; padding: 20px 16px 16px; align-items: start; }
+  .ppwr-badge { width: 58px; height: 58px; margin-bottom: 10px; }
+  .ppwr-badge b { font-size: 13px; }
+  .ppwr-badge span { font-size: 6px; }
+  .ppwr-title { font-size: 21px; }
+  .ppwr-title::after { margin: 10px 0 8px; height: 4px; width: 40px; }
+  .ppwr-sub { font-size: 13px; }
+  .ppwr-cert { grid-template-columns: 1fr 1fr; gap: 14px; margin: 0 16px; padding: 16px 0; }
+  .ppwr-cert > div:first-child { grid-column: 1 / -1; text-align: center; }
+  .ppwr-cert img { width: 150px; }
+  .ppwr-aenor { padding: 0 10px 0 0; border-left: 0; border-right: 1px solid #e3e7f4; }
+  .ppwr-cert h3 { font-size: 14px; }
+  .ppwr-cert p { font-size: 12.5px; }
+  .ppwr-about { padding: 18px 16px 0; }
+  .ppwr-panels { grid-template-columns: 1fr; gap: 14px; padding: 16px 16px 22px; }
+  .ppwr-panel { padding: 16px; }
+  .rsteps { gap: 16px; }
+  .rstep { padding: 14px; gap: 16px; border-radius: 16px; }
+  .rstep__media { border-radius: 12px; }
+  .rstep__no { width: 38px; height: 38px; font-size: 15px; top: 10px; left: 10px; }
+  .rstep__text { font-size: 15px; line-height: 1.7; }
 }
