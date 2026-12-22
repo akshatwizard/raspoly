@@ -1,11 +1,16 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/contact");
+}
+
 
 export default function page() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab mb-5">
-          <h2 className="section-title mb-3">Contact US</h2>
+          <h1 className="section-title mb-3">Contact US</h1>
         </div>
         <div className="row row-gap-4">
           <div className="col-lg-7 col-md-6 col-12">
@@ -66,7 +71,7 @@ export default function page() {
             </section>
           </div>
           <div className="col-lg-5 col-md-6 col-12">
-            <h1>RAS Polytex PVT LTD</h1>
+            <h2 className="h1">RAS Polytex PVT LTD</h2>
             <p className="mt-4">
               <span style={{ fontWeight: "700" }}>Office:</span> B-Block, 8th
               Floor, Vinayak Plaza Maldahiya Crossing, Varanasi – 221002 UP,

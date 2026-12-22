@@ -1,4 +1,9 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/loop-bags");
+}
+
 
 export default function page() {
   return (
@@ -6,7 +11,7 @@ export default function page() {
       <div className="container">
         <div className="row">
           <div className="section-title-wrap without-tab">
-            <h2 className="section-title mb-3">Single Loop/ Two Loop bags</h2>
+            <h1 className="section-title mb-3">Single Loop/ Two Loop bags</h1>
           </div>
 
           <div className="col-lg-8 mt-5">
@@ -28,11 +33,11 @@ export default function page() {
             <div className="image-content d-flex align-items-center justify-content-center">
               <img loading="lazy" decoding="async"
                 src="/assets/images/FIBC/oneloop.jpeg"
-                alt=""
+                alt="Single Loop and Two Loop FIBC Bags"
               />
               <img loading="lazy" decoding="async"
                 src="/assets/images/FIBC/twoloop.jpeg"
-                alt=""
+                alt="Single Loop and Two Loop FIBC Bags"
               />
             </div>
           </div>

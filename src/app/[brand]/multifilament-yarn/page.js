@@ -1,11 +1,16 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/multifilament-yarn");
+}
+
 
 export default function page() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab mb-5">
-          <h2 className="section-title mb-3">Multifilament Yarn's</h2>
+          <h1 className="section-title mb-3">Multifilament Yarn's</h1>
         </div>
         <div
           className="position-relative overflow-hidden mb-5"
@@ -84,7 +89,7 @@ export default function page() {
             <p>
               <img loading="lazy" decoding="async"
                 src="assets/images/banner/thread.jpeg"
-                alt=""
+                alt="Uses & Functions"
                 style={{
                   width: "400px",
                   maxWidth: "100%",

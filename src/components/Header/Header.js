@@ -45,7 +45,7 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                               <Link href="/">Home</Link>
                             </li>
                             <li className="d-none d-lg-block drop-holder">
-                              <Link href="">About Us</Link>
+                              <a role="button" tabIndex={0} className="nav-parent">About Us</a>
                               <ul className="drop-menu">
                                 <li>
                                   <Link href="about-us">Who We Are</Link>
@@ -246,7 +246,7 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                       </ul>
                     </li>
                     <li className="drop-holder">
-                      <Link href="#">Small Bags/PPWB</Link>
+                      <a role="button" tabIndex={0} className="nav-parent">Small Bags/PPWB</a>
                       <ul className="drop-menu">
                         {/* <li>
                           <Link href="webbings-handles">
@@ -329,7 +329,7 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                     </li>
 
                     <li className="drop-holder">
-                      <Link href="#">Technical Textiles</Link>
+                      <a role="button" tabIndex={0} className="nav-parent">Technical Textiles</a>
                       <ul className="drop-menu">
                         <li>
                           <Link href="geotextiles">Geotextiles</Link>
@@ -354,7 +354,7 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                     </li>
 
                     <li className="drop-holder">
-                      <Link href="#">INK/Masterbatch</Link>
+                      <a role="button" tabIndex={0} className="nav-parent">INK/Masterbatch</a>
                       <ul className="drop-menu">
                         <li>
                           <Link href="ink-reducers">Ink and reducers</Link>
@@ -473,7 +473,7 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                         </ul>
                       </li>
                       <li className="drop-holder">
-                        <Link href="#">Small Bags/PPWB</Link>
+                        <a role="button" tabIndex={0} className="nav-parent">Small Bags/PPWB</a>
                         <ul className="drop-menu">
                           {/* <li>
                             <Link href="webbings-handles">
@@ -562,7 +562,7 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                       </li>
 
                       <li className="drop-holder">
-                        <Link href="">Technical Textiles</Link>
+                        <a role="button" tabIndex={0} className="nav-parent">Technical Textiles</a>
                         <ul className="drop-menu">
                           <li>
                             <Link href="geotextiles">Geotextiles</Link>
@@ -589,7 +589,7 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                       </li>
 
                       <li className="drop-holder">
-                        <Link href="#">INK/Masterbatch</Link>
+                        <a role="button" tabIndex={0} className="nav-parent">INK/Masterbatch</a>
                         <ul className="drop-menu">
                           <li>
                             <Link href="ink-reducers">Ink and reducers</Link>

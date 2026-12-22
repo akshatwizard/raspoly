@@ -1,11 +1,16 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/history");
+}
+
 
 export default function page() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab mb-5">
-          <h2 className="section-title mb-3">Company History</h2>
+          <h1 className="section-title mb-3">Company History</h1>
         </div>
         <div className="row row-gap-4">
           <div className="col-lg-8 col-md-7 col-12">
@@ -26,7 +31,7 @@ export default function page() {
             <p>From then with every new day, we continue to add value in all the segments we operate, setting new milestones along the way.</p>
           </div>
           <div className="col-lg-4 col-md-5 col-12">
-            <img loading="lazy" decoding="async" src="/assets/images/logo/logo_ras_website.png" alt="" />
+            <img loading="lazy" decoding="async" src="/assets/images/logo/logo_ras_website.png" alt="Company History" />
           </div>
         </div>
       </div>

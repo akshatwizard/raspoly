@@ -17,13 +17,13 @@ export default function Certificate() {
             
           </div>
           <div className="col-lg-2 col-md-4 col-sm-6 col-6">
-            <img loading="lazy" decoding="async" src="/assets/images/certificate/raspoly-iso9001.jpg" alt="" />
+            <img loading="lazy" decoding="async" src="/assets/images/certificate/raspoly-iso9001.jpg" alt="ISO 9001 certified" />
           </div>
           <div className="col-lg-2 col-md-4 col-sm-6 col-6">
-            <img loading="lazy" decoding="async" src="/assets/images/certificate/new-1.png" alt="" />
+            <img loading="lazy" decoding="async" src="/assets/images/certificate/new-1.png" alt="ISO 14001 certified" />
           </div>
           <div className="col-lg-2 col-md-4 col-sm-6 col-6">
-            <img loading="lazy" decoding="async" src="/assets/images/certificate/new-2.png" alt="" />
+            <img loading="lazy" decoding="async" src="/assets/images/certificate/new-2.png" alt="ISO 22000:2018 certified" />
           </div>
         </div>
       </div>

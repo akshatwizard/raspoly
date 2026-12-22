@@ -1,11 +1,16 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/pinch");
+}
+
 
 export default function page() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab">
-          <h2 className="section-title mb-3">Pinch Bottom Bags</h2>
+          <h1 className="section-title mb-3">Pinch Bottom Bags</h1>
         </div>
         <div className="row bg-light p-4 rounded-4">
           <div className="col-lg-12">
@@ -13,7 +18,7 @@ export default function page() {
             <p>
               <img loading="lazy" decoding="async"
                 src="/assets/images/small/pinch.jpeg"
-                alt=""
+                alt="Pinch Bottom Bags"
                 style={{ width: "400px", float: "right" }}
               />
               Pinch bottom bags are specifically designed for dry bulk goods

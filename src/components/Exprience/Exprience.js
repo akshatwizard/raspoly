@@ -6,23 +6,23 @@ export default function Exprience() {
       <div className="container">
         <div className="row row-gap-4">
           <div className="col-lg-3 col-md-6 col-12 col-xs-12 text-center contentBox my-2">
-            <h1 className="year">40+</h1>
+            <div className="stat-figure year">40+</div>
             <p>Years of Experience</p>
           </div>
           <div className="col-lg-3 col-md-6 col-12 col-xs-12 text-center contentBox my-2">
-            <h1 className="year">40K+</h1>
+            <div className="stat-figure year">40K+</div>
             <p> Metric Tons of Annual Capacity</p>
           </div>
           <div className="col-lg-3 col-md-6 col-12 col-xs-12 text-center contentBox my-2">
-            <h1>4MW</h1>
+            <div className="stat-figure">4MW</div>
             <p>Of Captive Solar Energy Production</p>
           </div>
           {/* <div className="col-lg-4 col-md-6 col-12 col-xs-12 text-center contentBox my-2">
-            <h1> 5 </h1>
+            <div className="stat-figure"> 5 </div>
             <p>Presence in continents </p>
           </div> */}
           <div className="col-lg-3 col-md-6 col-12 col-xs-12 text-center contentBox my-2">
-            <h1> 4 </h1>
+            <div className="stat-figure"> 4 </div>
             <p>Manufacturing Locations in India </p>
           </div>
           

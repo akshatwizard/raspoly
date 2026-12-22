@@ -1,11 +1,16 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/roofunderlayment");
+}
+
 
 export default function page() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab mb-4">
-          <h2 className="section-title mb-3">Roof Underlayment</h2>
+          <h1 className="section-title mb-3">Roof Underlayment</h1>
         </div>
         <div className="row">
           <div className="col-12">

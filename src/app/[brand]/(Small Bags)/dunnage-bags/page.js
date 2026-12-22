@@ -1,4 +1,9 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/dunnage-bags");
+}
+
 
 export default function page() {
   return (
@@ -6,7 +11,7 @@ export default function page() {
       <div className="container">
         <div className="row">
           <div className="section-title-wrap without-tab">
-            <h2 className="section-title mb-3">Dunnage Bags</h2>
+            <h1 className="section-title mb-3">Dunnage Bags</h1>
           </div>
 
           <div className="col-12 mt-5">
@@ -43,7 +48,7 @@ export default function page() {
                 </ol>
               </div>
               <div className="col-lg-4 col-md-3 col-12">
-                <img loading="lazy" decoding="async" src="/assets/images/small/dunnage.jpeg" alt="" />
+                <img loading="lazy" decoding="async" src="/assets/images/small/dunnage.jpeg" alt="Dunnage Bags" />
               </div>
             </div>
           </div>

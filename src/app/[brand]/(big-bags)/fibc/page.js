@@ -1,5 +1,10 @@
 import React from "react";
 import ReadMore from "@/components/ReadMore/ReadMore";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/fibc");
+}
+
 
 export default function page() {
   return (
@@ -42,7 +47,7 @@ export default function page() {
                   <div className="image-content">
                     <img loading="lazy" decoding="async"
                       src="/assets/images/FIBC/01.jpg"
-                      alt=""
+                      alt="What Are FIBC Bags Made Of ?"
                     />
                   </div>
                 </div>

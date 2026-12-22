@@ -1,4 +1,9 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/circular-bags");
+}
+
 
 export default function page() {
   return (
@@ -6,7 +11,7 @@ export default function page() {
       <div className="container">
         <div className="row">
           <div className="section-title-wrap without-tab">
-            <h2 className="section-title mb-3">CIRCULAR / TUBULAR BAGS</h2>
+            <h1 className="section-title mb-3">CIRCULAR / TUBULAR BAGS</h1>
           </div>
 
           <div className="col-lg-8 col-md-7 col-12">
@@ -39,7 +44,7 @@ export default function page() {
             <div className="image-content d-flex align-items-center justify-content-center">
               <img loading="lazy" decoding="async"
                 src="/assets/images/FIBC/circular.jpeg"
-                alt=""
+                alt="Circular / Tubular FIBC Bags"
               />
             </div>
           </div>

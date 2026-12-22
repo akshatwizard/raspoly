@@ -1,15 +1,10 @@
 import React from "react";
 import { getBrand } from "@/config/getBrand";
-
+import { pageMetadata } from "@/config/seo";
 export function generateMetadata({ params }) {
-  const brand = getBrand(params);
-  return {
-    title: `PPWR Compliance Bags | ${brand.legalName}`,
-    description:
-      "Polypropylene packaging aligned with the EU Packaging and Packaging Waste Regulation (PPWR – EU 2025/40): recyclability, recycled content, material efficiency and regulatory readiness.",
-    alternates: { canonical: "/ppwr-compliance-bags" },
-  };
+  return pageMetadata(params, "/ppwr-compliance-bags");
 }
+
 
 export default function Page({ params }) {
   const company = getBrand(params).companyName;
@@ -18,7 +13,7 @@ export default function Page({ params }) {
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab mb-5">
-          <h2 className="section-title mb-3">PPWR Compliance Bags</h2>
+          <h1 className="section-title mb-3">PPWR Compliance Bags</h1>
         </div>
         <div className="row mb-4">
           <div className="col-12">

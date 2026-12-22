@@ -7,6 +7,7 @@ import Providers from "@/components/Nprogress";
 import { ReactLenis } from "lenis/react";
 import { getBrand } from "@/config/getBrand";
 import { BRAND_KEYS } from "@/config/brands";
+import { ORG, CANONICAL_ORIGIN } from "@/config/seo";
 
 export const dynamicParams = false;
 
@@ -20,6 +21,8 @@ export function generateMetadata({ params }) {
     title: brand.legalName,
     description: brand.legalName,
     metadataBase: new URL(brand.domain),
+    robots: { index: true, follow: true },
+    openGraph: { siteName: brand.companyName, type: "website", locale: "en_IN" },
   };
 }
 
@@ -27,6 +30,37 @@ export default function RootLayout({ children, params }) {
   const brand = getBrand(params);
   // Cache-buster: new value on every deploy (see next.config).
   const v = process.env.ASSET_VERSION;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": `${CANONICAL_ORIGIN}/#organization`,
+        name: ORG.name,
+        url: CANONICAL_ORIGIN,
+        logo: `${CANONICAL_ORIGIN}${ORG.logo}`,
+        foundingDate: ORG.foundingDate,
+        email: ORG.email,
+        telephone: ORG.phone,
+        address: { "@type": "PostalAddress", ...ORG.address },
+        contactPoint: {
+          "@type": "ContactPoint",
+          telephone: ORG.phone,
+          email: ORG.email,
+          contactType: "sales",
+          areaServed: "Worldwide",
+          availableLanguage: ["English", "Hindi"],
+        },
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${CANONICAL_ORIGIN}/#website`,
+        url: CANONICAL_ORIGIN,
+        name: "RAS Polytex",
+        publisher: { "@id": `${CANONICAL_ORIGIN}/#organization` },
+      },
+    ],
+  };
 
   return (
     <html lang="en">
@@ -54,6 +88,10 @@ export default function RootLayout({ children, params }) {
         <link rel="stylesheet" href="/assets/css/ion.rangeSlider.min.css" />
         <link rel="stylesheet" href={`/assets/css/style.css?v=${v}`} />
         <link rel="stylesheet" href={`/assets/css/mobile.css?v=${v}`} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
       </head>
       <body>
         <ReactLenis root>

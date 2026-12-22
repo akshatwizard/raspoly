@@ -1,11 +1,16 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/ppws");
+}
+
 
 export default function page() {
   return (
     <section className="sectionContainer">
       <div className="container">
           <div className="section-title-wrap without-tab">
-            <h2 className="section-title mb-3">PP Woven Bags</h2>
+            <h1 className="section-title mb-3">PP Woven Bags</h1>
           </div>
         <div className="row row-gap-5 bg-light p-4 rounded-4">
           <div className="col-lg-12">
@@ -15,7 +20,7 @@ export default function page() {
                 <p>
                   <img loading="lazy" decoding="async"
                     src="/assets/images/small/ppws.jpeg"
-                    alt=""
+                    alt="PP Woven Bags and Sacks Manufacturer"
                   />
                   PP woven bags are PP plastic bags produced by the weaving
                   process. To create a fabric for the needs of the plastic

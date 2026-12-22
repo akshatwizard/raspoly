@@ -1,11 +1,16 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/leno");
+}
+
 
 export default function page() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab">
-          <h2 className="section-title mb-3">Leno Bags</h2>
+          <h1 className="section-title mb-3">Leno Bags</h1>
         </div>
         <div className="row bg-light p-4 rounded-4">
           <div className="col-lg-8 col-md-6 col-12">
@@ -28,7 +33,7 @@ export default function page() {
             </ol>
           </div>
           <div className="col-lg-4 col-md-6 col-12">
-            <img loading="lazy" decoding="async" src="/assets/images/small/leno.jpeg" alt="" />
+            <img loading="lazy" decoding="async" src="/assets/images/small/leno.jpeg" alt="PP Leno Bags: Applications" />
           </div>
           <div className="col-lg-8 col-md-6 col-12">
             <h4>PP Leno Bags: Applications</h4>
@@ -47,7 +52,7 @@ export default function page() {
             <img loading="lazy" decoding="async"
               className="mt-5"
               src="/assets/images/small/leno2.jpeg"
-              alt=""
+              alt="Leno Bags"
             />
           </div>
         </div>

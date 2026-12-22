@@ -1,14 +1,10 @@
 import React from "react";
 import { getBrand } from "@/config/getBrand";
-
+import { pageMetadata } from "@/config/seo";
 export function generateMetadata({ params }) {
-  const brand = getBrand(params);
-  return {
-    title: `Our Policies | ${brand.legalName}`,
-    description:
-      "Product Safety & Quality Policy, plus downloadable Quality, Product Safety & Quality, Food Safety & Quality and Environment policy documents.",
-  };
+  return pageMetadata(params, "/product-policy");
 }
+
 
 const DOCS = [
   {
@@ -45,9 +41,9 @@ export default function page() {
       <section className="sectionContainer bg-light">
         <div className="container">
           <div className="section-title-wrap without-tab mb-5">
-            <h2 className="section-title mb-3">
+            <h1 className="section-title mb-3">
               Product Safety & Quality Policy{" "}
-            </h2>
+            </h1>
           </div>
           <div className="row">
             <div className="col-lg-7">
@@ -90,7 +86,7 @@ export default function page() {
               </ol>
             </div>
             <div className="col-lg-5">
-              <img loading="lazy" decoding="async" src="/assets/images/about/policy.jpeg" alt="" />
+              <img loading="lazy" decoding="async" src="/assets/images/about/policy.jpeg" alt="Policy Documents" />
             </div>
           </div>
         </div>

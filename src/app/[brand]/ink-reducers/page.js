@@ -1,11 +1,16 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/ink-reducers");
+}
+
 
 export default function page() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab mb-5">
-          <h2 className="section-title mb-3">Colours and Pigments</h2>
+          <h1 className="section-title mb-3">Colours and Pigments</h1>
         </div>
         <div className="row bg-light p-4 rounded-4">
           <div className="col-12">
@@ -13,7 +18,7 @@ export default function page() {
             <p>
               <img loading="lazy" decoding="async"
                 src="/assets/images/small/color&pigment.jpeg"
-                alt=""
+                alt="Woven Sack Inks, Colours and Pigments"
                 style={{
                   width: "450px",
                   float: "right",
@@ -88,7 +93,7 @@ export default function page() {
             <>
               <img loading="lazy" decoding="async"
                 src="https://www.raspoly.com/wp-content/uploads/2018/11/color&pigment2.jpeg"
-                alt=""
+                alt="Woven Sack Inks, Colours and Pigments"
                 style={{ width: "450px", float: "right", borderRadius: "15px" }}
               />
               <p>

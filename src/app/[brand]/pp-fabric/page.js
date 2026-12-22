@@ -1,4 +1,9 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/pp-fabric");
+}
+
 
 export default function page() {
   return (
@@ -6,14 +11,14 @@ export default function page() {
       <section className="sectionContainer">
         <div className="container">
           <div className="section-title-wrap without-tab mb-5">
-            <h2 className="section-title mb-3">PP Fabric</h2>
+            <h1 className="section-title mb-3">PP Fabric</h1>
           </div>
           <div className="row p-4 bg-light rounded-4">
             <div className="col-lg-12 col-md-12 col-12">
               <p>
                 <img loading="lazy" decoding="async"
                   src="assets/images/pp.webp"
-                  alt=""
+                  alt="PP Woven Fabric Manufacturer"
                   style={{
                     width: "400px",
                     float: "right",

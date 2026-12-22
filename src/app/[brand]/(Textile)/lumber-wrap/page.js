@@ -1,11 +1,16 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/lumber-wrap");
+}
+
 
 export default function LumberWrap() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab mb-5">
-          <h2 className="section-title mb-3">Lumber Wrap</h2>
+          <h1 className="section-title mb-3">Lumber Wrap</h1>
         </div>
         <div className="row row-gap-4 bg-light p-4 rounded-4">
           <div className="col-lg-8 col-md-7 col-12">

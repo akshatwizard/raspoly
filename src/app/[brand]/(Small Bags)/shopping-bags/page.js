@@ -1,11 +1,16 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/shopping-bags");
+}
+
 
 export default function page() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab mb-5">
-          <h2 className="section-title mb-3">shopping bag</h2>
+          <h1 className="section-title mb-3">shopping bag</h1>
         </div>
         <div className="row bg-light p-4 rounded-4 row-gap-4">
           <div className="col-lg-8 col-md-7 col-12">
@@ -79,7 +84,7 @@ export default function page() {
           <div className="col-lg-4 col-md-5 col-12">
             <img loading="lazy" decoding="async"
               src="/assets/images/small/shopping.jpg"
-              alt=""
+              alt="Shopping Bags"
               className="rounded-2"
             />
           </div>

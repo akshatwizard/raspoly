@@ -1,14 +1,19 @@
 import Link from "next/link";
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/csr");
+}
+
 
 export default function page() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab mb-5">
-          <h2 className="section-title mb-3">
+          <h1 className="section-title mb-3">
             Corporate Social Responsibility
-          </h2>
+          </h1>
         </div>
         <div className="row">
           <div className="col-12">
@@ -44,7 +49,7 @@ export default function page() {
               <div className="col-lg-6 col-md-6 col-12">
                 <img loading="lazy" decoding="async"
                   src="/assets/images/about/csr.jpg"
-                  alt=""
+                  alt="Corporate Social Responsibility"
                   className="rounded-4 mb-4"
                 />
               </div>
@@ -53,7 +58,7 @@ export default function page() {
               <div className="col-lg-6 col-md-6 col-12">
                 <img loading="lazy" decoding="async"
                   src="/assets/images/about/oxygen.jpg"
-                  alt=""
+                  alt="Corporate Social Responsibility"
                   className="rounded-4"
                 />
               </div>
@@ -105,7 +110,7 @@ export default function page() {
                 </h4>
                 <img loading="lazy" decoding="async"
                   src="assets/images/ekal.jpeg"
-                  alt=""
+                  alt="Corporate Social Responsibility"
                   style={{
                     margin: "20px 0",
                     display: "inline-block",
@@ -163,7 +168,7 @@ export default function page() {
               <div className="col-lg-5 col-md-4 col-12">
                 <img loading="lazy" decoding="async"
                   src="assets/images/lib.jpeg"
-                  alt=""
+                  alt="Corporate Social Responsibility"
                   style={{
                     margin: "20px 0",
                     display: "inline-block",
@@ -227,7 +232,7 @@ export default function page() {
               <div className="col-lg-4 col-md-5 col-12">
                 <img loading="lazy" decoding="async"
                   src="/assets/images/little.png"
-                  alt=""
+                  alt="Corporate Social Responsibility"
                   style={{ mixBlendMode: "multiply" }}
                 />
               </div>
@@ -236,7 +241,7 @@ export default function page() {
               <div className="col-12">
                 <img loading="lazy" decoding="async"
                   src="/assets/images/about/student.png"
-                  alt=""
+                  alt="Empowering the education of underprivileged children"
                   className="rounded-3"
                 />
               </div>
@@ -277,7 +282,7 @@ export default function page() {
               <div className="col-lg-4 col-md-5 col-12">
                 <img loading="lazy" decoding="async"
                   src="/assets/images/about/csr-img.jpeg"
-                  alt=""
+                  alt="Corporate Social Responsibility"
                   className="rounded-2"
                 />
               </div>

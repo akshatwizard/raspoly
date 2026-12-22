@@ -1,5 +1,10 @@
 import React from "react";
 import { getBrand } from "@/config/getBrand";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/recycle-bags");
+}
+
 
 const STEPS = [
   {

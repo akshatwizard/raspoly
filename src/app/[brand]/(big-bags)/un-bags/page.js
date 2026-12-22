@@ -1,11 +1,16 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/un-bags");
+}
+
 
 export default function page() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab mb-5">
-          <h2 className="section-title mb-3">UN FIBC Bags</h2>
+          <h1 className="section-title mb-3">UN FIBC Bags</h1>
         </div>
         <div className="row bg-light p-4 rounded-4 row-gap-4">
           <div className="col-lg-8 col-md-7 col-12">
@@ -38,7 +43,7 @@ export default function page() {
             </p>
           </div>
           <div className="col-lg-4 col-md-5 col-12">
-            <img loading="lazy" decoding="async" src="/assets/images/FIBC/un-fibc-bags-1.jpg" alt="" className="rounded-2" />
+            <img loading="lazy" decoding="async" src="/assets/images/FIBC/un-fibc-bags-1.jpg" alt="UN FIBC Bags for Hazardous Goods" className="rounded-2" />
           </div>
         </div>
       </div>

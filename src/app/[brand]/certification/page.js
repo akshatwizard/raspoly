@@ -1,5 +1,10 @@
 import React from "react";
 import CertImg from "@/components/CertImg/CertImg";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/certification");
+}
+
 
 export default function page() {
   return (
@@ -7,7 +12,7 @@ export default function page() {
       <div className="container">
         <div className="row row-gap-5">
           <div className="section-title-wrap without-tab">
-            <h2 className="section-title mb-3">Certificate's</h2>
+            <h1 className="section-title mb-3">Certificate's</h1>
           </div>
           <div className="col-lg-4 col-md-6 col-6">
             <div className="border rounded p-3 asd">

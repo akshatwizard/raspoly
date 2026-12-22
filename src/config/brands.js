@@ -16,6 +16,7 @@ export const BRANDS = {
     logo: "/assets/images/logo/logo.png",
     favicon: "/assets/images/logo/logo.png",
     domain: "https://raspoly.com",
+    ogImage: "/assets/images/banner/og-raspoly.jpg",
   },
   interweave: {
     key: "interweave",
@@ -30,6 +31,7 @@ export const BRANDS = {
     logo: null,
     favicon: null,
     domain: "https://www.interweavepolytex.com",
+    ogImage: "/assets/images/banner/og-interweave.jpg",
   },
 };
 

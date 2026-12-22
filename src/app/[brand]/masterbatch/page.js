@@ -1,4 +1,9 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/masterbatch");
+}
+
 
 export default function page() {
   return (
@@ -15,7 +20,7 @@ export default function page() {
                 <p>
                   <img loading="lazy" decoding="async"
                     src="assets/images/banner/masterbatch.webp"
-                    alt=""
+                    alt="Color and Additive Masterbatches"
                     style={{
                       float: "right",
                       width: "335px",
@@ -68,7 +73,7 @@ export default function page() {
               <div className="col-lg-4 col-md-6 col-12 d-flex align-items-center justify-content-center">
                 <img loading="lazy" decoding="async"
                   src="/assets/images/small/uv.jpeg"
-                  alt=""
+                  alt="Color and Additive Masterbatches"
                   className="w-100"
                 />
               </div>

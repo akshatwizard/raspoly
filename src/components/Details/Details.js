@@ -11,7 +11,7 @@ export default function Details() {
         <div className="row">
           <div className="col-lg-12 d-flex justify-content-end">
             <div className="detailxBox ">
-              <h1>Tradition</h1>
+              <h2 className="h1">Tradition</h2>
               <p>
                 With a history spanning over four decades, our organization has
                 grown significantly in size, innovation, and product

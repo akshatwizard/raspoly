@@ -1,4 +1,9 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/bio-degradable-bags");
+}
+
 
 export default function page() {
   return (
@@ -6,7 +11,7 @@ export default function page() {
       <section className="sectionContainer">
         <div className="container">
           <div className="section-title-wrap without-tab mb-5">
-            <h2 className="section-title mb-3">Bio-Degradable Bags</h2>
+            <h1 className="section-title mb-3">Bio-Degradable Bags</h1>
           </div>
           <div className="row mb-3">
             <div className="col-12">
@@ -20,7 +25,7 @@ export default function page() {
               <p>
                 <img loading="lazy" decoding="async"
                   src="assets/images/bio.avif"
-                  alt=""
+                  alt="Biodegradable PP Bags"
                   style={{
                     width: "400px",
                     float: "right",

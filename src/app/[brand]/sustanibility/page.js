@@ -1,17 +1,22 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/sustanibility");
+}
+
 
 export default function page() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab mb-5">
-          <h2 className="section-title mb-3">Sustainability</h2>
+          <h1 className="section-title mb-3">Sustainability</h1>
         </div>
         <div className="row row-gap-4 bg-light p-4 rounded-4">
           <div className="col-lg-4 col-md-5 col-12">
             <img loading="lazy" decoding="async"
               src="/assets/images/about/sustanibility.jpeg"
-              alt=""
+              alt="Sustainability: Solar Power and Rainwater Harvesting"
               className="rounded-3"
             />
           </div>
@@ -52,7 +57,7 @@ export default function page() {
           <div className="col-lg-4 col-md-6 col-12">
             <img loading="lazy" decoding="async"
               src="/assets/images/about/solar.jpeg"
-              alt=""
+              alt="Sustainability: Solar Power and Rainwater Harvesting"
               className="rounded"
             />
           </div>
@@ -62,7 +67,7 @@ export default function page() {
           <div className="col-lg-5 col-md-6 col-12">
             <img loading="lazy" decoding="async"
               src="/assets/images/about/rain-water.jpeg"
-              alt=""
+              alt="Rainwater Harvesting"
               className="rounded"
             />
           </div>
@@ -99,7 +104,7 @@ export default function page() {
           <div className="col-lg-4 col-md-6 col-12">
             <img loading="lazy" decoding="async"
               src="/assets/images/about/eco.jpeg"
-              alt=""
+              alt="Sustainability: Solar Power and Rainwater Harvesting"
               className="rounded"
             />
           </div>

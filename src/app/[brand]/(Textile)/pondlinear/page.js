@@ -1,11 +1,16 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/pondlinear");
+}
+
 
 export default function pondlinear() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab mb-4">
-          <h2 className="section-title mb-3">Pond Liners</h2>
+          <h1 className="section-title mb-3">Pond Liners</h1>
         </div>
         <div className="row bg-light p-4 rounded-4">
           <div className="col-lg-12">
@@ -13,7 +18,7 @@ export default function pondlinear() {
             <p>
               <img loading="lazy" decoding="async"
                 src="/assets/images/small/pondliners.jpeg"
-                alt=""
+                alt="HDPE Pond Liners"
                 style={{ width: "400px", float: "right" }}
                 className="rounded-2"
               />

@@ -1,14 +1,10 @@
 import React from "react";
 import { getBrand } from "@/config/getBrand";
-
+import { pageMetadata } from "@/config/seo";
 export function generateMetadata({ params }) {
-  const brand = getBrand(params);
-  return {
-    title: `Type B, C and D FIBC Bags | ${brand.legalName}`,
-    description:
-      "Type B, Type C and Type D FIBC bulk bags with electrostatic protection for dry, combustible materials — brush discharge protection, groundable conductive bags and static dissipative bags.",
-  };
+  return pageMetadata(params, "/types-bags");
 }
+
 
 const TYPES = [
   {

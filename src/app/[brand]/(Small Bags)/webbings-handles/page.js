@@ -1,4 +1,9 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/webbings-handles");
+}
+
 
 export default function page() {
   return (
@@ -10,7 +15,7 @@ export default function page() {
             <p>
               <img loading="lazy" decoding="async"
                 src="assets/images/banner/multi.jpeg"
-                alt=""
+                alt="PP Raffia loops"
                 style={{ width: "550px", float: "right", borderRadius: "15px" }}
               />
               Loops are mainly made of PP Raffia material, but can also be made

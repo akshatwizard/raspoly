@@ -1,5 +1,10 @@
 import React from "react";
 import ReadMore from "@/components/ReadMore/ReadMore";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/about-us");
+}
+
 
 export default function page() {
   return (
@@ -7,7 +12,7 @@ export default function page() {
       <section className="sectionContainer">
         <div className="container">
           <div className="section-title-wrap without-tab mb-5">
-            <h2 className="section-title mb-3">We at raspoly</h2>
+            <h1 className="section-title mb-3">We at raspoly</h1>
           </div>
           <div className="row">
             <ReadMore className="col-lg-12 col-md-12 col-12" height={300}>
@@ -79,7 +84,7 @@ export default function page() {
             <div className="col-lg-6 col-md-6 col-12">
               <img loading="lazy" decoding="async"
                 src="/assets/images/about/5.jpg"
-                alt=""
+                alt="About Us: Packaging Manufacturer Since 1983"
                 className="rounded"
               />
             </div>

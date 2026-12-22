@@ -1,11 +1,16 @@
 import React from "react";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/bopp");
+}
+
 
 export default function page() {
   return (
     <section className="sectionContainer">
       <div className="container">
         <div className="section-title-wrap without-tab">
-          <h2 className="section-title mb-3">BOPP Printed Bags</h2>
+          <h1 className="section-title mb-3">BOPP Printed Bags</h1>
         </div>
         <div className="row bg-light p-4 rounded-4">
           <div className="col-lg-12">
@@ -13,7 +18,7 @@ export default function page() {
             <p>
               <img loading="lazy" decoding="async"
                 src="/assets/images/small/bopp.jpeg"
-                alt=""
+                alt="BOPP Printed Laminated Bags"
                 style={{ width: "400px", float: "right" }}
               />
               BOPP laminated bags are a popular, cost-effective, and
