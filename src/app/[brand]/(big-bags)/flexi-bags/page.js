@@ -37,7 +37,7 @@ export default function page() {
             </p>
           </div>
           <div className="col-lg-4 col-md-5 col-12">
-          <img src="/assets/images/FIBC/flexi.jfif" alt="" className="rounded-2 w-100" />
+          <img loading="lazy" decoding="async" src="/assets/images/FIBC/flexi.jfif" alt="" className="rounded-2 w-100" />
           </div>
         </div>
       </div>

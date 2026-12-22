@@ -43,7 +43,7 @@ export default function page() {
                 </ol>
               </div>
               <div className="col-lg-4 col-md-3 col-12">
-                <img src="/assets/images/small/dunnage.jpeg" alt="" />
+                <img loading="lazy" decoding="async" src="/assets/images/small/dunnage.jpeg" alt="" />
               </div>
             </div>
           </div>

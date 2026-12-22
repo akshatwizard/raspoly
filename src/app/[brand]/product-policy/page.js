@@ -90,7 +90,7 @@ export default function page() {
               </ol>
             </div>
             <div className="col-lg-5">
-              <img src="/assets/images/about/policy.jpeg" alt="" />
+              <img loading="lazy" decoding="async" src="/assets/images/about/policy.jpeg" alt="" />
             </div>
           </div>
         </div>

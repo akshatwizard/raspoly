@@ -37,7 +37,7 @@ export default function page() {
           </div>
           <div className="col-lg-4 col-md-5 col-12 d-flex align-items-center justify-content-center">
             <div className="image-content d-flex align-items-center justify-content-center">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/assets/images/FIBC/circular.jpeg"
                 alt=""
               />

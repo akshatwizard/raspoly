@@ -14,7 +14,7 @@ export default function page() {
             height: "clamp(240px, 38vw, 452px)",
           }}
         >
-          <img
+          <img loading="lazy" decoding="async"
             src="/assets/images/yarn/mf-yarn-banner.webp"
             alt="Blue polypropylene multifilament yarn bobbins on a winding machine"
             width="1600"
@@ -82,7 +82,7 @@ export default function page() {
           <div className="col-12">
             <h5>Polypropylene Multifilament Yarns</h5>
             <p>
-              <img
+              <img loading="lazy" decoding="async"
                 src="assets/images/banner/thread.jpeg"
                 alt=""
                 style={{
@@ -128,7 +128,7 @@ export default function page() {
 
             <h4>AIM YARN</h4>
             <p>
-              <img className="aimsImg" src="assets/images/product/aim.jpeg" />
+              <img loading="lazy" decoding="async" className="aimsImg" src="assets/images/product/aim.jpeg" />
               Air Intermingled Yarns are produced through a process where air
               pressure creates nips at regular intervals, causing the flat yarn
               filaments to become entangled. This results in the yarns being
@@ -148,7 +148,7 @@ export default function page() {
               </div>
             </div>
             <p>
-              <img
+              <img loading="lazy" decoding="async"
                 className="aimsImg"
                 src="assets/images/product/twisted.jpeg"
                 style={{ float: "left" }}
@@ -164,7 +164,7 @@ export default function page() {
             <br />
             <h4>FLAT YARN</h4>
             <p>
-              <img className="aimsImg" src="assets/images/product/flat.jpeg" />
+              <img loading="lazy" decoding="async" className="aimsImg" src="assets/images/product/flat.jpeg" />
               Flat yarns are simple, fully drawn yarns without any additional
               processing. They are commonly used in applications such as weft
               yarns in narrow webbings, various types of ropes, specialized

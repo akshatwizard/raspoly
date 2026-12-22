@@ -13,7 +13,7 @@ export default function page() {
               <div className="ppws-text-content">
                 {/* <h1>PP Woven Sacks</h1> */}
                 <p>
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="/assets/images/small/ppws.jpeg"
                     alt=""
                   />

@@ -43,7 +43,7 @@ export default function page() {
           </div>
 
           <div className="col-lg-5 col-md-6 col-12">
-            <img
+            <img loading="lazy" decoding="async"
               src="/assets/images/small/Geotextile.jpeg"
               alt=""
               className="w-100 rounded-3"

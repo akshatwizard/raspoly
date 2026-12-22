@@ -6,7 +6,7 @@ export default function FounderWords() {
       <div className="container founderBx">
         <div className="row">
           <div className="col-lg-4 text-center">
-            <img src="assets/images/banner/founder.png" alt="" />
+            <img loading="lazy" decoding="async" src="assets/images/banner/founder.png" alt="" />
           </div>
 
           <div className="col-lg-8 text-center">

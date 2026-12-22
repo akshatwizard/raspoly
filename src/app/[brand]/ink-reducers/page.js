@@ -11,7 +11,7 @@ export default function page() {
           <div className="col-12">
             <h4>Woven Sack Inks</h4>
             <p>
-              <img
+              <img loading="lazy" decoding="async"
                 src="/assets/images/small/color&pigment.jpeg"
                 alt=""
                 style={{
@@ -86,7 +86,7 @@ export default function page() {
             </p>
             <h4> Resistance Testing:</h4>
             <>
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://www.raspoly.com/wp-content/uploads/2018/11/color&pigment2.jpeg"
                 alt=""
                 style={{ width: "450px", float: "right", borderRadius: "15px" }}

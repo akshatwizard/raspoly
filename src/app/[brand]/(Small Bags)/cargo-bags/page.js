@@ -62,7 +62,7 @@ export default function page() {
             <p>Overall, cargo bags are valued for their durability, capacity, and versatility, making them suitable for a wide range of applications.</p>
           </div>
           <div className="col-lg-4 col-md-5 col-12">
-            <img
+            <img loading="lazy" decoding="async"
               src="/assets/images/small/cargo-bag.jpg"
               alt=""
               className="rounded-2"

@@ -26,11 +26,11 @@ export default function page() {
           </div>
           <div className="col-lg-4 d-flex mt-5 align-items-center justify-content-center">
             <div className="image-content d-flex align-items-center justify-content-center">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/assets/images/FIBC/oneloop.jpeg"
                 alt=""
               />
-              <img
+              <img loading="lazy" decoding="async"
                 src="/assets/images/FIBC/twoloop.jpeg"
                 alt=""
               />

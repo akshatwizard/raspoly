@@ -77,7 +77,7 @@ export default function page() {
             <p>Overall, shopping bags play a crucial role in the retail experience, combining practicality with style and sustainability.</p>
           </div>
           <div className="col-lg-4 col-md-5 col-12">
-            <img
+            <img loading="lazy" decoding="async"
               src="/assets/images/small/shopping.jpg"
               alt=""
               className="rounded-2"

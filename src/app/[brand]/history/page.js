@@ -26,7 +26,7 @@ export default function page() {
             <p>From then with every new day, we continue to add value in all the segments we operate, setting new milestones along the way.</p>
           </div>
           <div className="col-lg-4 col-md-5 col-12">
-            <img src="/assets/images/logo/logo_ras_website.png" alt="" />
+            <img loading="lazy" decoding="async" src="/assets/images/logo/logo_ras_website.png" alt="" />
           </div>
         </div>
       </div>

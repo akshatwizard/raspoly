@@ -1,5 +1,6 @@
 "use client";
 import React, { useState } from "react";
+import Link from "next/link";
 
 export default function Slider() {
   // Final slide order (client change list, Dec 2026).
@@ -75,7 +76,7 @@ export default function Slider() {
                   className={`carousel-item ${index === 0 ? "active" : ""}`}
                   data-bs-interval="2500"
                 >
-                  <div className="swiper-slide animation-style-02">
+                  <div className={`swiper-slide animation-style-02${slides[index].logo ? " slide--logo" : ""}`}>
                     <div className="slide-inner style-2">
                       <div className="slide-content text-black">
                         <h2 className="title hide">
@@ -103,6 +104,15 @@ export default function Slider() {
                         <p className="short-desc">
                           {expanded[index] ? text : truncateText(text, 100)}
                         </p>
+                        {/* phones only (see mobile.css) */}
+                        <div className="slide-cta">
+                          <Link href="/products" className="slide-cta__btn slide-cta__btn--solid">
+                            View Products
+                          </Link>
+                          <Link href="/contact" className="slide-cta__btn">
+                            Get a Quote
+                          </Link>
+                        </div>
                       </div>
                       <div className="slide-img">
                         <img
@@ -124,6 +134,21 @@ export default function Slider() {
                     </div>
                   </div>
                 </div>
+              ))}
+            </div>
+
+            {/* Dots (phones only) */}
+            <div className="carousel-indicators slider-dots">
+              {texts.map((_, i) => (
+                <button
+                  key={i}
+                  type="button"
+                  data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide-to={i}
+                  className={i === 0 ? "active" : ""}
+                  aria-current={i === 0 ? "true" : undefined}
+                  aria-label={`Slide ${i + 1}`}
+                ></button>
               ))}
             </div>
 

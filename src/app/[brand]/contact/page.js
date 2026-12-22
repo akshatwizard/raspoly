@@ -20,6 +20,8 @@ export default function page() {
                       <input
                         className="form-control"
                         type="text"
+                        name="name"
+                        autoComplete="name"
                         placeholder="Name"
                         id="name"
                       />
@@ -30,6 +32,9 @@ export default function page() {
                       <input
                         className="form-control"
                         type="email"
+                        name="email"
+                        autoComplete="email"
+                        inputMode="email"
                         placeholder="Email"
                         id="email"
                       />
@@ -40,6 +45,7 @@ export default function page() {
                       <textarea
                         className="form-control"
                         placeholder="Message"
+                        name="message"
                         id="message"
                       ></textarea>
 
@@ -50,7 +56,7 @@ export default function page() {
                       />
                     </form>
                   </div>
-                  <img
+                  <img loading="lazy" decoding="async"
                     className="contact-bg d-none d-lg-block"
                     src="https://codewithshabbir.github.io/Positivus/assets/images/contact-bg.png"
                     alt="Contact Background"
@@ -67,19 +73,43 @@ export default function page() {
               INDIA
             </p>
             <p style={{ margin: "0" }}>
-              <span style={{ fontWeight: "700" }}>Email:-</span> sales@raspoly.com
+              <span style={{ fontWeight: "700" }}>Email:-</span>{" "}
+              <a href="mailto:sales@raspoly.com">sales@raspoly.com</a>
             </p>
             <p style={{ margin: "0" }}>
-              <span style={{ fontWeight: "700" }}>Phone/Whatsapp:-</span> +91
-              92369 92823
+              <span style={{ fontWeight: "700" }}>Phone/Whatsapp:-</span>{" "}
+              <a href="tel:+919236992823">+91 92369 92823</a>
             </p>
             <p style={{ margin: "0" }}>
-              <span style={{ fontWeight: "700" }}>Tel:-</span> 0542-2205200
+              <span style={{ fontWeight: "700" }}>Tel:-</span>{" "}
+              <a href="tel:+915422205200">0542-2205200</a>
             </p>
             <p style={{ margin: "0" }}>
               <span style={{ fontWeight: "700" }}>Works:-</span> D-4, Industrial
               Area, Ramnagar Chanduali – 221110, UP, INDIA
             </p>
+            <div className="contact-actions">
+              <a href="tel:+919236992823" className="contact-actions__btn contact-actions__btn--solid">
+                Call us
+              </a>
+              <a
+                href="https://wa.me/919236992823"
+                className="contact-actions__btn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Vinayak+Plaza+Maldahiya+Crossing+Varanasi"
+                className="contact-actions__btn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open office in Maps
+              </a>
+            </div>
+            <p className="contact-note">We reply within one business day.</p>
           </div>
         </div>
       </div>

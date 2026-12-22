@@ -19,7 +19,7 @@ export default function page() {
             </p>
           </div>
           <div className="col-lg-4 col-md-7  col-12 mt-5">
-            <img src="/assets/images/small/Block-Bottom-bags-1.jpg" alt="" />
+            <img loading="lazy" decoding="async" src="/assets/images/small/Block-Bottom-bags-1.jpg" alt="" />
           </div>
         </div>
       </div>

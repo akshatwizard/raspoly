@@ -8,7 +8,7 @@ export default function page() {
           <div className="col-12">
             <h1>WEBBINGS</h1>
             <p>
-              <img
+              <img loading="lazy" decoding="async"
                 src="assets/images/banner/multi.jpeg"
                 alt=""
                 style={{ width: "550px", float: "right", borderRadius: "15px" }}

@@ -11,7 +11,7 @@ export default function page() {
           <div className="row p-4 bg-light rounded-4">
             <div className="col-lg-12 col-md-12 col-12">
               <p>
-                <img
+                <img loading="lazy" decoding="async"
                   src="assets/images/pp.webp"
                   alt=""
                   style={{

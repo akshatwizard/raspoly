@@ -11,7 +11,7 @@ export default function pondlinear() {
           <div className="col-lg-12">
             {/* <h1>What is HDPE Pond Liner?</h1> */}
             <p>
-              <img
+              <img loading="lazy" decoding="async"
                 src="/assets/images/small/pondliners.jpeg"
                 alt=""
                 style={{ width: "400px", float: "right" }}

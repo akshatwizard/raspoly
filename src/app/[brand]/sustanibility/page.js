@@ -9,7 +9,7 @@ export default function page() {
         </div>
         <div className="row row-gap-4 bg-light p-4 rounded-4">
           <div className="col-lg-4 col-md-5 col-12">
-            <img
+            <img loading="lazy" decoding="async"
               src="/assets/images/about/sustanibility.jpeg"
               alt=""
               className="rounded-3"
@@ -50,7 +50,7 @@ export default function page() {
             </p>
           </div>
           <div className="col-lg-4 col-md-6 col-12">
-            <img
+            <img loading="lazy" decoding="async"
               src="/assets/images/about/solar.jpeg"
               alt=""
               className="rounded"
@@ -60,7 +60,7 @@ export default function page() {
 
         <div className="row mt-5 row-gap-3 msterbatchRow  bg-light p-4 rounded-4">
           <div className="col-lg-5 col-md-6 col-12">
-            <img
+            <img loading="lazy" decoding="async"
               src="/assets/images/about/rain-water.jpeg"
               alt=""
               className="rounded"
@@ -97,7 +97,7 @@ export default function page() {
             </p>
           </div>
           <div className="col-lg-4 col-md-6 col-12">
-            <img
+            <img loading="lazy" decoding="async"
               src="/assets/images/about/eco.jpeg"
               alt=""
               className="rounded"
@@ -114,7 +114,7 @@ export default function page() {
               className="img-social"
               style={{ height: "220px", float: "left", margin:"0 15px 15px 0" }}
             >
-              <img
+              <img loading="lazy" decoding="async"
                 src="/assets/images/brand/social.jpeg"
                 style={{
                   display: "block",

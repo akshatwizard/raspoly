@@ -169,7 +169,7 @@ export default function page({ params }) {
         <div className="container">
           <div className="row align-items-center row-gap-4 bg-light p-4 p-lg-5 rounded-4">
             <div className="col-lg-7 col-12">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/assets/images/logo/replast-logo.png"
                 alt="Replast"
                 width="490"
@@ -237,7 +237,7 @@ export default function page({ params }) {
               </p>
             </div>
             <div className="col-lg-5 col-12 text-center">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/assets/images/recycled-pp-bag.webp"
                 alt="Black 100% recycled polypropylene bulk bag, AENOR certified"
                 className="w-100 rounded-4"

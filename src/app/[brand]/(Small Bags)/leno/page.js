@@ -28,7 +28,7 @@ export default function page() {
             </ol>
           </div>
           <div className="col-lg-4 col-md-6 col-12">
-            <img src="/assets/images/small/leno.jpeg" alt="" />
+            <img loading="lazy" decoding="async" src="/assets/images/small/leno.jpeg" alt="" />
           </div>
           <div className="col-lg-8 col-md-6 col-12">
             <h4>PP Leno Bags: Applications</h4>
@@ -44,7 +44,7 @@ export default function page() {
             </ol>
           </div>
           <div className="col-lg-4 col-md-6 col-12">
-            <img
+            <img loading="lazy" decoding="async"
               className="mt-5"
               src="/assets/images/small/leno2.jpeg"
               alt=""

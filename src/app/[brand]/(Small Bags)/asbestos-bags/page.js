@@ -58,7 +58,7 @@ export default function page() {
             </p>
           </div>
           <div className="col-lg-4 col-md-5 col-12">
-            <img
+            <img loading="lazy" decoding="async"
               src="/assets/images/small/asbestos-bag.jpg"
               alt="Asbestos Bag"
               className="rounded-2"

@@ -11,7 +11,7 @@ export default function page() {
           <div className="col-lg-12">
             {/* <h1>Pinch Bottom Bags</h1> */}
             <p>
-              <img
+              <img loading="lazy" decoding="async"
                 src="/assets/images/small/pinch.jpeg"
                 alt=""
                 style={{ width: "400px", float: "right" }}

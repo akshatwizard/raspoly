@@ -62,7 +62,7 @@ export default function page() {
             <p>Overall, insect repellent bags are a valuable tool for anyone who spends time outdoors or needs to store items long-term, combining functionality with protective features to keep insects at bay.</p>
           </div>
           <div className="col-lg-4 col-md-5 col-12">
-            <img
+            <img loading="lazy" decoding="async"
               src="/assets/images/small/insectrepellant.jpeg"
               alt="Insect Repellent Bag"
               className="rounded-2"

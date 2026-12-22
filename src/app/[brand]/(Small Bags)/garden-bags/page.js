@@ -65,7 +65,7 @@ export default function page() {
             <p>Overall, garden bags are practical and essential accessories for both amateur and professional gardeners, helping to streamline gardening activities and keep supplies organized.</p>
           </div>
           <div className="col-lg-4 col-md-5 col-12">
-            <img
+            <img loading="lazy" decoding="async"
               src="/assets/images/small/garden-bag-new.webp"
               alt="Green woven polypropylene garden bag"
               className="rounded-2"

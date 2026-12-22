@@ -8,7 +8,7 @@ export default function Card() {
         <div className="row">
           <div className="col-lg-6 col-md-6 col-sm-12 mb-2 mt-1">
             <div className="detsCard">
-              <img src="assets/images/banner/engineer.jpg" alt="" />
+              <img loading="lazy" decoding="async" src="assets/images/banner/engineer.jpg" alt="" />
               <h1>Industries</h1>
               <Link href="/industry">
                 <button className="Cardbtn">Choose your industry</button>
@@ -18,7 +18,7 @@ export default function Card() {
 
           <div className="col-lg-6 col-md-6 col-sm-12 mb-2 mt-1">
             <div className="detsCard">
-              <img src="assets/images/banner/products.jpg" alt="" />
+              <img loading="lazy" decoding="async" src="assets/images/banner/products.jpg" alt="" />
               <h1>Products</h1>
               <Link href="/products">
                 <button className="Cardbtn">Choose our Product</button>

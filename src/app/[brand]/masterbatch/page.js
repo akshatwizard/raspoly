@@ -13,7 +13,7 @@ export default function page() {
               <div className="col-lg-12">
                 <h1>Masterbatch</h1>
                 <p>
-                  <img
+                  <img loading="lazy" decoding="async"
                     src="assets/images/banner/masterbatch.webp"
                     alt=""
                     style={{
@@ -40,7 +40,7 @@ export default function page() {
 
             <div className="row msterbatchRow">
               <div className="col-lg-4 col-md-6 col-12 mb-5 d-flex align-items-center justify-content-center">
-                <img src="/assets/images/small/color.jpeg" className="w-100" />
+                <img loading="lazy" decoding="async" src="/assets/images/small/color.jpeg" className="w-100" />
               </div>
               <div className="col-lg-8 col-md-6 col-12">
                 <h3>Color Masterbatch</h3>
@@ -66,7 +66,7 @@ export default function page() {
                 </p>
               </div>
               <div className="col-lg-4 col-md-6 col-12 d-flex align-items-center justify-content-center">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/assets/images/small/uv.jpeg"
                   alt=""
                   className="w-100"
@@ -76,7 +76,7 @@ export default function page() {
 
             <div className="row msterbatchRow ">
               <div className="col-lg-4 col-md-6 col-12 mb-5 d-flex align-items-center justify-content-center">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/assets/images/small/calcium.jpeg"
                   className="w-100"
                 />

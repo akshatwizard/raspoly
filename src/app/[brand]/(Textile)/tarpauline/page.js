@@ -29,7 +29,7 @@ export default function page() {
             </ol>
           </div>
           <div className="col-lg-4 col-md-6 col-12">
-            <img
+            <img loading="lazy" decoding="async"
               src="/assets/images/small/trampauline.jpeg"
               alt=""
               className="rounded-2"

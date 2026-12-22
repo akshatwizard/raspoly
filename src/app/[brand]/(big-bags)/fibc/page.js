@@ -1,4 +1,5 @@
 import React from "react";
+import ReadMore from "@/components/ReadMore/ReadMore";
 
 export default function page() {
   return (
@@ -39,13 +40,13 @@ export default function page() {
                 </div>
                 <div className="col-lg-5 col-md-4 col-12 d-flex align-items-center">
                   <div className="image-content">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src="/assets/images/FIBC/01.jpg"
                       alt=""
                     />
                   </div>
                 </div>
-                <div className="col-12">
+                <ReadMore className="col-12">
                   <h2>What Are FIBC Bags Made Of ?</h2>
                   <p>
                     Manufacturers can use a variety of materials to produce bulk
@@ -65,9 +66,7 @@ export default function page() {
                     are what make FIBC bags beneficial and increasingly popular
                     in the supply chain.
                   </p>
-                </div>
 
-                <div className="col-12">
                   <h3>What are the benefits of FIBC ?</h3>
                   <ol type="1">
                     <li>Worker Safety</li>
@@ -79,9 +78,7 @@ export default function page() {
                     <li>Improved transport and Handling</li>
                     <li>Versatility</li>
                   </ol>
-                </div>
 
-                <div className="col-12">
                   <h4>Areas where FIBC is most frequently used ?</h4>
                   <ol type="1">
                     <li>Agriculture</li>
@@ -101,7 +98,7 @@ export default function page() {
                     They are used for the transport and storage of all types of
                     loose or granulated materials.
                   </p>
-                </div>
+                </ReadMore>
                 <div className="col-12 mt-1">
                   <h4>
                     FIBC bags come with various Filling/Discharge/Loop options.

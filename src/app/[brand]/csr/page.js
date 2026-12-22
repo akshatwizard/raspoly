@@ -42,7 +42,7 @@ export default function page() {
                 </p>
               </div>
               <div className="col-lg-6 col-md-6 col-12">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/assets/images/about/csr.jpg"
                   alt=""
                   className="rounded-4 mb-4"
@@ -51,7 +51,7 @@ export default function page() {
             </div>
             <div className="row row-gap-3 mt-4">
               <div className="col-lg-6 col-md-6 col-12">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/assets/images/about/oxygen.jpg"
                   alt=""
                   className="rounded-4"
@@ -103,7 +103,7 @@ export default function page() {
                 <h4 className="text-center">
                   Ekal Shiksha Abhiyan- empowerment through education
                 </h4>
-                <img
+                <img loading="lazy" decoding="async"
                   src="assets/images/ekal.jpeg"
                   alt=""
                   style={{
@@ -161,7 +161,7 @@ export default function page() {
               </div>
 
               <div className="col-lg-5 col-md-4 col-12">
-                <img
+                <img loading="lazy" decoding="async"
                   src="assets/images/lib.jpeg"
                   alt=""
                   style={{
@@ -225,7 +225,7 @@ export default function page() {
                 </p>
               </div>
               <div className="col-lg-4 col-md-5 col-12">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/assets/images/little.png"
                   alt=""
                   style={{ mixBlendMode: "multiply" }}
@@ -234,7 +234,7 @@ export default function page() {
             </div>
             <div className="row row-gap-3 mt-5 bg-light p-4 rounded-4">
               <div className="col-12">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/assets/images/about/student.png"
                   alt=""
                   className="rounded-3"
@@ -275,7 +275,7 @@ export default function page() {
                 </p>
               </div>
               <div className="col-lg-4 col-md-5 col-12">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/assets/images/about/csr-img.jpeg"
                   alt=""
                   className="rounded-2"

@@ -11,7 +11,7 @@ export default function Products() {
           </div>
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg text-center">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://www.raspoly.com/wp-content/uploads/2018/11/1-1024x635.jpg"
                 alt=""
               />
@@ -21,7 +21,7 @@ export default function Products() {
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://www.raspoly.com/image/PP-Woven-Bags.jpg"
                 alt=""
               />
@@ -33,7 +33,7 @@ export default function Products() {
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://www.raspoly.com/image/BOPP-Bags.jpg"
                 alt=""
               />
@@ -45,21 +45,21 @@ export default function Products() {
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img src="	https://www.raspoly.com/wp-content/uploads/2019/02/Block-Bottom-bags-1.jpg" alt="" />
+              <img loading="lazy" decoding="async" src="	https://www.raspoly.com/wp-content/uploads/2019/02/Block-Bottom-bags-1.jpg" alt="" />
               <Link href='adstar'><h4>AD Star Block Bottoms</h4></Link>
             </div>
           </div>
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img src="https://www.raspoly.com/image/Multi-Filament-Yarn.jpg" alt="" />
+              <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/Multi-Filament-Yarn.jpg" alt="" />
               <Link href='multifilament-yarn'><h4>Multifilament Yarns and threads</h4></Link>
             </div>
           </div>
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img src="https://www.raspoly.com/image/geo.png" alt="" />
+              <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/geo.png" alt="" />
               <Link href='geotextiles'><h4>Geotextiles</h4></Link>
             </div>
           </div>
@@ -67,7 +67,7 @@ export default function Products() {
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img src="https://www.raspoly.com/image/tarpaulins.png" alt="" />
+              <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/tarpaulins.png" alt="" />
               <Link href='tarpauline'><h4>Tarpaulins and Lumber wraps</h4></Link>
             </div>
           </div>
@@ -75,7 +75,7 @@ export default function Products() {
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img src="https://www.raspoly.com/image/leno.png" alt="" />
+              <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/leno.png" alt="" />
               <Link href='leon'><h4>Leno bags</h4></Link>
             </div>
           </div>
@@ -83,7 +83,7 @@ export default function Products() {
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img src="https://www.raspoly.com/image/color.png" alt="" />
+              <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/color.png" alt="" />
               <Link href='ink-reducers'><h4>Colour and Pigments</h4></Link>
             </div>
           </div>
@@ -91,7 +91,7 @@ export default function Products() {
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img src="https://www.raspoly.com/image/Masterbatches.jpg" alt="" />
+              <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/Masterbatches.jpg" alt="" />
               <Link href='masterbatch'><h4>Masterbatches</h4></Link>
             </div>
           </div>

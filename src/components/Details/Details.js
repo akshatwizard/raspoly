@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 
 export default function Details() {
   return (
@@ -17,6 +18,9 @@ export default function Details() {
                 development. Our commitment to quality and customer service has
                 been key to our success throughout the years.
               </p>
+              <Link href="/about-us" className="detail-more">
+                Read our story
+              </Link>
             </div>
           </div>
         </div>

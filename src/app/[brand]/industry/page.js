@@ -10,7 +10,7 @@ export default function Industry() {
           </div>
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://www.raspoly.com/image/Agriculture-home.jpg"
                 alt=""
               />
@@ -27,7 +27,7 @@ export default function Industry() {
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://www.raspoly.com/image/Construction-home.jpg"
                 alt=""
               />
@@ -42,7 +42,7 @@ export default function Industry() {
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://www.raspoly.com/image/Packaging-home.jpg"
                 alt=""
               />
@@ -53,7 +53,7 @@ export default function Industry() {
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img src="https://www.raspoly.com/image/manufacture.png" alt="" />
+              <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/manufacture.png" alt="" />
               <h4>Manufacturing</h4>
               <p>Cement industries, Fertilizers, Petrochemicals.</p>
             </div>
@@ -61,7 +61,7 @@ export default function Industry() {
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img src="	https://www.raspoly.com/image/logistics.png" alt="" />
+              <img loading="lazy" decoding="async" src="	https://www.raspoly.com/image/logistics.png" alt="" />
               <h4>Logistics</h4>
               <p>For safe and protected transportation of goods.</p>
             </div>
@@ -69,7 +69,7 @@ export default function Industry() {
 
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
-              <img src="https://www.raspoly.com/image/pet.png" alt="" />
+              <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/pet.png" alt="" />
               <h4>PET Foods</h4>
               <p>Providing protection from oxygen, moisture, and pests.</p>
             </div>

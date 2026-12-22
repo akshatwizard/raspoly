@@ -1,4 +1,5 @@
 import React from "react";
+import ReadMore from "@/components/ReadMore/ReadMore";
 
 export default function page() {
   return (
@@ -9,7 +10,7 @@ export default function page() {
             <h2 className="section-title mb-3">We at raspoly</h2>
           </div>
           <div className="row">
-            <div className="col-lg-12 col-md-12 col-12">
+            <ReadMore className="col-lg-12 col-md-12 col-12" height={300}>
               <p>
                 Shri Ramesh Chaudhary, our founder, began the journey of the RAS
                 Group in 1983 with a single stitching machine for making jute
@@ -65,7 +66,7 @@ export default function page() {
                   giving us the opportunity to do so."
                 </strong>
               </p>
-            </div>
+            </ReadMore>
           </div>
         </div>
       </section>
@@ -76,7 +77,7 @@ export default function page() {
             <div className="col-lg-3 col-md-3"></div>
             
             <div className="col-lg-6 col-md-6 col-12">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/assets/images/about/5.jpg"
                 alt=""
                 className="rounded"

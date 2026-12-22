@@ -30,7 +30,7 @@ export default function Page({ params }) {
 
         <div className="row row-gap-4">
           <div className="col-lg-4 col-md-5 col-12 order-md-2">
-            <img
+            <img loading="lazy" decoding="async"
               src="/assets/images/ppwr-compliance-bags.webp"
               alt="Black woven polypropylene bag with green handles and a Reduce, Reuse, Recycle mark"
               className="w-100 rounded-4"

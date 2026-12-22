@@ -18,7 +18,7 @@ export default function page() {
           <div className="row">
             <div className="col-lg-12 col-md-12 col-12">
               <p>
-                <img
+                <img loading="lazy" decoding="async"
                   src="assets/images/bio.avif"
                   alt=""
                   style={{

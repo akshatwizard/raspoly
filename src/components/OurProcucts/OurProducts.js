@@ -40,44 +40,44 @@ export default function OurProducts() {
               dotListClass="custom-dot-list-style"
             >
               <div className="slider text-center" >
-                <img src="https://www.raspoly.com/wp-content/uploads/2018/11/1-1024x635.jpg" alt="movie" />
+                <img loading="lazy" decoding="async" src="https://www.raspoly.com/wp-content/uploads/2018/11/1-1024x635.jpg" alt="movie" />
                 <h5 className="mt-2">FIBC Bags</h5>
               </div>
               <div className="slider text-center" >
-                <img src="https://www.raspoly.com/image/PP-Woven-Bags.jpg" alt="movie" />
+                <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/PP-Woven-Bags.jpg" alt="movie" />
                 <h5 className="mt-2">PP Woven Bags & Dunnage</h5>
               </div>
               <div className="slider text-center" >
-                <img src="https://www.raspoly.com/image/BOPP-Bags.jpg" alt="movie" />
+                <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/BOPP-Bags.jpg" alt="movie" />
                 <h5 className="mt-2">BOPP, PET Food and Shopping</h5>
               </div>
               <div className="slider text-center" >
-                <img src="https://www.raspoly.com/wp-content/uploads/2019/02/Block-Bottom-bags-1.jpg" alt="movie" />
+                <img loading="lazy" decoding="async" src="https://www.raspoly.com/wp-content/uploads/2019/02/Block-Bottom-bags-1.jpg" alt="movie" />
                 <h5 className="mt-2">AD Star Block Bottoms</h5>
               </div>
 
               <div className="slider text-center" >
-                <img src="https://www.raspoly.com/image/Multi-Filament-Yarn.jpg" alt="movie" />
+                <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/Multi-Filament-Yarn.jpg" alt="movie" />
                 <h5 className="mt-2">Multifilament Yarns and threads</h5>
               </div>
               <div className="slider text-center" >
-                <img src="https://www.raspoly.com/image/geo.png" alt="movie" />
+                <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/geo.png" alt="movie" />
                 <h5 className="mt-2">Geotextiles</h5>
               </div>
               <div className="slider text-center" >
-                <img src="https://www.raspoly.com/image/tarpaulins.png" alt="movie" />
+                <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/tarpaulins.png" alt="movie" />
                 <h5 className="mt-2">Tarpaulins and Lumber wraps</h5>
               </div>
               <div className="slider text-center" >
-                <img src="https://www.raspoly.com/image/leno.png" alt="movie" />
+                <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/leno.png" alt="movie" />
                 <h5 className="mt-2">Leno bags</h5>
               </div>
               <div className="slider text-center" >
-                <img src="https://www.raspoly.com/image/color.png" alt="movie" />
+                <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/color.png" alt="movie" />
                 <h5 className="mt-2">Colour and Pigments</h5>
               </div>
               <div className="slider text-center" >
-                <img src="https://www.raspoly.com/image/Masterbatches.jpg" alt="movie" />
+                <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/Masterbatches.jpg" alt="movie" />
                 <h5 className="mt-2">Masterbatches</h5>
               </div>
             </Carousel>

@@ -86,7 +86,7 @@ export default function Footer({ brand = DEFAULT_BRAND }) {
                         <a href="mailto:sales@raspoly.com">Email:- sales@raspoly.com</a>
                       </li>
                       <li className="d-flex align-items-center">
-                        <img
+                        <img loading="lazy" decoding="async"
                           src="/assets/images/pin.png"
                           alt=""
                           style={{
@@ -122,7 +122,7 @@ export default function Footer({ brand = DEFAULT_BRAND }) {
             <div className="cpl-lg-12 d-flex justify-content-center">
               <Link href="/" className="header-logo justify-content-center">
                 {brand.logo && (
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={brand.logo}
                     className="logoImage"
                     alt={`${brand.name} logo`}
