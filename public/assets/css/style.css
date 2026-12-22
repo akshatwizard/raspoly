@@ -7591,3 +7591,18 @@ input[type="radio"] {
   .pw-final { padding: 20px 16px; margin-top: 34px; }
   .pw .pw-final h2 { font-size: 22px; }
 }
+
+/* Main menu: keep every item on one line; shrink type and gaps on narrower desktops */
+@media (min-width: 992px) {
+  .main-nav > ul { flex-wrap: nowrap; }
+  .main-nav > ul > li { flex: 0 0 auto; }
+  .main-nav > ul > li > a { white-space: nowrap; }
+}
+@media (min-width: 1200px) and (max-width: 1499px) {
+  .main-nav > ul { gap: 18px; }
+  .main-nav > ul > li > a { font-size: 13px; }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .main-nav > ul { gap: 10px; }
+  .main-nav > ul > li > a { font-size: 11.5px; }
+}
