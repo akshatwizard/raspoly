@@ -83,7 +83,7 @@ export default function Footer({ brand = DEFAULT_BRAND }) {
                   <div class="address">
                     <ul>
                       <li className="mb-0">
-                        <a href="#">Email:- sales@raspoly.com</a>
+                        <a href="mailto:sales@raspoly.com">Email:- sales@raspoly.com</a>
                       </li>
                       <li className="d-flex align-items-center">
                         <img
@@ -101,13 +101,13 @@ export default function Footer({ brand = DEFAULT_BRAND }) {
                         </p>
                       </li>
                       <li>
-                        <i class="fa fa-phone fs-3 mx-2"></i> +91 92369 92823
+                        <a href="tel:+919236992823" className="footer-tel"><i class="fa fa-phone fs-3 mx-2"></i> +91 92369 92823</a>
                       </li>
                       <li>
-                        <i class="fa fa-whatsapp fs-3 mx-2"></i> +91 92369 92823
+                        <a href="https://wa.me/919236992823" className="footer-tel"><i class="fa fa-whatsapp fs-3 mx-2"></i> +91 92369 92823</a>
                       </li>
                       <li>
-                        <i class="fa fa-tty fs-3 mx-2"></i> +91 542 - 2205200
+                        <a href="tel:+915422205200" className="footer-tel"><i class="fa fa-tty fs-3 mx-2"></i> +91 542 - 2205200</a>
                       </li>
                     </ul>
                   </div>
@@ -200,7 +200,7 @@ export default function Footer({ brand = DEFAULT_BRAND }) {
                     © {new Date().getFullYear()} {brand.legalName} Made with &nbsp;
                     <i class="fa fa-heart text-danger"></i> &nbsp; by  &nbsp;
                     <a
-                      href=" https://www.wizards.co.in"
+                      href="https://www.wizards.co.in"
                       rel="noopener"
                       target="_blank"
                     >

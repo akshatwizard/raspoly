@@ -472,3 +472,151 @@
   .rstep__no { width: 38px; height: 38px; font-size: 15px; top: 10px; left: 10px; }
   .rstep__text { font-size: 15px; line-height: 1.7; }
 }
+
+/* ---- Footer phone links: look exactly like the plain text did (all screens) ---- */
+.footer-contact-info .address a.footer-tel {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---- Sticky Call / WhatsApp / Quote bar: phones only ---- */
+.mcta {
+  display: none;
+}
+@media (max-width: 767.98px) {
+  .mcta {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr 1.25fr;
+    gap: 8px;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 900;
+    padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+    background: #fff;
+    box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.15);
+  }
+  .mcta__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 46px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1;
+    color: #fff;
+    text-decoration: none;
+  }
+  .mcta__btn i {
+    font-size: 18px;
+  }
+  .mcta__btn--call {
+    background: #233382;
+  }
+  .mcta__btn--wa {
+    background: #1f9d55;
+  }
+  .mcta__btn--quote {
+    background: #df414b;
+  }
+  /* keep the footer clear of the bar */
+  .footer-area {
+    padding-bottom: 66px;
+  }
+  /* hide the bar while the menu drawer is open */
+  body:has(.mnav.is-open) .mcta,
+  body:has(.mnav--open) .mcta {
+    display: none;
+  }
+
+  /* --- card titles: readable contrast (was light green on light grey) --- */
+  .indImg h4,
+  .indImg h4 a {
+    color: #233382;
+    font-size: 19px;
+    line-height: 1.3;
+  }
+  .indImg {
+    padding: 14px;
+  }
+  .indImg img {
+    margin-bottom: 10px;
+  }
+
+  /* --- home stats: 2 x 2 grid instead of four tall rows ----------------- */
+  .expContainer {
+    padding-top: 28px !important;
+    padding-bottom: 28px !important;
+    margin-top: 24px !important;
+  }
+  .expContainer .row {
+    --bs-gutter-x: 0;
+    row-gap: 0 !important;
+  }
+  .expContainer .contentBox {
+    flex: 0 0 50%;
+    width: 50%;
+    max-width: 50%;
+    margin: 0 !important;
+    padding: 16px 8px;
+    border-top: 0;
+    border-right: 2px dashed #233382;
+    border-bottom: 2px dashed #233382;
+  }
+  .expContainer .contentBox:nth-child(2n) {
+    border-right: 0;
+  }
+  .expContainer .contentBox:nth-last-child(-n + 2) {
+    border-bottom: 0;
+  }
+  .expContainer .contentBox h1,
+  .contentBox h1 {
+    font-size: 44px !important;
+    line-height: 1.1;
+    margin-bottom: 6px;
+  }
+  .expContainer .contentBox p,
+  .contentBox p {
+    font-size: 14px !important;
+    line-height: 1.35;
+  }
+
+  /* --- header tagline: legible size ------------------------------------ */
+  .logoName {
+    line-height: 1.25;
+  }
+  .logoName span {
+    font-size: 11px;
+  }
+  .logoName .line {
+    display: none;
+  }
+  .company-name p.logoName {
+    line-height: 1.25;
+  }
+  .company-name p.logoName span {
+    font-size: 11px;
+  }
+
+  /* --- footer: comfortable tap targets, readable copyright -------------- */
+  .footer-widget-list-item > li {
+    padding-bottom: 0 !important;
+  }
+  .footer-widget-list-item > li a {
+    display: block;
+    padding: 11px 0;
+    min-height: 44px;
+  }
+  .footer-contact-info .address li a {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 0;
+    min-height: 44px;
+  }
+  .copyright * {
+    color: #4a6a45;
+  }
+}
