@@ -24,6 +24,8 @@ export function generateMetadata({ params }) {
 
 export default function RootLayout({ children, params }) {
   const brand = getBrand(params);
+  // Cache-buster: new value on every deploy (see next.config).
+  const v = process.env.ASSET_VERSION;
 
   return (
     <html lang="en">
@@ -49,8 +51,8 @@ export default function RootLayout({ children, params }) {
         <link rel="stylesheet" href="/assets/css/nice-select.css" />
         <link rel="stylesheet" href="/assets/css/magnific-popup.min.css" />
         <link rel="stylesheet" href="/assets/css/ion.rangeSlider.min.css" />
-        <link rel="stylesheet" href="/assets/css/style.css" />
-        <link rel="stylesheet" href="/assets/css/mobile.css" />
+        <link rel="stylesheet" href={`/assets/css/style.css?v=${v}`} />
+        <link rel="stylesheet" href={`/assets/css/mobile.css?v=${v}`} />
       </head>
       <body>
         <ReactLenis root>
@@ -77,7 +79,7 @@ export default function RootLayout({ children, params }) {
         <script src="/assets/js/plugins/ion.rangeSlider.min.js"></script>
         <script src="/assets/js/plugins/mailchimp-ajax.js"></script>
         <script src="/assets/js/plugins/jquery.counterup.js"></script>
-        <script src="/assets/js/main.js"></script>
+        <script src={`/assets/js/main.js?v=${v}`}></script>
         <script src="https://cdn.lordicon.com/lordicon.js" async></script>
       </body>
     </html>

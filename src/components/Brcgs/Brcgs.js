@@ -19,7 +19,7 @@ export default function Brcgs() {
         <div className="brcgs-grid">
           <figure className="brcgs-media">
             <img
-              src="/assets/images/about/brcgs-facility.webp"
+              src="/assets/images/about/brcgs-facility-v2.webp"
               alt="Upcoming BRCGS facility — hygienic FIBC unit for food and pharmaceutical packaging"
               width="1600"
               height="866"
