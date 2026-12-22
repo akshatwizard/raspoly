@@ -49,13 +49,15 @@ export default function Brcgs() {
               ))}
             </ul>
 
-            <div className="brcgs-note">
-              <strong>Under development.</strong> With these measures, we aim
-              to meet the requirements of the BRCGS Global Standard for
-              Packaging Materials and further strengthen our commitment to
-              product safety and quality.
-            </div>
           </div>
+        </div>
+        <div className="brcgs-strip">
+          <span className="brcgs-strip__tag">Under development</span>
+          <p>
+            With these measures, we aim to meet the requirements of the BRCGS
+            Global Standard for Packaging Materials and further strengthen our
+            commitment to product safety and quality.
+          </p>
         </div>
       </div>
     </section>

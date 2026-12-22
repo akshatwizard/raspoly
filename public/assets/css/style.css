@@ -7230,14 +7230,15 @@ input[type="radio"] {
 .brcgs-media { margin: 0; border-radius: 18px; overflow: hidden; box-shadow: 0 14px 40px rgba(35, 51, 130, .18); }
 .brcgs-media img { display: block; width: 100%; height: auto; }
 .brcgs-eyebrow { margin: 0 0 14px; font-size: 14px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #2e7d32; }
-.brcgs-text { margin: 0 0 20px; font-size: 18px; line-height: 1.55; color: #2b2b2b; }
+.brcgs-text { margin: 0 0 22px; font-size: 18px; line-height: 1.55; color: #2b2b2b; }
 .brcgs-text strong { color: #233382; }
-.brcgs-points { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 10px; }
-.brcgs-points li { display: flex; align-items: center; gap: 12px; background: #f4f6fb; border: 1px solid #dfe4f3; border-radius: 12px; padding: 10px 14px; }
+.brcgs-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.brcgs-points li { display: flex; align-items: center; gap: 12px; background: #f4f6fb; border: 1px solid #dfe4f3; border-radius: 12px; padding: 12px 14px; }
 .brcgs-icon { flex: 0 0 42px; height: 42px; border-radius: 50%; background: #233382; color: #fff; display: flex; align-items: center; justify-content: center; }
 .brcgs-point-title { font-weight: 700; letter-spacing: .8px; text-transform: uppercase; font-size: 14px; color: #233382; }
-.brcgs-note { border-left: 4px solid #233382; background: #eef1fb; border-radius: 0 12px 12px 0; padding: 14px 18px; font-size: 15px; line-height: 1.6; color: #333; }
-.brcgs-note strong { color: #233382; }
+.brcgs-strip { margin-top: 30px; display: flex; align-items: center; gap: 22px; background: linear-gradient(90deg, #1b2a6b, #233382 60%, #2f46b0); color: #fff; border-radius: 14px; padding: 22px 32px; }
+.brcgs-strip p { margin: 0; font-size: 17px; line-height: 1.55; }
+.brcgs-strip__tag { flex: 0 0 auto; background: #ffd666; color: #1b2a6b; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; font-size: 13px; padding: 8px 16px; border-radius: 30px; }
 @media (max-width: 991.98px) {
   .brcgs-grid { grid-template-columns: 1fr; gap: 26px; }
 }

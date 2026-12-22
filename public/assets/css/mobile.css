@@ -432,7 +432,8 @@
   .brcgs-media { border-radius: 12px; }
   .brcgs-text { font-size: 16px; }
   .brcgs-points li { padding: 10px 12px; }
-  .brcgs-note { font-size: 14px; padding: 12px 14px; }
+  .brcgs-strip { flex-direction: column; align-items: flex-start; gap: 10px; padding: 16px; margin-top: 18px; border-radius: 12px; }
+  .brcgs-strip p { font-size: 14px; }
 }
 
 /* ---- Our Policies: PDF documents ---- */
