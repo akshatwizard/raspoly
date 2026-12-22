@@ -259,8 +259,8 @@ export const PAGES = {
 };
 
 export const SITE_NAME = "RAS Polytex";
-// raspoly.com is the main domain. Other domains point their canonical here.
-export const CANONICAL_ORIGIN = "https://raspoly.com";
+// raspoly.com is the main domain. Other domains (and the bare raspoly.com) point their canonical here.
+export const CANONICAL_ORIGIN = "https://www.raspoly.com";
 
 export const ORG = {
   name: "RAS Polytex Pvt. Ltd.",

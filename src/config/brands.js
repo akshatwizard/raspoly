@@ -15,7 +15,7 @@ export const BRANDS = {
     since: "SINCE 1983",
     logo: "/assets/images/logo/logo.png",
     favicon: "/assets/images/logo/logo.png",
-    domain: "https://raspoly.com",
+    domain: "https://www.raspoly.com",
     ogImage: "/assets/images/banner/og-raspoly.jpg",
   },
   interweave: {
