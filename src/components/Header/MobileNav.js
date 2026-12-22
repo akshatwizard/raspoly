@@ -7,7 +7,17 @@ import { createPortal } from "react-dom";
 // Self-contained: no jQuery, state lives in React.
 const PRIMARY = [
   { label: "Home", href: "/" },
-  { label: "About Us", href: "/about-us" },
+  {
+    label: "About Us",
+    children: [
+      ["Who We Are", "/about-us"],
+      ["What We Do", "/what-we-do"],
+      ["Why Choose RAS Polytex", "/why-choose-ras-polytex"],
+      ["Our Vision", "/our-vision"],
+      ["Our Mission", "/our-mission"],
+      ["Our Policies", "/product-policy"],
+    ],
+  },
 ];
 
 const PRODUCTS = [
@@ -47,7 +57,7 @@ const PRODUCTS = [
       ["Asbestos Bags", "/asbestos-bags"],
     ],
   },
-  { label: "Recycled PP Bags", href: "/recycle-bags" },
+  { label: "100% Recycled PP Bags", href: "/recycle-bags" },
   { label: "PPWR Compliance Bags", href: "/ppwr-compliance-bags" },
   { label: "PP Fabrics", href: "/pp-fabric" },
   {
@@ -71,7 +81,6 @@ const PRODUCTS = [
 ];
 
 const COMPANY = [
-  { label: "Our Policies", href: "/product-policy" },
   { label: "Sustainability", href: "/sustanibility" },
   { label: "Certification", href: "/certification" },
   { label: "CSR", href: "/csr" },
@@ -147,6 +156,35 @@ export default function MobileNav({ open, onClose, brand }) {
 
   // Rendered into <body> so no transformed / sticky / overflow ancestor in the
   // header can ever clip or mis-position the fixed drawer.
+  const renderItem = (item) =>
+    item.children ? (
+      <div
+        key={item.label}
+        className={`mnav__group ${openGroup === item.label ? "is-open" : ""}`}
+      >
+        <button
+          type="button"
+          className="mnav__row mnav__toggle"
+          aria-expanded={openGroup === item.label}
+          onClick={() =>
+            setOpenGroup(openGroup === item.label ? null : item.label)
+          }
+        >
+          <span>{item.label}</span>
+          <Chevron />
+        </button>
+        <div className="mnav__sub">
+          <div className="mnav__sub-inner">
+            {item.children.map(([label, href]) =>
+              renderLink({ label, href }, "mnav__row--sub"),
+            )}
+          </div>
+        </div>
+      </div>
+    ) : (
+      renderLink(item)
+    );
+
   return createPortal(
     <div
       className={`mnav ${open ? "is-open" : ""}`}
@@ -189,40 +227,10 @@ export default function MobileNav({ open, onClose, brand }) {
         </div>
 
         <nav className="mnav__body" data-lenis-prevent>
-          {PRIMARY.map((i) => renderLink(i))}
+          {PRIMARY.map((item) => renderItem(item))}
 
           <p className="mnav__label">Products</p>
-          {PRODUCTS.map((item) =>
-            item.children ? (
-              <div
-                key={item.label}
-                className={`mnav__group ${
-                  openGroup === item.label ? "is-open" : ""
-                }`}
-              >
-                <button
-                  type="button"
-                  className="mnav__row mnav__toggle"
-                  aria-expanded={openGroup === item.label}
-                  onClick={() =>
-                    setOpenGroup(openGroup === item.label ? null : item.label)
-                  }
-                >
-                  <span>{item.label}</span>
-                  <Chevron />
-                </button>
-                <div className="mnav__sub">
-                  <div className="mnav__sub-inner">
-                    {item.children.map(([label, href]) =>
-                      renderLink({ label, href }, "mnav__row--sub"),
-                    )}
-                  </div>
-                </div>
-              </div>
-            ) : (
-              renderLink(item)
-            ),
-          )}
+          {PRODUCTS.map((item) => renderItem(item))}
 
           <p className="mnav__label">Company</p>
           {COMPANY.map((i) => renderLink(i))}

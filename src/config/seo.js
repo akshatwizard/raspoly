@@ -15,6 +15,26 @@ export const PAGES = {
     description:
       "From one stitching machine in 1983 to integrated polypropylene packaging: the RAS Group story, our recycling work and our solar-powered production.",
   },
+  "/what-we-do": {
+    title: "What We Do: Flexible Packaging Manufacturing",
+    description:
+      "FIBC, PP woven bags, fabrics, BOPP packaging, yarns and geotextiles: see how RAS Polytex's integrated manufacturing delivers customised flexible packaging.",
+  },
+  "/why-choose-ras-polytex": {
+    title: "Why Choose RAS Polytex",
+    description:
+      "Manufacturing since 1983, over one million sq. ft. of infrastructure, 40,000+ metric tons of annual capacity and four locations in India: why customers choose RAS Polytex.",
+  },
+  "/our-vision": {
+    title: "Our Vision",
+    description:
+      "Our vision for flexible packaging: innovation, sustainability, global reach and positive impact on people and society.",
+  },
+  "/our-mission": {
+    title: "Our Mission",
+    description:
+      "Delivering quality, inspiring innovation and building trust: the commitments behind every RAS Polytex packaging product.",
+  },
   "/history": {
     title: "Company History",
     description:

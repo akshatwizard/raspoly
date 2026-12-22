@@ -5,7 +5,7 @@ export default function Details() {
   return (
     <section
       className=" my-5 detailsContainer"
-      style={{ backgroundImage: 'url("assets/images/banner/background.png")' }}
+      style={{ backgroundImage: 'url("assets/images/banner/tradition-v2.webp")' }}
     >
       <div className="container">
         <div className="row">

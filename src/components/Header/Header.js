@@ -51,6 +51,20 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                                   <Link href="about-us">Who We Are</Link>
                                 </li>
                                 <li>
+                                  <Link href="/what-we-do">What We Do</Link>
+                                </li>
+                                <li>
+                                  <Link href="/why-choose-ras-polytex">
+                                    Why Choose RAS Polytex
+                                  </Link>
+                                </li>
+                                <li>
+                                  <Link href="/our-vision">Our Vision</Link>
+                                </li>
+                                <li>
+                                  <Link href="/our-mission">Our Mission</Link>
+                                </li>
+                                <li>
                                   <Link href="product-policy">
                                     Our Policies
                                   </Link>
@@ -301,18 +315,9 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                       </ul>
                     </li>
 
-                    <li className="drop-holder">
-                      <Link href="#">
-                        {/* <span style={{ textTransform: "lowercase" }}>r</span>PP
-                        Bags */}
-                        Recycled PP Bags
-                      </Link>
-                      <ul className="drop-menu">
-                        <li>
-                          <Link href="recycle-bags">100% Recycled PP Bags</Link>
-                        </li>
-                      </ul>
-                    </li>
+                    <li>
+<Link href="/recycle-bags">100% Recycled PP Bags</Link>
+</li>
                     <li>
                       <Link href="/ppwr-compliance-bags">
                         {" "}
@@ -530,20 +535,9 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                         </ul>
                       </li>
 
-                      <li className="drop-holder">
-                        <Link href="#">
-                          {/* <span style={{ textTransform: "lowercase" }}>r</span>
-                          PP Bags */}
-                          Recycled PP Bags
-                        </Link>
-                        <ul className="drop-menu">
-                          <li>
-                            <Link href="recycle-bags">
-                              100% Recycled PP Bags
-                            </Link>
-                          </li>
-                        </ul>
-                      </li>
+                      <li>
+<Link href="/recycle-bags">100% Recycled PP Bags</Link>
+</li>
 
                       <li>
                         <Link href="/ppwr-compliance-bags">
