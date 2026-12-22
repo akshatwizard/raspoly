@@ -311,3 +311,50 @@ export function pageMetadata(params, path) {
     },
   };
 }
+
+// ---- Product schema: path -> category + main image (first picture on the page) ----
+export const PRODUCTS = {
+  "/fibc": { category: "FIBC bulk bags", image: "/assets/images/FIBC/01.jpg" },
+  "/types-bags": { category: "FIBC bulk bags", image: "/assets/images/about/types-bcd-bags.webp" },
+  "/baffle-bags": { category: "FIBC bulk bags", image: "/assets/images/FIBC/Baffle.jpeg" },
+  "/circular-bags": { category: "FIBC bulk bags", image: "/assets/images/FIBC/circular.jpeg" },
+  "/conical-bags": { category: "FIBC bulk bags", image: "/assets/images/FIBC/conical-bag.png" },
+  "/flexi-bags": { category: "FIBC bulk bags", image: "/assets/images/FIBC/flexi.jfif" },
+  "/food-grade-bags": { category: "FIBC bulk bags", image: "/assets/images/FIBC/food-grade.avif" },
+  "/four-panel-bags": { category: "FIBC bulk bags", image: "/assets/images/FIBC/4panel.jpeg" },
+  "/loop-bags": { category: "FIBC bulk bags", image: "/assets/images/FIBC/oneloop.jpeg" },
+  "/tunnel-bags": { category: "FIBC bulk bags", image: "/assets/images/FIBC/tunnel.jpeg" },
+  "/u-panel-bags": { category: "FIBC bulk bags", image: "/assets/images/FIBC/U-panel.jpeg" },
+  "/un-bags": { category: "FIBC bulk bags", image: "/assets/images/FIBC/un-fibc-bags-1.jpg" },
+  "/ventilated-bags": { category: "FIBC bulk bags", image: "/assets/images/FIBC/images.jfif" },
+  "/ppws": { category: "Polypropylene woven bags", image: "/assets/images/small/ppws.jpeg" },
+  "/bopp": { category: "Polypropylene woven bags", image: "/assets/images/small/bopp.jpeg" },
+  "/laminated-unlaminated": { category: "Polypropylene woven bags", image: "/assets/images/small/laminated.jpg" },
+  "/adstar": { category: "Polypropylene woven bags", image: "/assets/images/small/Block-Bottom-bags-1.jpg" },
+  "/pinch": { category: "Polypropylene woven bags", image: "/assets/images/small/pinch.jpeg" },
+  "/leno": { category: "Polypropylene woven bags", image: "/assets/images/small/leno.jpeg" },
+  "/cargo-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/cargo-bag.jpg" },
+  "/garden-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/garden-bag-new.webp" },
+  "/shopping-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/shopping.jpg" },
+  "/insect-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/insectrepellant.jpeg" },
+  "/flame-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/flame.jpg" },
+  "/asbestos-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/asbestos-bag.jpg" },
+  "/dunnage-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/dunnage.jpeg" },
+  "/recycle-bags": { category: "Polypropylene woven bags", image: "/assets/images/about/ppwr-green-fibc.webp" },
+  "/multifilament-yarn": { category: "Yarn, inks and masterbatch", image: "/assets/images/yarn/mf-yarn-banner.webp" },
+  "/ink-reducers": { category: "Yarn, inks and masterbatch", image: "/assets/images/small/color&pigment.jpeg" },
+  "/masterbatch": { category: "Yarn, inks and masterbatch", image: "/assets/images/small/color.jpeg" },
+  "/geotextiles": { category: "Technical textiles", image: "/assets/images/small/Geotextile.jpeg" },
+  "/lumber-wrap": { category: "Technical textiles", image: "/assets/images/about/lumber.jpeg" },
+  "/pondlinear": { category: "Technical textiles", image: "/assets/images/small/pondliners.jpeg" },
+  "/tarpauline": { category: "Technical textiles", image: "/assets/images/small/trampauline.jpeg" },
+  "/pp-fabric": { category: "Technical textiles", image: "/assets/images/pp.webp" },
+  "/webbings-handles": { category: "Polypropylene woven bags", image: "/assets/images/banner/multi.jpeg" },
+  "/bio-degradable-bags": { category: "Polypropylene woven bags", image: "/assets/images/bio.avif" },
+};
+
+// Short name for breadcrumbs: the title without the keyword tail.
+export function crumbName(path) {
+  const t = PAGES[path]?.title || "";
+  return t.split(":")[0].replace(/ Manufacturer( in India)?$/, "").replace(/ and Sacks$/, "");
+}

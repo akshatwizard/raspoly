@@ -2,6 +2,7 @@ import Header from "@/components/Header/Header";
 import "../globals.css";
 import Footer from "@/components/Footer/Footer";
 import MobileCta from "@/components/MobileCta/MobileCta";
+import PageJsonLd from "@/components/PageJsonLd/PageJsonLd";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import Providers from "@/components/Nprogress";
 import { ReactLenis } from "lenis/react";
@@ -101,6 +102,7 @@ export default function RootLayout({ children, params }) {
               {children}
               <Footer brand={brand} />
               <MobileCta />
+              <PageJsonLd />
             </Providers>
           </div>
         </ReactLenis>
