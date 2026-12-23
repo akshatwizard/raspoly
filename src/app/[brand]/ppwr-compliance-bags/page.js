@@ -198,7 +198,7 @@ const CHECKLIST = [
     "Material input logs linking recycled PP blend ratios to finished lot numbers.",
   ],
   [
-    "Polymer & Fabric Lab Testing:",
+    "Polymer & Fabric Testing:",
     "Melt Flow Index (MFI), tape denier, tensile strength, elongation, and UV stability verification.",
   ],
   [
@@ -216,8 +216,6 @@ const STYLES = [
   "U-Panel Bags",
   "4-Panel Bags",
   "Baffle / Q-Bags",
-  "Conductive / Dissipative (On Request)",
-  "PP-Compatible Liners",
 ];
 const SECTORS = [
   "Chemicals & Petrochemicals",
@@ -468,7 +466,7 @@ export default function Page() {
 
           <div className="pw-feature pw-feature--lab">
             <div className="pw-feature__media">
-              <span className="pw-chip pw-chip--float">In-House QC &amp; Traceability</span>
+              <span className="pw-chip pw-chip--float">QC &amp; Traceability</span>
               <img
                 src="/assets/images/about/ppwr-lab.webp"
                 alt="Fabric strip under test in a tensile testing machine"
@@ -480,11 +478,11 @@ export default function Page() {
             </div>
             <div className="pw-feature__body">
               <p className="pw-eyebrow">Verified Strength &amp; Audit-Ready Documentation</p>
-              <h3>In-House Testing Lab &amp; Compliance Documentation</h3>
+              <h3>Testing &amp; Compliance Documentation</h3>
               <p>
                 Regulatory compliance only succeeds when every bag performs
                 faultlessly under load and every shipment carries verifiable
-                material records. Our Varanasi quality-control laboratory tests
+                material records. Our Varanasi quality-control team tests
                 every production batch from resin pellet to finished FIBC.
               </p>
               <p className="pw-eyebrow pw-eyebrow--dark">Quality &amp; Traceability Checklist</p>
@@ -554,7 +552,7 @@ export default function Page() {
 
         <section className="pw-final">
           <div className="pw-final__text">
-            <h2>Ready to Transition Your European FIBC Supply to PPWR Compliance?</h2>
+            <h2>Ready to Make Your European FIBC Supply PPWR Compliant?</h2>
             <p>
               Share your target rPP percentage, Safe Working Load, bag
               dimensions, and European destination market. Our Replast®

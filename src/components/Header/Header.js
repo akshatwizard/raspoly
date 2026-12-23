@@ -326,7 +326,7 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                           alt=""
                           style={{ width: "48px" }}
                         /> */}
-                        PPWR Compliance Bags
+                        PPWR Compliant Bags
                       </Link>
                     </li>
                     <li>
@@ -547,7 +547,7 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                             alt=""
                             style={{ width: "48px" }}
                           /> */}
-                          PPWR Compliance Bags
+                          PPWR Compliant Bags
                         </Link>
                       </li>
 

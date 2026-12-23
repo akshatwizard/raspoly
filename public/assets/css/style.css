@@ -7304,6 +7304,10 @@ input[type="radio"] {
 .rstep__media--duo img { position: static; width: 100%; height: 100%; min-height: 0; border-radius: 0; background: #fff; }
 .rstep__media--duo img:first-of-type { border-radius: 16px 0 0 16px; }
 .rstep__media--duo img:last-of-type { border-radius: 0 16px 16px 0; object-fit: contain; }
+.rstep__media--stack { display: grid; gap: 6px; aspect-ratio: auto; background: transparent; }
+.rstep__media--stack img { position: static; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.rstep__media--stack img:first-of-type { border-radius: 16px 16px 0 0; }
+.rstep__media--stack img:last-of-type { border-radius: 0 0 16px 16px; }
 .rstep__no { position: absolute; top: 14px; left: 14px; z-index: 2; width: 46px; height: 46px; border-radius: 50%; background: #233382; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; box-shadow: 0 4px 12px rgba(0, 0, 0, .25); }
 .rstep__eyebrow { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #2e7d32; }
 .rstep__title { margin: 0 0 14px; font-size: clamp(24px, 2.6vw, 32px); color: #233382; }
@@ -7458,7 +7462,7 @@ input[type="radio"] {
 }
 
 /* ==========================================================
-   PPWR Compliance Bags page
+   PPWR Compliant Bags page
    ========================================================== */
 .pw { --pw-green: #2e7d32; --pw-green-2: #4caf50; --pw-mint: #e8f5e9; --pw-line: #cfe5d1; --pw-ink: #0f1b2d; color: #3a4658; font-size: 16px; line-height: 1.65; padding: 24px 0 40px; }
 .pw p { margin: 0 0 12px; }

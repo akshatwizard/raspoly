@@ -58,7 +58,7 @@ const PRODUCTS = [
     ],
   },
   { label: "100% Recycled PP Bags", href: "/recycle-bags" },
-  { label: "PPWR Compliance Bags", href: "/ppwr-compliance-bags" },
+  { label: "PPWR Compliant Bags", href: "/ppwr-compliance-bags" },
   { label: "PP Fabrics", href: "/pp-fabric" },
   {
     label: "Technical Textiles",

@@ -29,7 +29,9 @@ const STEPS = [
     text: "The clean flakes are fed into an extruder and melted at a controlled temperature. The molten polymer passes through fine mesh filters that hold back any remaining impurities. It is then cut into uniform recycled PP granules. Each batch is checked for melt flow, colour and cleanliness before it is released. That way it runs predictably on our production lines.",
     images: [
       { src: "/assets/images/about/recycle-step-3-v2.webp", alt: "Regranulation extruder line producing recycled polypropylene granules", w: 1000, h: 667 },
+      { src: "/assets/images/about/recycle-step-3b.webp", alt: "Recycled polypropylene granules being poured from a scoop", w: 1000, h: 563 },
     ],
+    stack: true,
   },
   {
     no: "04",
@@ -158,7 +160,7 @@ export default function page({ params }) {
                 className={`rstep ${i % 2 ? "rstep--rev" : ""}`}
               >
                 <div
-                  className={`rstep__media ${step.images.length > 1 ? "rstep__media--duo" : ""}`}
+                  className={`rstep__media ${step.stack ? "rstep__media--stack" : step.images.length > 1 ? "rstep__media--duo" : ""}`}
                 >
                   <span className="rstep__no" aria-hidden="true">
                     {step.no}

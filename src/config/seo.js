@@ -225,7 +225,7 @@ export const PAGES = {
       "Recycled polypropylene bags made through our own recycling process under the Replast brand, AENOR certified and PPWR ready.",
   },
   "/ppwr-compliance-bags": {
-    title: "PPWR-Compliant Recycled PP Bags",
+    title: "PPWR Compliant Bags: EU Regulation-Ready FIBC",
     description:
       "Polypropylene packaging aligned with the EU Packaging and Packaging Waste Regulation (PPWR, EU 2025/40): recyclability, recycled content and regulatory readiness.",
   },
