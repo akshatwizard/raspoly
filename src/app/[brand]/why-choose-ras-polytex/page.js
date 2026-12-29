@@ -66,8 +66,8 @@ export default function page() {
   return (
     <div className="ap">
       <AboutHero
-        title="Why Choose RAS Polytex"
-        current="Why Choose RAS Polytex"
+        title="Our Strength"
+        current="Our Strength"
         subtitle="The Right Combination of Experience, Technology, Quality and Trust."
         image="/assets/images/banner/slider-loom.webp"
       />
@@ -120,22 +120,22 @@ export default function page() {
 
           <div className="ap-trio">
             <Pic
-              src="/assets/images/banner/slider-tape-plant.webp"
-              alt="Tape extrusion line"
-              w={1535}
-              h={1024}
+              src="/assets/images/about/whychoose-1-v2.webp"
+              alt="Polypropylene yarn bobbins"
+              w={674}
+              h={449}
             />
             <Pic
-              src="/assets/images/banner/slider-2.jpg"
-              alt="Automated stitching of an FIBC bag"
-              w={1280}
-              h={720}
+              src="/assets/images/about/whychoose-2-v2.webp"
+              alt="Yarn drawing line"
+              w={648}
+              h={432}
             />
             <Pic
-              src="/assets/images/about/granules.webp"
-              alt="Polypropylene granules"
-              w={374}
-              h={220}
+              src="/assets/images/about/whychoose-3-v2.webp"
+              alt="Team members checking woven polypropylene fabric"
+              w={537}
+              h={252}
             />
           </div>
         </div>

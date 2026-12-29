@@ -8,6 +8,14 @@ const nextConfig = {
       (process.env.VERCEL_GIT_COMMIT_SHA || "").slice(0, 8) ||
       Date.now().toString(36),
   },
+  // Pages that were merged or removed (client change list, Dec 2026).
+  async redirects() {
+    return [
+      { source: "/masterbatch", destination: "/ink-reducers#masterbatch", permanent: true },
+      { source: "/pinch", destination: "/ppws", permanent: true },
+      { source: "/laminated-unlaminated", destination: "/ppws", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

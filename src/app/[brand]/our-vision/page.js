@@ -59,10 +59,10 @@ export default function page() {
           </div>
           <div className="ap-split__media">
             <Pic
-              src="/assets/images/about/vision-yarn.webp"
+              src="/assets/images/about/vision-1-v2.webp"
               alt="Polypropylene yarn spools on a winding machine"
-              w={576}
-              h={382}
+              w={898}
+              h={599}
             />
           </div>
         </div>
@@ -72,10 +72,10 @@ export default function page() {
         <div className="container ap-split ap-split--rev">
           <div className="ap-split__media">
             <Pic
-              src="/assets/images/about/vision-pallet.webp"
-              alt="Palletised recycled polypropylene bags"
-              w={576}
-              h={384}
+              src="/assets/images/about/vision-2-v2.webp"
+              alt="Fabric production line at RAS Polytex"
+              w={736}
+              h={490}
             />
           </div>
           <div className="ap-split__text">

@@ -64,9 +64,12 @@ export default function page() {
           </div>
           <div className="col-lg-4 col-md-5 col-12">
             <img loading="lazy" decoding="async"
-              src="/assets/images/small/asbestos-bag.jpg"
+              src="/assets/images/small/asbestos-bag-v2.webp"
               alt="Asbestos Bag"
+              width={111}
+              height={193}
               className="rounded-2"
+              style={{ maxWidth: "220px", width: "100%", height: "auto" }}
             />
           </div>
         </div>

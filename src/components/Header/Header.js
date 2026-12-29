@@ -48,15 +48,13 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                               <a role="button" tabIndex={0} className="nav-parent">About Us</a>
                               <ul className="drop-menu">
                                 <li>
-                                  <Link href="about-us">Who We Are</Link>
+                                  <Link href="about-us">Our Story</Link>
                                 </li>
                                 <li>
-                                  <Link href="/what-we-do">What We Do</Link>
+                                  <Link href="/what-we-do">Our Work</Link>
                                 </li>
                                 <li>
-                                  <Link href="/why-choose-ras-polytex">
-                                    Why Choose RAS Polytex
-                                  </Link>
+                                  <Link href="/why-choose-ras-polytex">Our Strength</Link>
                                 </li>
                                 <li>
                                   <Link href="/our-vision">Our Vision</Link>
@@ -161,17 +159,6 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                           state="morph-circle"
                           colors="primary:#ffffff,secondary:#ffffff"
                           style={{ width: "30px", height: "30px" }}
-                        ></lord-icon>
-                      </Link>
-                    </li>
-                    <li className="d-none d-lg-block">
-                      <Link href="https://wa.me/+919236992823?text=">
-                        <lord-icon
-                          src="https://cdn.lordicon.com/cywksamr.json"
-                          trigger="morph"
-                          state="morph-circle"
-                          style={{ width: "30px", height: "30px" }}
-                          colors="primary:#ffffff,secondary:#ffffff"
                         ></lord-icon>
                       </Link>
                     </li>
@@ -282,16 +269,7 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                         </li>
 
                         <li>
-                          <Link href="pinch">Pinch Bottom Bags</Link>
-                        </li>
-
-                        <li>
                           <Link href="dunnage-bags">Dunnage Bags</Link>
-                        </li>
-                        <li>
-                          <Link href="laminated-unlaminated">
-                            Laminated Bags
-                          </Link>
                         </li>
                         <li>
                           <Link href="shopping-bags">Shopping Bags</Link>
@@ -311,6 +289,9 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                         </li>
                         <li>
                           <Link href="asbestos-bags">Asbestos Bags</Link>
+                        </li>
+                        <li>
+                          <Link href="jute-bags">Jute Bags</Link>
                         </li>
                       </ul>
                     </li>
@@ -358,17 +339,9 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                       <Link href="multifilament-yarn">MF Yarn</Link>
                     </li>
 
-                    <li className="drop-holder">
-                      <a role="button" tabIndex={0} className="nav-parent">INK/Masterbatch</a>
-                      <ul className="drop-menu">
-                        <li>
-                          <Link href="ink-reducers">Ink and reducers</Link>
-                        </li>
-                        <li>
-                          <Link href="masterbatch">Masterbatch</Link>
-                        </li>
-                      </ul>
-                    </li>
+                    <li>
+<Link href="/ink-reducers">Ink &amp; Masterbatches</Link>
+</li>
                   </ul>
                 </nav>
               </div>
@@ -500,16 +473,7 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                           </li>
 
                           <li>
-                            <Link href="pinch">Pinch Bottom Bags</Link>
-                          </li>
-
-                          <li>
                             <Link href="dunnage-bags">Dunnage Bags</Link>
-                          </li>
-                          <li>
-                            <Link href="laminated-unlaminated">
-                              Laminated Bags
-                            </Link>
                           </li>
                           <li>
                             <Link href="shopping-bags">Shopping Bags</Link>
@@ -531,6 +495,9 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                           </li>
                           <li>
                             <Link href="asbestos-bags">Asbestos Bags</Link>
+                          </li>
+                          <li>
+                            <Link href="jute-bags">Jute Bags</Link>
                           </li>
                         </ul>
                       </li>
@@ -582,17 +549,9 @@ export default function Header({ brand = DEFAULT_BRAND }) {
                         <Link href="multifilament-yarn">MF Yarn</Link>
                       </li>
 
-                      <li className="drop-holder">
-                        <a role="button" tabIndex={0} className="nav-parent">INK/Masterbatch</a>
-                        <ul className="drop-menu">
-                          <li>
-                            <Link href="ink-reducers">Ink and reducers</Link>
-                          </li>
-                          <li>
-                            <Link href="masterbatch">Masterbatch</Link>
-                          </li>
-                        </ul>
-                      </li>
+                      <li>
+<Link href="/ink-reducers">Ink &amp; Masterbatches</Link>
+</li>
                     </ul>
                   </nav>
                 </div>

@@ -10,9 +10,10 @@ const STEPS = [
   {
     no: "01",
     title: "Responsible Sourcing",
-    text: "Every recycled bag begins with what others throw away. We source post-consumer and post-industrial polypropylene waste, such as used woven sacks, FIBC jumbo bags, packaging film and production off-cuts, through a network of authorised collectors, aggregators and industrial partners. Each incoming lot is inspected on arrival for material type, colour and contamination. It is then recorded, so its origin can be traced through the whole process. Keeping polypropylene out of landfills and open burning turns a waste problem into a dependable raw-material stream.",
+    text: "Every recycled bag begins with what is already used. We source post-consumer and post-industrial polypropylene waste, such as used woven sacks, FIBC jumbo bags, packaging film and production off-cuts, through a network of authorised collectors, aggregators and industrial partners. Each incoming lot is inspected on arrival for material type, colour and contamination. It is then recorded, so its origin can be traced through the whole process. Keeping polypropylene out of landfills and open burning turns a waste problem into a dependable raw-material stream.",
+    banner: true,
     images: [
-      { src: "/assets/images/about/recycle-step-1-v2.webp", alt: "Pre-consumer and post-consumer polypropylene waste sources", w: 1000, h: 666 },
+      { src: "/assets/images/about/recycle-step-1-v3.webp", alt: "Post-consumer waste: used polypropylene bags collected for recycling", w: 991, h: 318 },
     ],
   },
   {
@@ -38,7 +39,7 @@ const STEPS = [
     title: "Extrusion & Bag Making",
     text: "The recycled granules, with additives such as UV stabilisers where needed, are extruded into flat tapes. The tapes are stretched for strength and woven into fabric on circular looms. The fabric is coated or laminated if required, then printed, cut and stitched into PP woven bags and FIBC jumbo bags to each customer's specification. Every finished bag is inspected for size, strength and stitching quality before dispatch. This closes the loop and gives used plastic a new, useful life.",
     images: [
-      { src: "/assets/images/about/recycle-step-4.webp", alt: "Pallet of finished recycled polypropylene bags", w: 900, h: 600 },
+      { src: "/assets/images/about/recycle-step-4a-v2.webp", alt: "Stitching a recycled polypropylene bag on an industrial sewing machine", w: 451, h: 677 },
       { src: "/assets/images/about/recycled-black-bag.webp", alt: "Black recycled polypropylene FIBC bag", w: 750, h: 750 },
     ],
   },
@@ -160,7 +161,7 @@ export default function page({ params }) {
                 className={`rstep ${i % 2 ? "rstep--rev" : ""}`}
               >
                 <div
-                  className={`rstep__media ${step.stack ? "rstep__media--stack" : step.images.length > 1 ? "rstep__media--duo" : ""}`}
+                  className={`rstep__media ${step.banner ? "rstep__media--banner" : step.stack ? "rstep__media--stack" : step.images.length > 1 ? "rstep__media--duo" : ""}`}
                 >
                   <span className="rstep__no" aria-hidden="true">
                     {step.no}

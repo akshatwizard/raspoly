@@ -89,15 +89,7 @@ export default function Products() {
           <div className="col-lg-4 col-md-6 col-12">
             <div className="indImg">
               <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/color.png" alt="Colour and Pigments" />
-              <Link href='ink-reducers'><h4>Colour and Pigments</h4></Link>
-            </div>
-          </div>
-
-
-          <div className="col-lg-4 col-md-6 col-12">
-            <div className="indImg">
-              <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/Masterbatches.jpg" alt="Masterbatches" />
-              <Link href='masterbatch'><h4>Masterbatches</h4></Link>
+              <Link href='ink-reducers'><h4>Ink &amp; Masterbatches</h4></Link>
             </div>
           </div>
         </div>

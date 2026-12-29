@@ -47,8 +47,8 @@ export default function page() {
   return (
     <div className="ap">
       <AboutHero
-        title="What We Do"
-        current="What We Do"
+        title="Our Work"
+        current="Our Work"
         subtitle="Comprehensive Flexible Packaging Solutions, Built on Quality and Innovation"
         image="/assets/images/banner/slider-tape-plant.webp"
       />
@@ -74,10 +74,10 @@ export default function page() {
           </div>
           <div className="ap-split__media">
             <Pic
-              src="/assets/images/banner/slider-5.jpg"
-              alt="FIBC bulk bags suspended in the RAS Polytex warehouse"
-              w={1600}
-              h={860}
+              src="/assets/images/about/whatwedo-1-v2.webp"
+              alt="Tape extrusion plant at RAS Polytex"
+              w={520}
+              h={440}
             />
           </div>
         </div>
@@ -87,10 +87,10 @@ export default function page() {
         <div className="container ap-split ap-split--rev">
           <div className="ap-split__media">
             <Pic
-              src="/assets/images/banner/slider-loom.webp"
-              alt="Circular looms weaving polypropylene fabric"
-              w={1536}
-              h={1024}
+              src="/assets/images/about/whatwedo-2-v2.webp"
+              alt="Stacks of woven polypropylene bags baled for dispatch"
+              w={733}
+              h={489}
             />
           </div>
           <div className="ap-split__text">
@@ -139,10 +139,10 @@ export default function page() {
           </div>
           <div className="ap-split__media">
             <Pic
-              src="/assets/images/about/types-bcd-bags.webp"
-              alt="Type B, Type C and Type D FIBC bags on pallets"
-              w={1400}
-              h={830}
+              src="/assets/images/about/whatwedo-3-v2.webp"
+              alt="Cut and stacked woven polypropylene bag panels with stitched seams"
+              w={770}
+              h={513}
             />
           </div>
         </div>

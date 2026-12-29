@@ -23,16 +23,13 @@ export default function Footer({ brand = DEFAULT_BRAND }) {
                       <Link href="pp-fabric">PP Fabric</Link>
                     </li>
                     <li>
-                      <Link href="ink-reducers">Ink and Reducers</Link>
+                      <Link href="ink-reducers">Ink &amp; Masterbatches</Link>
                     </li>
                     <li>
                       <Link href="recycle-bags">100% Recycled PP Bags</Link>
                     </li>
                     <li>
                       <Link href="multifilament-yarn">Multi Filament Yarn</Link>
-                    </li>
-                    <li>
-                      <Link href="masterbatch">Masterbatches</Link>
                     </li>
                   </ul>
                 </div>
@@ -100,15 +97,6 @@ export default function Footer({ brand = DEFAULT_BRAND }) {
                           Varanasi - 221002 UP, INDIA
                         </p>
                       </li>
-                      <li>
-                        <a href="tel:+919236992823" className="footer-tel"><i class="fa fa-phone fs-3 mx-2"></i> +91 92369 92823</a>
-                      </li>
-                      <li>
-                        <a href="https://wa.me/919236992823" className="footer-tel"><i class="fa fa-whatsapp fs-3 mx-2"></i> +91 92369 92823</a>
-                      </li>
-                      <li>
-                        <a href="tel:+915422205200" className="footer-tel"><i class="fa fa-tty fs-3 mx-2"></i> +91 542 - 2205200</a>
-                      </li>
                     </ul>
                   </div>
                 </div>
@@ -133,19 +121,6 @@ export default function Footer({ brand = DEFAULT_BRAND }) {
             <div className="col-lg-12 py-4 d-flex justify-content-center">
               <div class="social-link with-border">
                 <ul>
-                  <li>
-                    <a
-                      href="https://wa.me/+919236992823?text="
-                      data-tippy="Whatsapp"
-                      data-tippy-inertia="true"
-                      data-tippy-animation="shift-away"
-                      data-tippy-delay="50"
-                      data-tippy-arrow="true"
-                      data-tippy-theme="sharpborder"
-                    >
-                      <i class="fa fa-whatsapp"></i>
-                    </a>
-                  </li>
                   {/* <li>
                     <a
                       href="#"

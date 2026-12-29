@@ -42,11 +42,9 @@ export default function RootLayout({ children, params }) {
         logo: `${CANONICAL_ORIGIN}${ORG.logo}`,
         foundingDate: ORG.foundingDate,
         email: ORG.email,
-        telephone: ORG.phone,
         address: { "@type": "PostalAddress", ...ORG.address },
         contactPoint: {
           "@type": "ContactPoint",
-          telephone: ORG.phone,
           email: ORG.email,
           contactType: "sales",
           areaServed: "Worldwide",

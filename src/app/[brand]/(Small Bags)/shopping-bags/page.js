@@ -83,9 +83,18 @@ export default function page() {
           </div>
           <div className="col-lg-4 col-md-5 col-12">
             <img loading="lazy" decoding="async"
-              src="/assets/images/small/shopping.jpg"
-              alt="Shopping Bags"
-              className="rounded-2"
+              src="/assets/images/small/shopping-v2a.webp"
+              alt="Printed laminated PP woven shopping bag"
+              width={337}
+              height={224}
+              className="rounded-2 w-100 mb-3"
+            />
+            <img loading="lazy" decoding="async"
+              src="/assets/images/small/shopping-v2b.webp"
+              alt="Colourful reusable PP woven shopping bag"
+              width={328}
+              height={218}
+              className="rounded-2 w-100"
             />
           </div>
         </div>

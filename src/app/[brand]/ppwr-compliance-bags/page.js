@@ -563,9 +563,6 @@ export default function Page() {
               <a href="mailto:sales@raspoly.com" className="pw-btn pw-btn--solid">
                 Email sales@raspoly.com
               </a>
-              <a href="tel:+919236992823" className="pw-btn pw-btn--ghost">
-                Call +91 92369 92823
-              </a>
             </div>
           </div>
           <address className="pw-contact">
@@ -582,12 +579,6 @@ export default function Page() {
             </div>
             <p>
               <b>Email:</b> <a href="mailto:sales@raspoly.com">sales@raspoly.com</a>
-            </p>
-            <p>
-              <b>Phone / WhatsApp:</b> <a href="tel:+919236992823">+91 92369 92823</a>
-            </p>
-            <p>
-              <b>Landline:</b> <a href="tel:+915422205200">+91 542-2205200</a>
             </p>
             <p>
               <b>Office:</b> B-Block, 8th Floor, Vinayak Plaza, Maldahiya

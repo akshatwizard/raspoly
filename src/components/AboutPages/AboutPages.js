@@ -6,9 +6,9 @@ import Link from "next/link";
 // Server components only: no client state needed.
 
 export const ABOUT_TABS = [
-  { key: "who", label: "Who We Are", href: "/about-us" },
-  { key: "what", label: "What We Do", href: "/what-we-do" },
-  { key: "why", label: "Why Choose RAS Polytex", href: "/why-choose-ras-polytex" },
+  { key: "who", label: "Our Story", href: "/about-us" },
+  { key: "what", label: "Our Work", href: "/what-we-do" },
+  { key: "why", label: "Our Strength", href: "/why-choose-ras-polytex" },
   { key: "vision", label: "Our Vision", href: "/our-vision" },
   { key: "mission", label: "Our Mission", href: "/our-mission" },
   { key: "policies", label: "Our Policies", href: "/product-policy" },

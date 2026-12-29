@@ -1,0 +1,18 @@
+import React from "react";
+import Link from "next/link";
+import { pageMetadata } from "@/config/seo";
+export function generateMetadata({ params }) {
+  return pageMetadata(params, "/jute-bags");
+}
+
+// Jute Bags page (client content, Dec 2026).
+export default function page() {
+  return (
+    <div className="jb">
+<section className="hero"><div className="eyebrow">RAS Polytex · Natural-fibre packaging</div><h1>Jute Bags</h1><p className="lead">Jute packaging, also known as jute bags, jute sacking or burlap, is a natural packaging option for products such as potatoes, onions, nuts, coffee or cocoa beans, grains and pulses, and many other suitable goods. Capacity and construction depend on the product and bag specification.</p><div className="specs"><span className="spec">Strong and durable</span><span className="spec">Breathable</span><span className="spec">Absorbent</span><span className="spec">Four-colour printing on each side</span><span className="spec">Biodegradable*</span></div></section>
+<section><div className="head"><h2>Products</h2><p>Scroll down for an overview of our products.</p></div><div className="products"><article className="card"><div className="photo"><img src="/assets/images/small/jute-bags-1.webp" loading="lazy" decoding="async" alt="Printed jute sack for soybean and grain packaging" /></div><div className="body"><h3>Jute Bags</h3><p>Jute bags have long been used for transport and storage of bulk products. They are still used for seed and ware potatoes, nuts, seeds, cocoa and other suitable agricultural products.</p></div></article><article className="card"><div className="photo"><img src="/assets/images/small/jute-bags-2.webp" loading="lazy" decoding="async" alt="Jute potato bag with top closure" /></div><div className="body"><h3>Jute Baxmatic Bags</h3><p>For automatic filling applications, Baxmatic-style jute bags are designed to support rapid and accurate filling of products such as seed or ware potatoes. Confirm filling-machine compatibility for the selected bag.</p></div></article><article className="card"><div className="photo"><img src="/assets/images/small/jute-bags-3.webp" loading="lazy" decoding="async" alt="Plain natural jute sack" /></div><div className="body"><h3>Jute Sand Bags</h3><p>Jute sand bags are used for flood protection and reinforcing dykes and levees. Depending on the specification, they may be available with or without a drawstring and filled manually or automatically.</p></div></article></div></section>
+<section className="story"><div className="inner"><h2>High quality Jute Bags</h2><p>Jute is a long vegetable fibre that can be spun into strong yarn and threads. The natural woven material is breathable and absorbent, and can be printed using suitable inks and processes. Jute bags and fabric can be used for a variety of packaging applications, including retail packaging and the transport and storage of agricultural produce.</p><h3>Home compostable Jute Baxmatic Bags</h3><p>Home-compostable versions of Baxmatic bags may use a certified compostable strip. Compostability depends on the exact bag construction and certified components; applicable standards and certification should be confirmed for the product supplied.</p><div className="list"><span>Biodegradable*</span><span>Home compostable*</span><span>Circular packaging option*</span></div><p><small>*Environmental claims depend on the material, inks, coatings and components used in the finished bag.</small></p></div></section>
+<div className="contact"><div><h3>Interested in Jute Bags?</h3><p>Contact RAS Polytex to discuss your required bag specification.</p></div><Link className="btn" href="/contact">Contact Us</Link></div>
+    </div>
+  );
+}

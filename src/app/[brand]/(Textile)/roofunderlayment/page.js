@@ -14,6 +14,14 @@ export default function page() {
         </div>
         <div className="row">
           <div className="col-12">
+            <img loading="lazy" decoding="async"
+              src="/assets/images/small/roof-underlayment.webp"
+              alt="Roll of synthetic roof underlayment"
+              width={213}
+              height={191}
+              className="rounded-2"
+              style={{ float: "right", margin: "0 0 12px 24px", width: "min(260px, 45%)", height: "auto" }}
+            />
             <p>
               Roofing Underlayment serves as a critical barrier, protecting
               against water, wind, and severe weather while enhancing your

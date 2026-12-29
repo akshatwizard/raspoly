@@ -10,9 +10,9 @@ const PRIMARY = [
   {
     label: "About Us",
     children: [
-      ["Who We Are", "/about-us"],
-      ["What We Do", "/what-we-do"],
-      ["Why Choose RAS Polytex", "/why-choose-ras-polytex"],
+      ["Our Story", "/about-us"],
+      ["Our Work", "/what-we-do"],
+      ["Our Strength", "/why-choose-ras-polytex"],
       ["Our Vision", "/our-vision"],
       ["Our Mission", "/our-mission"],
       ["Our Policies", "/product-policy"],
@@ -46,15 +46,14 @@ const PRODUCTS = [
       ["Block Bottom Bags", "/adstar"],
       ["Leno Bags", "/leno"],
       ["BOPP Printed Bags", "/bopp"],
-      ["Pinch Bottom Bags", "/pinch"],
       ["Dunnage Bags", "/dunnage-bags"],
-      ["Laminated Bags", "/laminated-unlaminated"],
       ["Shopping Bags", "/shopping-bags"],
       ["Cargo Bags", "/cargo-bags"],
       ["Garden Bags", "/garden-bags"],
       ["Insect Repellent Bags", "/insect-bags"],
       ["Flame Retardant Bags", "/flame-bags"],
       ["Asbestos Bags", "/asbestos-bags"],
+      ["Jute Bags", "/jute-bags"],
     ],
   },
   { label: "100% Recycled PP Bags", href: "/recycle-bags" },
@@ -71,13 +70,7 @@ const PRODUCTS = [
     ],
   },
   { label: "MF Yarn", href: "/multifilament-yarn" },
-  {
-    label: "Ink / Masterbatch",
-    children: [
-      ["Ink and Reducers", "/ink-reducers"],
-      ["Masterbatch", "/masterbatch"],
-    ],
-  },
+  { label: "Ink & Masterbatches", href: "/ink-reducers" },
 ];
 
 const COMPANY = [
@@ -237,20 +230,12 @@ export default function MobileNav({ open, onClose, brand }) {
         </nav>
 
         <div className="mnav__cta">
-          <a href="tel:+919236992823" className="mnav__btn mnav__btn--solid">
-            <i className="fa fa-phone" aria-hidden="true"></i> Call
-          </a>
-          <a
-            href="https://wa.me/+919236992823"
-            className="mnav__btn"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i className="fa fa-whatsapp" aria-hidden="true"></i> WhatsApp
-          </a>
-          <a href="mailto:sales@raspoly.com" className="mnav__btn">
+          <a href="mailto:sales@raspoly.com" className="mnav__btn mnav__btn--solid">
             <i className="fa fa-envelope-o" aria-hidden="true"></i> Email
           </a>
+          <Link href="/contact" className="mnav__btn" onClick={onClose}>
+            Get Quote
+          </Link>
         </div>
       </aside>
     </div>,

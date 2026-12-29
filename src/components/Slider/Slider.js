@@ -24,7 +24,7 @@ export default function Slider() {
     {
       title: "FROM FIBRE TO FINISHED PACKAGING",
       text: '"One-stop solution for all your packaging needs."',
-      image: "/assets/images/banner/slider-5.jpg",
+      image: "/assets/images/about/fiber-to-finish-v2.webp",
     },
     {
       logo: "/assets/images/logo/replast.png",

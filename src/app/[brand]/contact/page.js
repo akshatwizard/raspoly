@@ -1,4 +1,5 @@
 import React from "react";
+import ContactForm from "@/components/ContactForm/ContactForm";
 import { pageMetadata } from "@/config/seo";
 export function generateMetadata({ params }) {
   return pageMetadata(params, "/contact");
@@ -18,48 +19,7 @@ export default function page() {
               <div className="contact-wrapper position-relative overflow-hidden">
                 <div className="row">
                   <div className="col-lg-8">
-                    <form action="">
-                      <label className="mt-3" htmlFor="name">
-                        Name
-                      </label>
-                      <input
-                        className="form-control"
-                        type="text"
-                        name="name"
-                        autoComplete="name"
-                        placeholder="Name"
-                        id="name"
-                      />
-
-                      <label className="mt-3" htmlFor="email">
-                        Email
-                      </label>
-                      <input
-                        className="form-control"
-                        type="email"
-                        name="email"
-                        autoComplete="email"
-                        inputMode="email"
-                        placeholder="Email"
-                        id="email"
-                      />
-
-                      <label className="mt-3" htmlFor="message">
-                        Message
-                      </label>
-                      <textarea
-                        className="form-control"
-                        placeholder="Message"
-                        name="message"
-                        id="message"
-                      ></textarea>
-
-                      <input
-                        className="form-control mt-3 bg-dark text-white"
-                        type="submit"
-                        value="Send Message"
-                      />
-                    </form>
+                    <ContactForm />
                   </div>
                   <img loading="lazy" decoding="async"
                     className="contact-bg d-none d-lg-block"
@@ -82,28 +42,12 @@ export default function page() {
               <a href="mailto:sales@raspoly.com">sales@raspoly.com</a>
             </p>
             <p style={{ margin: "0" }}>
-              <span style={{ fontWeight: "700" }}>Phone/Whatsapp:-</span>{" "}
-              <a href="tel:+919236992823">+91 92369 92823</a>
-            </p>
-            <p style={{ margin: "0" }}>
-              <span style={{ fontWeight: "700" }}>Tel:-</span>{" "}
-              <a href="tel:+915422205200">0542-2205200</a>
-            </p>
-            <p style={{ margin: "0" }}>
               <span style={{ fontWeight: "700" }}>Works:-</span> D-4, Industrial
               Area, Ramnagar Chanduali – 221110, UP, INDIA
             </p>
             <div className="contact-actions">
-              <a href="tel:+919236992823" className="contact-actions__btn contact-actions__btn--solid">
-                Call us
-              </a>
-              <a
-                href="https://wa.me/919236992823"
-                className="contact-actions__btn"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                WhatsApp
+              <a href="mailto:sales@raspoly.com" className="contact-actions__btn contact-actions__btn--solid">
+                Email us
               </a>
               <a
                 href="https://www.google.com/maps/search/?api=1&query=Vinayak+Plaza+Maldahiya+Crossing+Varanasi"

@@ -73,12 +73,8 @@ export default function OurProducts() {
                 <h5 className="mt-2">Leno bags</h5>
               </div>
               <div className="slider text-center" >
-                <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/color.png" alt="Colour and Pigments" />
-                <h5 className="mt-2">Colour and Pigments</h5>
-              </div>
-              <div className="slider text-center" >
-                <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/Masterbatches.jpg" alt="Masterbatches" />
-                <h5 className="mt-2">Masterbatches</h5>
+                <img loading="lazy" decoding="async" src="https://www.raspoly.com/image/color.png" alt="Ink and Masterbatches" />
+                <h5 className="mt-2">Ink &amp; Masterbatches</h5>
               </div>
             </Carousel>
           </div>

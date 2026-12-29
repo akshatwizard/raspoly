@@ -11,17 +11,17 @@ export const PAGES = {
       "ISO 9001, 14001 and 22000 certified manufacturer of PP woven bags, FIBC jumbo bags, fabrics and yarn since 1983, with recycled-content options.",
   },
   "/about-us": {
-    title: "About Us: Packaging Manufacturer Since 1983",
+    title: "Our Story: Packaging Manufacturer Since 1983",
     description:
       "From one stitching machine in 1983 to integrated polypropylene packaging: the RAS Group story, our recycling work and our solar-powered production.",
   },
   "/what-we-do": {
-    title: "What We Do: Flexible Packaging Manufacturing",
+    title: "Our Work: Flexible Packaging Manufacturing",
     description:
       "FIBC, PP woven bags, fabrics, BOPP packaging, yarns and geotextiles: see how RAS Polytex's integrated manufacturing delivers customised flexible packaging.",
   },
   "/why-choose-ras-polytex": {
-    title: "Why Choose RAS Polytex",
+    title: "Our Strength: Why Choose RAS Polytex",
     description:
       "Manufacturing since 1983, over one million sq. ft. of infrastructure, 40,000+ metric tons of annual capacity and four locations in India: why customers choose RAS Polytex.",
   },
@@ -73,7 +73,7 @@ export const PAGES = {
   "/contact": {
     title: "Contact Us: Varanasi Office and Works",
     description:
-      "Phone, WhatsApp, email and addresses for our Varanasi office and Ramnagar works. Send an enquiry for FIBC, PP woven bags and fabrics.",
+      "Email and addresses for our Varanasi office and Ramnagar works. Send an enquiry for FIBC, PP woven bags and fabrics.",
   },
 
   // ---- Big bags (FIBC) ----
@@ -154,20 +154,15 @@ export const PAGES = {
     description:
       "BOPP laminated bags: cost-effective, eco-friendly packaging with high-quality multicolour printing on woven polypropylene.",
   },
-  "/laminated-unlaminated": {
-    title: "Laminated and Unlaminated PP Bags",
+  "/jute-bags": {
+    title: "Jute Bags: Natural-Fibre Packaging",
     description:
-      "Laminated and unlaminated polypropylene woven bags for durability, visual appeal and versatility across products.",
+      "Jute bags, Baxmatic bags and jute sand bags for potatoes, onions, nuts, coffee, cocoa, grains and pulses, from RAS Polytex.",
   },
   "/adstar": {
     title: "Block Bottom Bags",
     description:
       "Square-bottom (block bottom) bags: an ideal base for upright display, combining the advantages of traditional bag styles.",
-  },
-  "/pinch": {
-    title: "Pinch Bottom Bags",
-    description:
-      "Pinch bottom bags for dry bulk goods such as pet food, feed, seed and fertilizer.",
   },
   "/leno": {
     title: "Leno Bags",
@@ -242,14 +237,9 @@ export const PAGES = {
       "Polypropylene multifilament yarns in high and medium tenacity, available in three types.",
   },
   "/ink-reducers": {
-    title: "Woven Sack Inks, Colours and Pigments",
+    title: "Ink & Masterbatches: Woven Sack Inks and Colour Masterbatch",
     description:
-      "Low-viscosity, alcohol-based inks and reducers designed for printing on treated and untreated woven sacks.",
-  },
-  "/masterbatch": {
-    title: "Color and Additive Masterbatches",
-    description:
-      "Masterbatches: concentrated blends for coloring or enhancing polypropylene products, including color masterbatch.",
+      "Woven sack printing inks and reducers, plus colour, UV and calcium masterbatches for polypropylene and polyethylene products.",
   },
   "/geotextiles": {
     title: "Geotextile Fabric",
@@ -285,7 +275,6 @@ export const CANONICAL_ORIGIN = "https://www.raspoly.com";
 export const ORG = {
   name: "RAS Polytex Pvt. Ltd.",
   logo: "/assets/images/logo/logo.png",
-  phone: "+91-92369-92823",
   email: "sales@raspoly.com",
   foundingDate: "1983",
   address: {
@@ -349,21 +338,20 @@ export const PRODUCTS = {
   "/ventilated-bags": { category: "FIBC bulk bags", image: "/assets/images/FIBC/images.jfif" },
   "/ppws": { category: "Polypropylene woven bags", image: "/assets/images/small/ppws.jpeg" },
   "/bopp": { category: "Polypropylene woven bags", image: "/assets/images/small/bopp.jpeg" },
-  "/laminated-unlaminated": { category: "Polypropylene woven bags", image: "/assets/images/small/laminated.jpg" },
+  "/jute-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/jute-bags-2.webp" },
   "/adstar": { category: "Polypropylene woven bags", image: "/assets/images/small/Block-Bottom-bags-1.jpg" },
-  "/pinch": { category: "Polypropylene woven bags", image: "/assets/images/small/pinch.jpeg" },
   "/leno": { category: "Polypropylene woven bags", image: "/assets/images/small/leno.jpeg" },
   "/cargo-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/cargo-bag.jpg" },
   "/garden-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/garden-bag-new.webp" },
-  "/shopping-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/shopping.jpg" },
+  "/shopping-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/shopping-v2a.webp" },
   "/insect-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/insectrepellant.jpeg" },
   "/flame-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/flame.jpg" },
-  "/asbestos-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/asbestos-bag.jpg" },
+  "/asbestos-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/asbestos-bag-v2.webp" },
   "/dunnage-bags": { category: "Polypropylene woven bags", image: "/assets/images/small/dunnage.jpeg" },
   "/recycle-bags": { category: "Polypropylene woven bags", image: "/assets/images/about/ppwr-green-fibc.webp" },
   "/multifilament-yarn": { category: "Yarn, inks and masterbatch", image: "/assets/images/yarn/mf-yarn-banner.webp" },
   "/ink-reducers": { category: "Yarn, inks and masterbatch", image: "/assets/images/small/color&pigment.jpeg" },
-  "/masterbatch": { category: "Yarn, inks and masterbatch", image: "/assets/images/small/color.jpeg" },
+  "/roofunderlayment": { category: "Technical textiles", image: "/assets/images/small/roof-underlayment.webp" },
   "/geotextiles": { category: "Technical textiles", image: "/assets/images/small/Geotextile.jpeg" },
   "/lumber-wrap": { category: "Technical textiles", image: "/assets/images/about/lumber.jpeg" },
   "/pondlinear": { category: "Technical textiles", image: "/assets/images/small/pondliners.jpeg" },
