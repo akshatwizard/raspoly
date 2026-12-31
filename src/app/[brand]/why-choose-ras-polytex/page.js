@@ -132,10 +132,10 @@ export default function page() {
               h={432}
             />
             <Pic
-              src="/assets/images/about/whychoose-3-v2.webp"
+              src="/assets/images/about/whychoose-3-v3.webp"
               alt="Team members checking woven polypropylene fabric"
-              w={537}
-              h={252}
+              w={1200}
+              h={800}
             />
           </div>
         </div>

@@ -1,79 +1,79 @@
 import React from "react";
+import Link from "next/link";
 import { pageMetadata } from "@/config/seo";
 export function generateMetadata({ params }) {
   return pageMetadata(params, "/asbestos-bags");
 }
 
-
+// Small bag page (client content, Dec 2026).
 export default function page() {
   return (
-    <section className="sectionContainer">
-      <div className="container">
-        <div className="section-title-wrap without-tab mb-5">
-          <h1 className="section-title mb-3">Asbestos Bags</h1>
-        </div>
-        <div className="row bg-light p-4 rounded-4 row-gap-4">
-          <div className="col-lg-8 col-md-7 col-12">
-            <p>
-              <strong>Asbestos bags</strong> are specialized containers designed to safely store, transport, and handle asbestos materials. Given the health risks associated with asbestos exposure, these bags are manufactured with specific features to ensure safety and compliance with regulations.
-            </p>
+    <div className="sb sbx-asbestos-bags">
 
-            <h4>Materials:</h4>
-            <ol>
-              <li>
-                <strong>Durable and Heavy-Duty Fabrics</strong>: Asbestos bags are typically made from robust materials like woven polypropylene or heavy-duty plastic that can withstand tearing and puncturing.
-              </li>
-              <li>
-                <strong>Leak-Proof Design</strong>: Many bags are designed to be leak-proof to prevent any potential release of asbestos fibers.
-              </li>
-            </ol>
+<section className="hero">
+<div className="eyebrow">RAS Polytex · Small Bags / PPWB</div>
+<h1>Asbestos Bags</h1>
+<p className="lead">Asbestos bags are specialized containers designed to safely store, transport and handle asbestos materials. Manufactured with durable woven polypropylene construction for containment, handling and disposal of asbestos-containing materials.</p>
+<div className="specs">
+<span className="spec">Woven polypropylene</span>
+<span className="spec">Heavy-duty build</span>
+<span className="spec">Secure containment</span>
+<span className="spec">Warning labels</span>
+<span className="spec">Custom sizes</span>
+</div>
+</section>
+<section>
+<div className="head">
+<h2>Products</h2>
+<p>Specialized bags for safe handling, storage and transport of asbestos-containing materials.</p>
+</div>
+<div className="products">
+<article className="card">
+<div className="photo">
+<img src="/assets/images/small/asbestos-bag-v2.webp" alt="Asbestos Bags by RAS Polytex" />
+</div>
+<div className="body">
+<h3>Asbestos Bags</h3>
+<p>Robust woven polypropylene bags built to withstand tearing and puncturing. Designed for safe containment of asbestos materials during storage, handling and disposal.</p>
+</div>
+</article>
+<article className="card">
+<div className="photo" style={{ display: "flex", alignItems: "center", justifyContent: "center", padding: "28px 24px", background: "linear-gradient(145deg,#f7f9fc,#eef2f8)" }}>
+<div style={{ width: "100%" }}>
+<p style={{ margin: "0 0 12px", fontSize: "12px", fontWeight: "700", letterSpacing: ".12em", textTransform: "uppercase", color: "#92713a" }}>Typical uses</p>
+<p style={{ margin: "0", fontSize: "15px", lineHeight: "1.75", color: "#3d4a5c", fontWeight: "500" }}>Handling and disposal of asbestos-containing materials (ACMs), renovation and demolition projects, transport to licensed disposal facilities, and abatement work.</p>
+</div>
+</div>
+<div className="body">
+<h3>Handling & Disposal</h3>
+<p>Primarily used for safe handling, storage and disposal of asbestos-containing materials. Strong closures and clear warning labels support controlled containment throughout the process.</p>
+</div>
+</article>
+</div>
+</section>
+<section className="story">
+<div className="inner">
+<h2>Safe containment for hazardous materials</h2>
+<p>Asbestos bags from RAS Polytex are built from durable woven polypropylene for tear and puncture resistance. Secure closures and warning labels help keep asbestos materials contained during storage, transport and disposal, supporting safer handling on site.</p>
+<h3>Compliance & safety</h3>
+<p>These bags are intended for use in line with occupational health and safety requirements for hazardous materials. Proper handling, PPE and licensed disposal remain essential whenever asbestos-containing materials are moved or stored.</p>
+<div className="list">
+<span>Woven PP strength</span>
+<span>Secure closures</span>
+<span>Warning labels</span>
+<span>Containment focused</span>
+<span>Custom options</span>
+</div>
+</div>
+</section>
+<div className="contact">
+<div>
+<h3>Interested in Asbestos Bags?</h3>
+<p>Contact RAS Polytex to discuss size, construction and quantity options.</p>
+</div>
+<Link className="btn" href="/contact">Contact Us</Link>
+</div>
 
-            <h4>Design Features:</h4>
-            <ol>
-              <li>
-                <strong>Secure Closures</strong>: These bags often feature strong closures such as heat seals, zippers, or drawstrings to ensure that asbestos materials are contained and cannot escape.
-              </li>
-              <li>
-                <strong>Warning Labels</strong>: Asbestos bags are usually marked with clear warning labels indicating the hazardous nature of the contents, alerting handlers to take necessary precautions.
-              </li>
-            </ol>
-
-            <h4>Uses:</h4>
-            <ol>
-              <li>
-                <strong>Handling and Disposal</strong>: Asbestos bags are primarily used for the safe handling, storage, and disposal of asbestos-containing materials (ACMs). This is crucial in renovation, demolition, or abatement projects.
-              </li>
-              <li>
-                <strong>Transportation</strong>: They are used to transport asbestos materials to licensed disposal facilities, ensuring safe containment throughout the process.
-              </li>
-            </ol>
-
-            <h4>Compliance and Regulations:</h4>
-            <p>
-              Asbestos bags must comply with specific safety regulations and guidelines set by occupational health and safety agencies, ensuring that they meet the necessary standards for handling hazardous materials.
-            </p>
-
-            <h4>Safety Precautions:</h4>
-            <p>
-              Proper use of asbestos bags is essential to prevent the release of asbestos fibers, which can pose serious health risks, including lung diseases and cancer. Workers handling these bags should use personal protective equipment (PPE) and follow safe handling protocols.
-            </p>
-
-            <p>
-              Overall, asbestos bags play a critical role in managing asbestos safely, protecting both workers and the environment from the dangers associated with asbestos exposure.
-            </p>
-          </div>
-          <div className="col-lg-4 col-md-5 col-12">
-            <img loading="lazy" decoding="async"
-              src="/assets/images/small/asbestos-bag-v2.webp"
-              alt="Asbestos Bag"
-              width={111}
-              height={193}
-              className="rounded-2"
-              style={{ maxWidth: "220px", width: "100%", height: "auto" }}
-            />
-          </div>
-        </div>
-      </div>
-    </section>
+    </div>
   );
 }

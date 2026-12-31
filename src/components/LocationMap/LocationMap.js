@@ -12,7 +12,7 @@ export default function LocationMap() {
             </p>
           </div>
           <div className="col-lg-12">
-            <img loading="lazy" decoding="async" src="/assets/images/map.jpeg" alt="Map of RAS Polytex office and manufacturing locations in India" />
+            <img loading="lazy" decoding="async" src="/assets/images/map-v2.webp" alt="Map of RAS Polytex office and manufacturing locations in India" />
           </div>
         </div>
       </div>

@@ -39,8 +39,7 @@ const STEPS = [
     title: "Extrusion & Bag Making",
     text: "The recycled granules, with additives such as UV stabilisers where needed, are extruded into flat tapes. The tapes are stretched for strength and woven into fabric on circular looms. The fabric is coated or laminated if required, then printed, cut and stitched into PP woven bags and FIBC jumbo bags to each customer's specification. Every finished bag is inspected for size, strength and stitching quality before dispatch. This closes the loop and gives used plastic a new, useful life.",
     images: [
-      { src: "/assets/images/about/recycle-step-4a-v2.webp", alt: "Stitching a recycled polypropylene bag on an industrial sewing machine", w: 451, h: 677 },
-      { src: "/assets/images/about/recycled-black-bag.webp", alt: "Black recycled polypropylene FIBC bag", w: 750, h: 750 },
+      { src: "/assets/images/about/recycle-step-4-v3.webp", alt: "Black recycled polypropylene FIBC bag, 100% recycled PP, AENOR certified", w: 464, h: 462 },
     ],
   },
 ];

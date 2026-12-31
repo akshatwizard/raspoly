@@ -228,7 +228,7 @@ const CREDS = [
   "ISO 9001",
   "ISO 14001",
   "ISO 22000",
-  "ZED Bronze",
+  "ZED Gold",
   "IFIBCA Member",
   "AEO Certified",
   "One Star Export House",

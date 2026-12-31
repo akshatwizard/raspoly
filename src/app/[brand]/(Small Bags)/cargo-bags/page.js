@@ -1,80 +1,79 @@
 import React from "react";
+import Link from "next/link";
 import { pageMetadata } from "@/config/seo";
 export function generateMetadata({ params }) {
   return pageMetadata(params, "/cargo-bags");
 }
 
-
+// Small bag page (client content, Dec 2026).
 export default function page() {
   return (
-    <section className="sectionContainer">
-      <div className="container">
-        <div className="section-title-wrap without-tab mb-5">
-          <h1 className="section-title mb-3">cargo bag</h1>
-        </div>
-        <div className="row bg-light p-4 rounded-4 row-gap-4">
-          <div className="col-lg-8 col-md-7 col-12">
-            <p>
-              A <strong>cargo bag</strong> is a versatile, durable bag designed for transporting a variety of goods, especially larger items or bulk quantities. Cargo bags are commonly used in settings like travel, outdoor activities, and shipping, and they come in various shapes and sizes to accommodate different needs. Here are some key features and characteristics of cargo bags:
-            </p>
-            <h4>Materials:</h4>
-            <ol>
-              <li>
-                <strong>Durable Fabrics</strong>: Cargo bags are typically made from tough, weather-resistant materials such as nylon, polyester, or heavy-duty canvas. These materials help protect contents from moisture, dirt, and wear.
-              </li>
-              <li>
-                <strong>Reinforced Seams</strong>: Many cargo bags have reinforced seams for added durability, especially if they are designed to carry heavy loads.
-              </li>
-            </ol>
-            <h4>Design Features:</h4>
-            <ol>
-              <li>
-                <strong>Spacious Interior</strong>: Cargo bags often have a large, open interior that makes it easy to load and unload items. Some bags may include multiple compartments or pockets for organization.
-              </li>
-              <li>
-                <strong>Handles and Straps</strong>: They usually come with sturdy handles and adjustable shoulder straps for easy carrying. Some models may have padded straps for comfort, especially during long periods of transport.
-              </li>
-              <li>
-                <strong>Closure Systems</strong>: Cargo bags may feature zippers, buckles, or drawstring closures to keep items secure during transport.
-              </li>
-            </ol>
+    <div className="sb sbx-cargo-bags">
 
-            <h4>Types of Cargo Bags:</h4>
-            <ol>
-              <li>
-                <strong>Travel Cargo Bags</strong>: Used for travel or outdoor adventures, these bags often have additional features like wheels for easy transport and may be designed to fit in the overhead compartments of airplanes.
-              </li>
-              <li>
-                <strong>Sports Cargo Bags</strong>: Designed for carrying sports equipment, these bags are spacious and durable, catering to items like helmets, pads, and balls.
-              </li>
-              <li>
-                <strong>Utility Cargo Bags</strong>: Often used in professional settings, these bags are designed to carry tools, equipment, or supplies, making them popular among tradespeople and contractors.
-              </li>
-            </ol>
+<section className="hero">
+<div className="eyebrow">RAS Polytex · PP woven packaging</div>
+<h1>Cargo Bags</h1>
+<p className="lead">PP woven cargo bags are durable woven polypropylene bags for moving and storing bulk goods and larger loads. Built from the same industrial woven fabric used across our small-bag range, they handle rough handling in warehouses, trucks and container shipping.</p>
+<div className="specs">
+<span className="spec">Woven PP fabric</span>
+<span className="spec">Heavy-duty</span>
+<span className="spec">Bulk capacity</span>
+<span className="spec">Reinforced build</span>
+<span className="spec">Custom sizes</span>
+</div>
+</section>
+<section>
+<div className="head">
+<h2>Products</h2>
+<p>Woven polypropylene cargo bags for industrial transport and storage.</p>
+</div>
+<div className="products">
+<article className="card">
+<div className="photo">
+<img src="/assets/images/small/cargo-bag.jpg" alt="PP woven cargo bags" />
+</div>
+<div className="body">
+<h3>PP Woven Cargo Bags</h3>
+<p>Strong woven polypropylene bags for bulk and larger items. Open, loadable design with sturdy construction so bags stand up to repeated lifting, stacking and transit.</p>
+</div>
+</article>
+<article className="card">
+<div className="photo" style={{ display: "flex", alignItems: "center", justifyContent: "center", padding: "28px 24px", background: "linear-gradient(145deg,#f7f9fc,#eef2f8)" }}>
+<div style={{ width: "100%" }}>
+<p style={{ margin: "0 0 12px", fontSize: "12px", fontWeight: "700", letterSpacing: ".12em", textTransform: "uppercase", color: "#92713a" }}>Typical use</p>
+<p style={{ margin: "0", fontSize: "15px", lineHeight: "1.75", color: "#3d4a5c", fontWeight: "500" }}>Shipping and storage of bulk materials and products in industrial, warehouse and logistics settings — where capacity and fabric strength matter more than retail styling.</p>
+</div>
+</div>
+<div className="body">
+<h3>Industrial & Logistics</h3>
+<p>Used to move goods between plants, warehouses and transport. Optional print, coated fabric and handle or loop options can be matched to the load and handling method.</p>
+</div>
+</article>
+</div>
+</section>
+<section className="story">
+<div className="inner">
+<h2>Built for cargo work</h2>
+<p>Woven PP tape fabric gives high tear and puncture resistance relative to weight. Reinforced seams support heavier fills. Bags can be specified by size, fabric GSM and closure style for the product and route.</p>
+<h3>Practical advantages</h3>
+<p>Lightweight compared with rigid containers, yet strong enough for bulk packing. Fold flat when empty to save space. Polypropylene is recyclable in standard PP streams. Custom dimensions help fit pallets, trucks and storage racks.</p>
+<div className="list">
+<span>Woven PP strength</span>
+<span>Bulk loading</span>
+<span>Warehouse & transit</span>
+<span>Custom sizing</span>
+<span>Recyclable PP</span>
+</div>
+</div>
+</section>
+<div className="contact">
+<div>
+<h3>Interested in Cargo Bags?</h3>
+<p>Contact RAS Polytex to discuss size, fabric and handling options.</p>
+</div>
+<Link className="btn" href="/contact">Contact Us</Link>
+</div>
 
-            <h4>Uses:</h4>
-            <ol>
-              <li>
-                <strong>Travel</strong>: Cargo bags are great for vacations, road trips, or camping, allowing travelers to pack clothing, gear, and supplies efficiently.
-              </li>
-              <li>
-                <strong>Sports and Recreation</strong>: They are ideal for athletes or outdoor enthusiasts who need to transport equipment, clothing, and other necessities.
-              </li>
-              <li>
-                <strong>Shipping and Storage</strong>: In industrial or shipping contexts, cargo bags can be used to move bulk materials or products.
-              </li>
-            </ol>
-            <p>Overall, cargo bags are valued for their durability, capacity, and versatility, making them suitable for a wide range of applications.</p>
-          </div>
-          <div className="col-lg-4 col-md-5 col-12">
-            <img loading="lazy" decoding="async"
-              src="/assets/images/small/cargo-bag.jpg"
-              alt="Cargo Bags"
-              className="rounded-2"
-            />
-          </div>
-        </div>
-      </div>
-    </section>
+    </div>
   );
 }

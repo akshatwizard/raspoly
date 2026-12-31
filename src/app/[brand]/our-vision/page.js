@@ -112,10 +112,10 @@ export default function page() {
           </div>
           <div className="ap-split__media ap-split__media--flat">
             <Pic
-              src="/assets/images/map.jpeg"
+              src="/assets/images/map-v2.webp"
               alt="World map showing RAS Polytex and the countries it ships to"
-              w={2400}
-              h={939}
+              w={1938}
+              h={812}
             />
           </div>
         </div>

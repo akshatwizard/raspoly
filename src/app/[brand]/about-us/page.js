@@ -92,6 +92,75 @@ export default function page() {
           </div>
         </div>
       </section>
+
+      <section className="sectionContainer leadership">
+        <div className="container">
+          <div className="section-title-wrap without-tab mb-5">
+            <h2 className="section-title mb-3">Leadership – The Next Generation</h2>
+          </div>
+
+          <div className="lead-person">
+            <div className="lead-person__media">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="/assets/images/about/amit-choudhary.webp"
+                alt="Mr. Amit Chaudhary, Director, RAS Polytex"
+                width="400"
+                height="400"
+              />
+            </div>
+            <div className="lead-person__body">
+              <h3>Mr. Amit Chaudhary <span>Director</span></h3>
+              <p>
+                Mr. Amit Chaudhary, a qualified Chartered Accountant by
+                profession, plays an important role in the continued growth and
+                development of RAS Polytex. With his strong financial
+                understanding, strategic vision and extensive business
+                experience, he contributes to strengthening the company's
+                operations and long-term business relationships. His focus on
+                business excellence, financial discipline and sustainable growth
+                helps the company move forward while maintaining its commitment
+                to quality and customer satisfaction.
+              </p>
+            </div>
+          </div>
+
+          <div className="lead-person lead-person--rev">
+            <div className="lead-person__media">
+              <div className="lead-person__placeholder" role="img" aria-label="Photo of Mr. Gautam Chaudhary coming soon">
+                <i className="fa fa-user" aria-hidden="true"></i>
+                <span>Photo coming soon</span>
+              </div>
+            </div>
+            <div className="lead-person__body">
+              <h3>Mr. Gautam Chaudhary <span>Director</span></h3>
+              <p>
+                Mr. Gautam Chaudhary brings a progressive business approach and
+                strong management capabilities to RAS Polytex. With his academic
+                background from Banaras Hindu University (BHU) and an MBA
+                qualification, he contributes to business strategy, management
+                and organisational development. His forward-thinking approach,
+                focus on operational excellence and commitment to innovation
+                support the company's continued expansion and evolving presence
+                in the global packaging industry.
+              </p>
+            </div>
+          </div>
+
+          <div className="lead-legacy">
+            <h3>A Legacy of Experience, A Vision for the Future</h3>
+            <p>
+              Together, the leadership of RAS Polytex represents a blend of
+              entrepreneurial experience, professional expertise and
+              forward-looking vision. Building on the foundation established by
+              Shri Ramesh Chaudhary, the next generation continues to strengthen
+              the company's capabilities, embrace innovation and create lasting
+              value for customers and business partners worldwide.
+            </p>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

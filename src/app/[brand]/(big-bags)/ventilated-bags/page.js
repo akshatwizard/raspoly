@@ -1,45 +1,107 @@
 import React from "react";
+import Link from "next/link";
 import { pageMetadata } from "@/config/seo";
 export function generateMetadata({ params }) {
   return pageMetadata(params, "/ventilated-bags");
 }
 
-
+// FIBC product page (client content, Dec 2026).
 export default function page() {
   return (
-    <section className="sectionContainer">
-      <div className="container">
-        <div className="section-title-wrap without-tab mb-5">
-          <h1 className="section-title mb-3">Ventilated FIBC Bags</h1>
-        </div>
-        <div className="row bg-light p-4 rounded-4 row-gap-4">
-          <div className="col-lg-8 col-md-7 col-12">
-            <p>
-              A <strong>Ventilated FIBC (Flexible Intermediate Bulk Container) Bag</strong> is a type of bulk bag designed with air vents integrated into the woven fabric. These air vents, which are essentially mesh panels, allow for effective air circulation inside the bag. This helps prevent moisture buildup and keeps the contents dry and well-ventilated. The primary purpose of these bags is to maintain product freshness, reduce condensation, and prevent mold or spoilage, especially for items that require airflow for preservation.
-            </p>
-            <p>The <strong>key features</strong> of Ventilated FIBC bags include:</p>
-            <ul>
-              <li><strong>Airflow</strong>: Mesh fabric allows air to circulate freely, reducing moisture retention.</li>
-              <li><strong>Moisture Prevention</strong>: Prevents dampness, spoilage, and mold growth by keeping contents dry.</li>
-              <li><strong>Durable Construction</strong>: Made of strong woven polypropylene fabric for strength and longevity.</li>
-              <li><strong>Customization</strong>: Can be tailored in size, shape, and venting pattern to meet specific requirements.</li>
-            </ul>
-            <p>The <strong>industries</strong> that use Ventilated FIBC bags include:</p>
-            <ol>
-              <li><strong>Agriculture</strong>: Primarily used for storing and transporting fresh produce like potatoes, onions, garlic, and fruits, which require good ventilation to remain fresh.</li>
-              <li><strong>Wood</strong>: Ideal for wood pellets, firewood, or logs, which need to stay dry and well-ventilated to prevent moisture damage.</li>
-              <li><strong>Seeds and Grains</strong>: Helps maintain the quality of grains and seeds by allowing airflow, preventing mold and spoilage.</li>
-              <li><strong>Horticulture</strong>: Used for transporting plants, soil, and organic materials that benefit from air circulation.</li>
-            </ol>
-            <p>
-              Ventilated FIBC bags offer an effective solution for industries that need to protect products from moisture while still ensuring proper airflow.
-            </p>
-          </div>
-          <div className="col-lg-4 col-md-5 col-12">
-          <img loading="lazy" decoding="async" src="/assets/images/FIBC/images.jfif" alt="Ventilated FIBC Bags" className="rounded-2 w-100" />
-          </div>
-        </div>
-      </div>
-    </section>
+    <div className="fs">
+
+<section className="hero" aria-labelledby="hero-title">
+<div className="wrap">
+<div className="hero-grid">
+<div>
+<p className="eyebrow">Bulk Packaging Solutions</p>
+<h1 id="hero-title">Ventilated Bags</h1>
+<p className="hero-lead">Ventilated FIBC Bags use airflow openings or mesh sections to encourage air circulation around packed products. They are intended for applications where ventilation is beneficial during storage and transportation.</p>
+<p className="hero-lead">The ventilation pattern and bag construction should be selected according to the product, storage environment and handling requirements.</p>
+<ul className="chips" aria-label="Highlights">
+<li>Air Circulation</li>
+<li>Agricultural Packaging</li>
+<li>Product-Specific Design</li>
+</ul>
+<div className="cta-row">
+<Link className="btn btn-primary" href="/contact">Contact RAS Polytex</Link>
+<a className="btn btn-ghost" href="#features">Key Features</a>
+</div>
+</div>
+<div className="hero-media">
+<figure>
+<img src="/assets/images/FIBC/images.jfif" alt="Ventilated FIBC Bags by RAS Polytex" />
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section className="variant" id="features">
+<div className="wrap">
+<div className="section-head">
+<p className="kicker">Practical design details</p>
+<h2>Key Features</h2>
+<p>Practical design details for everyday bulk packaging operations.</p>
+</div>
+<div className="cards">
+<article className="card">
+<div className="icon">01</div>
+<h3>Airflow Panels</h3>
+<p>Ventilation openings or mesh sections allow air to circulate.</p>
+</article>
+<article className="card">
+<div className="icon">02</div>
+<h3>Product-Specific Use</h3>
+<p>Designed for products that benefit from airflow during storage or transit.</p>
+</article>
+<article className="card">
+<div className="icon">03</div>
+<h3>Woven Construction</h3>
+<p>Woven polypropylene fabric forms the main bag structure.</p>
+</article>
+<article className="card">
+<div className="icon">04</div>
+<h3>Ventilation Choices</h3>
+<p>Panel placement and size should be matched to the application.</p>
+</article>
+<article className="card">
+<div className="icon">05</div>
+<h3>Agricultural Uses</h3>
+<p>May suit selected produce such as onions, potatoes or firewood.</p>
+</article>
+<article className="card">
+<div className="icon">06</div>
+<h3>Storage Considerations</h3>
+<p>Ventilation does not replace appropriate moisture and storage management.</p>
+</article>
+</div>
+</div>
+</section>
+<section className="variant band">
+<div className="wrap">
+<div className="section-head">
+<p className="kicker">Use cases</p>
+<h2>Bulk Packaging for Diverse Industries</h2>
+<p>Ventilated bags can be considered for compatible products that need airflow. The final design should account for product type, environmental conditions and transport requirements.</p>
+</div>
+<ul className="apps">
+<li>Selected agricultural produce</li>
+<li>Onions and potatoes</li>
+<li>Firewood</li>
+<li>Other products requiring airflow</li>
+</ul>
+</div>
+</section>
+<section className="cta-band">
+<div className="wrap cta-inner">
+<div>
+<h2>Looking for the right FIBC bag?</h2>
+<p>Share your material, size and handling requirements with the RAS Polytex team.</p>
+</div>
+<Link className="btn btn-light" href="/contact">Contact RAS Polytex</Link>
+</div>
+</section>
+
+    </div>
   );
 }

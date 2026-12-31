@@ -55,8 +55,8 @@ export default function page() {
           */}
           <div className="col-lg-4 col-md-6 col-6 ">
             <div className="border rounded p-3 asd">
-              <CertImg src="/assets/images/certificate/zed-bronze.jpeg" alt="ZED Bronze" />
-              <p className="w-100 text-center mt-3 fs-5">ZED Bronze</p>
+              <CertImg src="/assets/images/certificate/zed-gold.jpeg" alt="ZED Gold Certificate" />
+              <p className="w-100 text-center mt-3 fs-5">ZED Gold</p>
             </div>
           </div>
           <div className="col-lg-4 col-md-6 col-6 ">

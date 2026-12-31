@@ -1,80 +1,79 @@
 import React from "react";
+import Link from "next/link";
 import { pageMetadata } from "@/config/seo";
 export function generateMetadata({ params }) {
   return pageMetadata(params, "/insect-bags");
 }
 
-
+// Small bag page (client content, Dec 2026).
 export default function page() {
   return (
-    <section className="sectionContainer">
-      <div className="container">
-        <div className="section-title-wrap without-tab mb-5">
-          <h1 className="section-title mb-3">Insect Repellent Bag</h1>
-        </div>
-        <div className="row bg-light p-4 rounded-4 row-gap-4">
-          <div className="col-lg-8 col-md-7 col-12">
-            <p>
-              An <strong>insect repellent bag</strong> is a specialized bag designed to keep insects away from stored items, particularly food, clothing, or camping gear. These bags often contain built-in insect-repellent properties, making them useful for outdoor activities, travel, and long-term storage. 
-            </p>
+    <div className="sb sbx-insect-bags">
 
-            <h4>Materials:</h4>
-            <ol>
-              <li>
-                <strong>Insect-Repellent Fabrics</strong>: Many insect repellent bags are made from fabrics treated with insect-repelling chemicals, such as permethrin, which deter bugs without harming humans.
-              </li>
-              <li>
-                <strong>Durable and Weather-Resistant</strong>: These bags are typically made from durable materials like nylon or polyester, which are resistant to wear and tear and may also offer some level of water resistance.
-              </li>
-            </ol>
+<section className="hero">
+<div className="eyebrow">RAS Polytex · Small Bags / PPWB</div>
+<h1>Insect Repellent Bags</h1>
+<p className="lead">An insect repellent bag is a specialized bag designed to keep insects away from stored items, particularly food products. These bags help protect contents during storage and handling where pest risk is a concern.</p>
+<div className="specs">
+<span className="spec">Food product protection</span>
+<span className="spec">Insect-repellent properties</span>
+<span className="spec">Storage & transport</span>
+<span className="spec">Pest deterrent</span>
+<span className="spec">Custom sizes</span>
+</div>
+</section>
+<section>
+<div className="head">
+<h2>Products</h2>
+<p>Bags built to keep insects away from stored goods, especially food.</p>
+</div>
+<div className="products">
+<article className="card">
+<div className="photo">
+<img src="/assets/images/small/insectrepellant.jpeg" alt="Insect Repellent Bags by RAS Polytex" />
+</div>
+<div className="body">
+<h3>Insect Repellent Bags</h3>
+<p>Specialized bags designed to keep insects away from stored items. Useful for protecting food and other packed goods during storage and long-term holding.</p>
+</div>
+</article>
+<article className="card">
+<div className="photo" style={{ display: "flex", alignItems: "center", justifyContent: "center", padding: "28px 24px", background: "linear-gradient(145deg,#f7f9fc,#eef2f8)" }}>
+<div style={{ width: "100%" }}>
+<p style={{ margin: "0 0 12px", fontSize: "12px", fontWeight: "700", letterSpacing: ".12em", textTransform: "uppercase", color: "#92713a" }}>Typical uses</p>
+<p style={{ margin: "0", fontSize: "15px", lineHeight: "1.75", color: "#3d4a5c", fontWeight: "500" }}>Food products, dry commodities, grain and agricultural packing, long-term storage of bagged goods, and transport where insect risk is high.</p>
+</div>
+</div>
+<div className="body">
+<h3>Storage & Food Protection</h3>
+<p>Used where pests can damage or contaminate packed products — from warehouse storage to supply-chain movement of food and dry goods that need insect protection.</p>
+</div>
+</article>
+</div>
+</section>
+<section className="story">
+<div className="inner">
+<h2>Protection for stored goods</h2>
+<p>Insect repellent bags from RAS Polytex are made for situations where pests can damage or contaminate packed products. The focus is on keeping insects away from stored items — particularly food — so quality and safety are maintained through storage and handling.</p>
+<h3>Benefits</h3>
+<p>Helps prevent infestations of pests in stored goods. Practical for industrial and agricultural packaging where food and dry commodities need extra protection. Bags can be supplied in sizes that match your packing and product weight requirements.</p>
+<div className="list">
+<span>Food-focused protection</span>
+<span>Pest deterrent</span>
+<span>Storage ready</span>
+<span>Industrial packaging</span>
+<span>Custom options</span>
+</div>
+</div>
+</section>
+<div className="contact">
+<div>
+<h3>Interested in Insect Repellent Bags?</h3>
+<p>Contact RAS Polytex to discuss size, treatment and quantity options.</p>
+</div>
+<Link className="btn" href="/contact">Contact Us</Link>
+</div>
 
-            <h4>Design Features:</h4>
-            <ol>
-              <li>
-                <strong>Sealed Closure</strong>: Insect repellent bags often have secure closures, such as zippers or drawstrings, to keep contents sealed and protected from insects.
-              </li>
-              <li>
-                <strong>Pockets and Compartments</strong>: Some bags feature additional pockets for organizing smaller items, ensuring easy access while keeping everything secure.
-              </li>
-              <li>
-                <strong>Lightweight and Portable</strong>: Designed for convenience, these bags are usually lightweight and easy to carry, making them suitable for travel and outdoor adventures.
-              </li>
-            </ol>
-
-            <h4>Uses:</h4>
-            <ol>
-              <li>
-                <strong>Camping and Hiking</strong>: Insect repellent bags are ideal for storing food, clothes, or gear while camping or hiking, helping to prevent insects from getting into supplies.
-              </li>
-              <li>
-                <strong>Travel</strong>: They can be used to protect clothing and personal items from insect infestations while traveling, especially in areas where pests are common.
-              </li>
-              <li>
-                <strong>Storage</strong>: These bags are useful for long-term storage of items like blankets, clothing, or outdoor gear, keeping them safe from moths and other insects.
-              </li>
-            </ol>
-
-            <h4>Benefits:</h4>
-            <ol>
-              <li>
-                <strong>Protection Against Infestations</strong>: Insect repellent bags help prevent infestations of pests, protecting your belongings and reducing the risk of insect bites.
-              </li>
-              <li>
-                <strong>Convenience</strong>: They offer a practical solution for outdoor enthusiasts and travelers who want to safeguard their gear and supplies from insects.
-              </li>
-            </ol>
-
-            <p>Overall, insect repellent bags are a valuable tool for anyone who spends time outdoors or needs to store items long-term, combining functionality with protective features to keep insects at bay.</p>
-          </div>
-          <div className="col-lg-4 col-md-5 col-12">
-            <img loading="lazy" decoding="async"
-              src="/assets/images/small/insectrepellant.jpeg"
-              alt="Insect Repellent Bag"
-              className="rounded-2"
-            />
-          </div>
-        </div>
-      </div>
-    </section>
+    </div>
   );
 }

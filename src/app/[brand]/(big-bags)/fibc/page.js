@@ -114,31 +114,31 @@ export default function page() {
 </div>
 <div className="cards five">
 <article className="card">
-<div className="diagram"><img src="/assets/images/FIBC/variants/stitching-1-v2.webp" alt="Standard Overlock + Safety Stitch" loading="lazy" decoding="async" /></div>
+<div className="diagram"><img src="/assets/images/FIBC/variants/stitching-1-v3.webp" alt="Standard Overlock + Safety Stitch" loading="lazy" decoding="async" /></div>
 <h3>Standard Overlock + Safety Stitch</h3>
 <p>A high-strength industrial seam that combines overlock edge binding with a chain safety stitch.</p>
 <span className="best"><b>Best for</b> Standard dry granular loads</span>
 </article>
 <article className="card">
-<div className="diagram"><img src="/assets/images/FIBC/variants/stitching-2-v2.webp" alt="Single Sift-Proof (Dust-Proof) Seam" loading="lazy" decoding="async" /></div>
+<div className="diagram"><img src="/assets/images/FIBC/variants/stitching-2-v3.webp" alt="Single Sift-Proof (Dust-Proof) Seam" loading="lazy" decoding="async" /></div>
 <h3>Single Sift-Proof (Dust-Proof) Seam</h3>
 <p>A single filler cord or non-woven felt strip is built into the seam to stop fine powders leaking out.</p>
 <span className="best"><b>Best for</b> Fine powders that sift through plain seams</span>
 </article>
 <article className="card">
-<div className="diagram"><img src="/assets/images/FIBC/variants/stitching-3-v2.webp" alt="Double / Triple Sift-Proof Seam" loading="lazy" decoding="async" /></div>
+<div className="diagram"><img src="/assets/images/FIBC/variants/stitching-3-v3.webp" alt="Double / Triple Sift-Proof Seam" loading="lazy" decoding="async" /></div>
 <h3>Double / Triple Sift-Proof Seam</h3>
 <p>Two or three layers of filler cord or felt seal the vertical and base seams.</p>
 <span className="best"><b>Best for</b> Ultra-fine powders, flour, pigments, chemicals</span>
 </article>
 <article className="card">
-<div className="diagram"><img src="/assets/images/FIBC/variants/stitching-4-v2.webp" alt="Flat / Chain Stitch & Hemmed Top Stitch" loading="lazy" decoding="async" /></div>
+<div className="diagram"><img src="/assets/images/FIBC/variants/stitching-4-v3.webp" alt="Flat / Chain Stitch & Hemmed Top Stitch" loading="lazy" decoding="async" /></div>
 <h3>Flat / Chain Stitch & Hemmed Top Stitch</h3>
 <p>Clean, reinforced edge finishing along the top of the bag.</p>
 <span className="best"><b>Best for</b> Open-top bags, duffle skirts, spout attachments</span>
 </article>
 <article className="card">
-<div className="diagram"><img src="/assets/images/FIBC/variants/stitching-5-v2.webp" alt="Heavy-Duty Loop Reinforcement Stitching" loading="lazy" decoding="async" /></div>
+<div className="diagram"><img src="/assets/images/FIBC/variants/stitching-5-v3.webp" alt="Heavy-Duty Loop Reinforcement Stitching" loading="lazy" decoding="async" /></div>
 <h3>Heavy-Duty Loop Reinforcement Stitching</h3>
 <p>Cross-box and bar-tack stitching secures the lifting loops to the bag body.</p>
 <span className="best"><b>Best for</b> 5:1 and 6:1 safety factors</span>
@@ -153,36 +153,23 @@ export default function page() {
 <div>
 <p className="kicker">Variant 3</p>
 <h2 id="folds-title">Types of FIBC Folds</h2>
-<p>Common ways to fold empty FIBC bags for compact handling, storage and dispatch. The exact fold depends on bag construction and the customer's packing line.</p>
+<p>Three practical fold styles for compact handling, storage and dispatch. The exact fold depends on bag construction and the customer’s packing line.</p>
 </div>
 </div>
 <div className="cards">
 <article className="card">
-<div className="diagram"><img src="/assets/images/FIBC/variants/fold-1-v2.webp" alt="Flat Fold" loading="lazy" decoding="async" /></div>
-<h3>Flat Fold</h3><p>The empty bag is laid flat with its panels aligned, creating a low-profile pack for stacking and storage.</p><span className="best"><b>Best for</b> Simple palletising and storage</span>
+<div className="diagram"><img src="/assets/images/FIBC/variants/fold-j-v3.webp" alt="J Fold" loading="lazy" decoding="async" /></div>
+<h3>J Fold</h3><p>The bag panels are folded inward in a J-shaped profile to create a neat, compact form for handling and storage.</p><span className="best"><b>Best for</b> Compact packing and organised storage</span>
 </article>
 <article className="card">
-<div className="diagram"><img src="/assets/images/FIBC/variants/fold-2-v2.webp" alt="Accordion / Side-Gusset Fold" loading="lazy" decoding="async" /></div>
-<h3>Accordion / Side-Gusset Fold</h3><p>The sides fold inward along the gussets so the bag forms a compact, layered bundle.</p><span className="best"><b>Best for</b> Gusseted bags and compact packing</span>
+<div className="diagram"><img src="/assets/images/FIBC/variants/fold-inside-v3.webp" alt="Inside Fold" loading="lazy" decoding="async" /></div>
+<h3>Inside Fold</h3><p>The side panels are tucked inward within the bag, helping reduce the folded profile for storage and dispatch.</p><span className="best"><b>Best for</b> Space-conscious storage and handling</span>
 </article>
 <article className="card">
-<div className="diagram"><img src="/assets/images/FIBC/variants/fold-3-v2.webp" alt="Butterfly Fold" loading="lazy" decoding="async" /></div>
-<h3>Butterfly Fold</h3><p>The bag panels are folded inward in stages, bringing the sides toward the centre to create a neat, compact bundle.</p><span className="best"><b>Best for</b> Neat, space-saving dispatch packs</span>
-</article>
-<article className="card">
-<div className="diagram"><img src="/assets/images/FIBC/variants/fold-4-v2.webp" alt="Layered Fold" loading="lazy" decoding="async" /></div>
-<h3>Layered Fold</h3><p>The bag is folded over itself in broad layers to reduce its packed height and keep the panels together.</p><span className="best"><b>Best for</b> Bulk packing and warehouse handling</span>
-</article>
-<article className="card">
-<div className="diagram"><img src="/assets/images/FIBC/variants/fold-5-v2.webp" alt="Cross Fold" loading="lazy" decoding="async" /></div>
-<h3>Cross Fold</h3><p>The flattened bag is folded across its width to make a smaller rectangular pack for handling.</p><span className="best"><b>Best for</b> Compact bundles for shipment</span>
-</article>
-<article className="card">
-<div className="diagram"><img src="/assets/images/FIBC/variants/fold-6-v2.webp" alt="Compact Bale Pack" loading="lazy" decoding="async" /></div>
-<h3>Compact Bale Pack</h3><p>Folded bags are aligned and secured into a compact bale or pallet-ready stack according to the dispatch method.</p><span className="best"><b>Best for</b> Export shipping and inventory control</span>
+<div className="diagram"><img src="/assets/images/FIBC/variants/fold-butterfly-v3.webp" alt="Butterfly Fold" loading="lazy" decoding="async" /></div>
+<h3>Butterfly Fold</h3><p>The outer panels are folded inward in stages to form a compact bundle that is easier to stack and move.</p><span className="best"><b>Best for</b> Neat stacking and compact dispatch</span>
 </article>
 </div>
-<p className="fold-note" style={{ margin: "18px 0 0", color: "#596176", fontSize: "13px" }}>Note: Fold names and packing methods can vary by customer, bag design and packing equipment. Confirm the preferred fold with the RAS Polytex team when ordering.</p>
 </div>
 </section>
 <section className="variant band" id="inlet" aria-labelledby="inlet-title">

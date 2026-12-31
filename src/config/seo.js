@@ -274,7 +274,7 @@ export const CANONICAL_ORIGIN = "https://www.raspoly.com";
 
 export const ORG = {
   name: "RAS Polytex Pvt. Ltd.",
-  logo: "/assets/images/logo/logo.png",
+  logo: "/assets/images/logo/logo-v2.png",
   email: "sales@raspoly.com",
   foundingDate: "1983",
   address: {

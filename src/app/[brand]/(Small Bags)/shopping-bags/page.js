@@ -1,104 +1,79 @@
 import React from "react";
+import Link from "next/link";
 import { pageMetadata } from "@/config/seo";
 export function generateMetadata({ params }) {
   return pageMetadata(params, "/shopping-bags");
 }
 
-
+// Small bag page (client content, Dec 2026).
 export default function page() {
   return (
-    <section className="sectionContainer">
-      <div className="container">
-        <div className="section-title-wrap without-tab mb-5">
-          <h1 className="section-title mb-3">shopping bag</h1>
-        </div>
-        <div className="row bg-light p-4 rounded-4 row-gap-4">
-          <div className="col-lg-8 col-md-7 col-12">
-            <p>
-              A <strong>shopping bag</strong> is a large bag designed to carry
-              items purchased in stores or markets, providing convenience and
-              ease of transport for shoppers. These bags typically feature
-              handles, which can be either short or long, allowing for
-              comfortable carrying by hand or over the shoulder.
-            </p>
-            <h4>Materials:</h4>
-            <ol>
-              <li>
-                <strong>Paper</strong>: Often made from recycled materials,
-                paper bags are biodegradable and come in various strengths and
-                styles. They may have a kraft paper finish for a rustic look or
-                be coated for additional durability and moisture resistance
-              </li>
-              <li>
-                <strong>Plastic</strong>: These bags are lightweight and
-                water-resistant, making them a popular choice for grocery
-                shopping. They can be either single-use (thin, grocery-style
-                bags) or reusable (thicker, sturdier bags). Reusable plastic
-                bags often have reinforced handles for added strength.
-              </li>
-              <li>
-                <strong>Cloth</strong>: Made from materials like cotton, canvas,
-                or non-woven polypropylene, cloth bags are durable and reusable.
-                They come in various designs and colors, and many people prefer
-                them for their sustainability, as they reduce the need for
-                single-use plastic bags.
-              </li>
-            </ol>
-            <h4>Design Features:</h4>
-            <ol>
-              <li>
-                <strong>Handles</strong>: The handles can be made from the same
-                material as the bag or from different materials like rope or
-                fabric for added comfort and strength. Some bags may have padded
-                handles for extra comfort during extended use.
-              </li>
-              <li>
-                <strong>Size and Capacity</strong>: Shopping bags come in
-                various sizes to accommodate different shopping needs, from
-                small bags for a few items to large tote bags that can carry
-                several groceries or larger purchases.
-              </li>
-              <li>
-                <strong>Closure Options</strong>: Some bags feature closures
-                like zippers or Velcro, while others remain open for easy access
-                to items.
-              </li>
-            </ol>
+    <div className="sb sbx-shopping-bags">
 
-            <h4>Benefits:</h4>
-            <ol>
-              <li>
-                <strong>Reusability</strong>: Many shopping bags, especially those made from cloth or durable plastic, are designed for repeated use, helping to reduce waste and promote environmental sustainability.
-              </li>
-              <li>
-                <strong>Customizability</strong>: Shopping bags can be customized with logos, designs, or slogans, making them effective promotional tools for businesses.
-              </li>
-              <li>
-                <strong>Versatility</strong>: Beyond shopping, these bags can be used for a variety of purposes, such as carrying gym clothes, picnics, or beach gear.
-              </li>
-            </ol>
-            <h4>Environmental Impact:</h4>
-            <p>The rise of eco-consciousness has led to a shift towards reusable shopping bags. Many stores encourage customers to bring their own bags by offering discounts or incentives, promoting sustainable practices and reducing the reliance on single-use bags that contribute to environmental pollution.</p>
-            <p>Overall, shopping bags play a crucial role in the retail experience, combining practicality with style and sustainability.</p>
-          </div>
-          <div className="col-lg-4 col-md-5 col-12">
-            <img loading="lazy" decoding="async"
-              src="/assets/images/small/shopping-v2a.webp"
-              alt="Printed laminated PP woven shopping bag"
-              width={337}
-              height={224}
-              className="rounded-2 w-100 mb-3"
-            />
-            <img loading="lazy" decoding="async"
-              src="/assets/images/small/shopping-v2b.webp"
-              alt="Colourful reusable PP woven shopping bag"
-              width={328}
-              height={218}
-              className="rounded-2 w-100"
-            />
-          </div>
-        </div>
-      </div>
-    </section>
+<section className="hero">
+<div className="eyebrow">RAS Polytex · PP woven packaging</div>
+<h1>Shopping Bags</h1>
+<p className="lead">PP woven shopping bags are made from woven polypropylene fabric — the same durable material used across our small-bag range. They are built for repeated retail and grocery use, with strong handles, optional printing for branding, and sizes suited to everyday carry and promotional giveaways.</p>
+<div className="specs">
+<span className="spec">Woven PP fabric</span>
+<span className="spec">Reusable</span>
+<span className="spec">Custom print</span>
+<span className="spec">Strong handles</span>
+<span className="spec">Multiple sizes</span>
+</div>
+</section>
+<section>
+<div className="head">
+<h2>Products</h2>
+<p>Woven polypropylene shopping bags for retail, grocery and promotional use.</p>
+</div>
+<div className="products">
+<article className="card">
+<div className="photo">
+<img src="/assets/images/small/shopping.jpg" alt="PP woven shopping bags" />
+</div>
+<div className="body">
+<h3>PP Woven Shopping Bags</h3>
+<p>Shopping bags woven from polypropylene tapes for strength and long service life. Suitable for grocery and retail carry, with short or long handles for hand or shoulder use.</p>
+</div>
+</article>
+<article className="card">
+<div className="photo" style={{ display: "flex", alignItems: "center", justifyContent: "center", padding: "28px 24px", background: "linear-gradient(145deg,#f7f9fc,#eef2f8)" }}>
+<div style={{ width: "100%" }}>
+<p style={{ margin: "0 0 12px", fontSize: "12px", fontWeight: "700", letterSpacing: ".12em", textTransform: "uppercase", color: "#92713a" }}>Options</p>
+<p style={{ margin: "0", fontSize: "15px", lineHeight: "1.75", color: "#3d4a5c", fontWeight: "500" }}>Custom sizes, colours and multi-colour print for branding. Reinforced handles for heavier loads. Laminated or coated finishes where extra moisture resistance is required.</p>
+</div>
+</div>
+<div className="body">
+<h3>Printed & Promotional Bags</h3>
+<p>Ideal when the bag itself carries the brand — logos and designs print clearly on woven PP. Useful as store giveaways and reusable carry bags that customers bring back.</p>
+</div>
+</article>
+</div>
+</section>
+<section className="story">
+<div className="inner">
+<h2>Why PP woven shopping bags</h2>
+<p>Woven polypropylene gives a strong, tear-resistant bag that stands up to repeated shopping trips. Handles can be formed from the same fabric or added as reinforced straps. Print holds well for store branding and promotions.</p>
+<h3>Practical advantages</h3>
+<p>Reusable by design, so customers can bring the same bag back to the store. Lightweight relative to the load they carry. PP is recyclable within standard polypropylene waste streams. Sizes can be matched to grocery, fashion retail or promotional campaigns.</p>
+<div className="list">
+<span>Woven PP strength</span>
+<span>Reusable</span>
+<span>Custom branding</span>
+<span>Retail & grocery</span>
+<span>Recyclable PP</span>
+</div>
+</div>
+</section>
+<div className="contact">
+<div>
+<h3>Interested in Shopping Bags?</h3>
+<p>Contact RAS Polytex to discuss materials, sizes and print options.</p>
+</div>
+<Link className="btn" href="/contact">Contact Us</Link>
+</div>
+
+    </div>
   );
 }

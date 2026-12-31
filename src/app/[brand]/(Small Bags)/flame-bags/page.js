@@ -1,82 +1,79 @@
 import React from "react";
+import Link from "next/link";
 import { pageMetadata } from "@/config/seo";
 export function generateMetadata({ params }) {
   return pageMetadata(params, "/flame-bags");
 }
 
-
+// Small bag page (client content, Dec 2026).
 export default function page() {
   return (
-    <section className="sectionContainer">
-      <div className="container">
-        <div className="section-title-wrap without-tab mb-5">
-          <h1 className="section-title mb-3">Flame Retardant Bag</h1>
-        </div>
-        <div className="row bg-light p-4 rounded-4 row-gap-4">
-          <div className="col-lg-8 col-md-7 col-12">
-            <p>
-              A <strong>flame retardant bag</strong> is specifically designed to resist ignition and slow the spread of fire. These bags are made from materials that have been treated with flame-retardant chemicals or are inherently flame-resistant.
-            </p>
+    <div className="sb sbx-flame-bags">
 
-            <h4>Materials:</h4>
-            <ol>
-              <li>
-                <strong>Flame-Retardant Fabrics</strong>: These bags are typically made from specialized textiles like treated nylon, polyester, or fiberglass, which have been engineered to withstand high temperatures and resist combustion.
-              </li>
-              <li>
-                <strong>Coatings</strong>: Some bags may have flame-retardant coatings applied to traditional materials, enhancing their fire-resistant properties.
-              </li>
-            </ol>
+<section className="hero">
+<div className="eyebrow">RAS Polytex · Small Bags / PPWB</div>
+<h1>Flame Retardant Bags</h1>
+<p className="lead">A flame retardant bag is specifically designed to resist ignition and slow the spread of fire. These bags are made for safer storage and transport where fire risk needs to be reduced.</p>
+<div className="specs">
+<span className="spec">Resists ignition</span>
+<span className="spec">Slows fire spread</span>
+<span className="spec">Industrial safety</span>
+<span className="spec">Durable construction</span>
+<span className="spec">Custom sizes</span>
+</div>
+</section>
+<section>
+<div className="head">
+<h2>Products</h2>
+<p>Bags built to resist ignition and support safer handling of sensitive goods.</p>
+</div>
+<div className="products">
+<article className="card">
+<div className="photo">
+<img src="/assets/images/small/flame.jpg" alt="Flame Retardant Bags by RAS Polytex" />
+</div>
+<div className="body">
+<h3>Flame Retardant Bags</h3>
+<p>Specialized bags designed to resist ignition and slow the spread of fire. Suited for storage and transport where an added layer of fire safety is required.</p>
+</div>
+</article>
+<article className="card">
+<div className="photo" style={{ display: "flex", alignItems: "center", justifyContent: "center", padding: "28px 24px", background: "linear-gradient(145deg,#f7f9fc,#eef2f8)" }}>
+<div style={{ width: "100%" }}>
+<p style={{ margin: "0 0 12px", fontSize: "12px", fontWeight: "700", letterSpacing: ".12em", textTransform: "uppercase", color: "#92713a" }}>Typical uses</p>
+<p style={{ margin: "0", fontSize: "15px", lineHeight: "1.75", color: "#3d4a5c", fontWeight: "500" }}>Industrial packaging, workplace safety storage, transport of sensitive materials, and applications where fire risk must be minimized.</p>
+</div>
+</div>
+<div className="body">
+<h3>Industrial & Safety Use</h3>
+<p>Used in industrial and laboratory settings to store materials or equipment where compliance with safety needs and reduced fire risk matter.</p>
+</div>
+</article>
+</div>
+</section>
+<section className="story">
+<div className="inner">
+<h2>Safer handling where fire risk matters</h2>
+<p>Flame retardant bags from RAS Polytex are designed to resist ignition and slow the spread of fire. They support safer storage and transport in environments where an extra safety layer is required for packed goods.</p>
+<h3>Benefits</h3>
+<p>Enhanced safety by reducing fire risk around stored or moved goods. Durable construction for demanding industrial use. Available in sizes and builds that match your packaging and handling needs.</p>
+<div className="list">
+<span>Fire resistance</span>
+<span>Industrial safety</span>
+<span>Durable</span>
+<span>Storage ready</span>
+<span>Custom options</span>
+</div>
+</div>
+</section>
+<div className="contact">
+<div>
+<h3>Interested in Flame Retardant Bags?</h3>
+<p>Contact RAS Polytex to discuss size, treatment and quantity options.</p>
+</div>
+<Link className="btn" href="/contact">Contact Us</Link>
+</div>
 
-            <h4>Design Features:</h4>
-            <ol>
-              <li>
-                <strong>Secure Closures</strong>: Flame retardant bags often feature secure closures, such as zippers or Velcro, to ensure contents are safely stored and protected from external factors.
-              </li>
-              <li>
-                <strong>Reinforced Seams</strong>: Seams are often reinforced to enhance durability and prevent the bag from breaking down under high heat.
-              </li>
-              <li>
-                <strong>Variety of Sizes and Styles</strong>: These bags come in various sizes and styles to accommodate different uses, from small pouches for personal items to large containers for equipment or materials.
-              </li>
-            </ol>
-
-            <h4>Uses:</h4>
-            <ol>
-              <li>
-                <strong>Transportation of Flammable Materials</strong>: Flame retardant bags are commonly used to transport flammable items, such as chemicals, fuels, or electronic equipment, minimizing fire risk.
-              </li>
-              <li>
-                <strong>Workplace Safety</strong>: In industrial or laboratory settings, these bags can be used to store hazardous materials or equipment, helping to comply with safety regulations.
-              </li>
-              <li>
-                <strong>Home Use</strong>: They can be used to store items like camping gear or flammable materials in a home setting, providing an added layer of safety.
-              </li>
-            </ol>
-
-            <h4>Benefits:</h4>
-            <ol>
-              <li>
-                <strong>Enhanced Safety</strong>: Flame retardant bags provide a crucial safety feature by reducing the risk of fire, protecting both the user and the surrounding environment.
-              </li>
-              <li>
-                <strong>Durability</strong>: Designed to withstand high temperatures, these bags tend to be more durable than standard bags, making them suitable for demanding applications.
-              </li>
-            </ol>
-
-            <p>
-              Overall, flame retardant bags are essential for safely handling and storing flammable materials in various settings, offering peace of mind and enhancing safety protocols.
-            </p>
-          </div>
-          <div className="col-lg-4 col-md-5 col-12">
-            <img loading="lazy" decoding="async"
-              src="/assets/images/small/flame.jpg"
-              alt="Flame Retardant Bag"
-              className="rounded-2"
-            />
-          </div>
-        </div>
-      </div>
-    </section>
+    </div>
   );
 }

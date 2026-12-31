@@ -4,7 +4,7 @@ import { DEFAULT_BRAND } from "@/config/brands";
 
 export default function Footer({ brand = DEFAULT_BRAND }) {
   return (
-    <section className="" style={{ backgroundColor: "#D8E9D6" }}>
+    <section className="footer-navy">
       <div class="footer-area">
         <div class="footerContainerBx">
           <div class="container">
